@@ -91,6 +91,7 @@ Skill scripts need `python3`. Most skills use only the standard library; the fol
 | `aminer-exp-extraction` / `pdf-citation-verifier` / `structured-reference-audit` | requests |
 | `deep-research` | matplotlib (report figures) |
 | `sota-finder` | openpyxl (Excel export) |
+| `paper-reference-extraction` / `paper-insight-classification` | PyMuPDF (PDF layout parsing) |
 | `baseline-finder` | httpx, openai, pypdf |
 | `related-work-audit` | httpx, openai, pypdf |
 

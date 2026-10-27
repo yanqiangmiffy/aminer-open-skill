@@ -91,6 +91,7 @@ ln -s ~/ai-skills/aminer-research-skills/skills/aminer-free-academic ~/.codex/sk
 | `aminer-exp-extraction` / `pdf-citation-verifier` / `structured-reference-audit` | requests |
 | `deep-research` | matplotlib（报告插图） |
 | `sota-finder` | openpyxl（导出 Excel） |
+| `paper-reference-extraction` / `paper-insight-classification` | PyMuPDF（PDF 版面解析） |
 | `baseline-finder` | httpx、openai、pypdf |
 | `related-work-audit` | httpx、openai、pypdf |
 
