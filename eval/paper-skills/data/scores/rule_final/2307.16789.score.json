@@ -1,0 +1,29 @@
+{
+ "gt": 47,
+ "extracted": 47,
+ "titled_gt": 47,
+ "seg_recall": 1.0,
+ "seg_precision": 1.0,
+ "merged": 0,
+ "missed": 0,
+ "spurious": 0,
+ "year_acc": 1.0,
+ "arxiv": {
+  "tp": 29,
+  "fp": 0,
+  "fn": 0
+ },
+ "doi": {
+  "tp": 1,
+  "fp": 0,
+  "fn": 0
+ },
+ "cite_link_recall": 1.0,
+ "reported_uncited": 0,
+ "reported_dangling": 0,
+ "citation_style": "author-year",
+ "citing_sentences": 24,
+ "missed_titles": [],
+ "spurious_raw": [],
+ "merged_examples": []
+}

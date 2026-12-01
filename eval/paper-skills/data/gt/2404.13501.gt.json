@@ -1,0 +1,2539 @@
+{
+ "id": "2404.13501",
+ "n": 174,
+ "nocite_all": false,
+ "entries": [
+  {
+   "key": "chatdev",
+   "title": "Communicative agents for software development",
+   "title_norm": "communicative agents for software development",
+   "first_surname": "Qian",
+   "year": 2023,
+   "arxiv": [
+    "2307.07924"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chen Qian, Xin Cong, Cheng Yang, Weize Chen, Yusheng Su, Juyuan Xu, Zhiyuan Liu, and Maosong Sun. Communicative agents for software development. arXiv preprint arXiv:2307.07924, 2023.",
+   "gt_cites": 7,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "s3",
+   "title": "S^3: Social-network simulation system with large language model-empowered agents",
+   "title_norm": "s 3 social network simulation system with large language model empowered agents",
+   "first_surname": "Gao",
+   "year": 2023,
+   "arxiv": [
+    "2307.14984"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chen Gao, Xiaochong Lan, Zhihong Lu, Jinzhu Mao, Jinghua Piao, Huandong Wang, Depeng Jin, and Yong Li. S^3: Social-network simulation system with large language model-empowered agents. arXiv preprint arXiv:2307.14984, 2023a.",
+   "gt_cites": 6,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_agent1",
+   "title": "A survey on large language model based autonomous agents",
+   "title_norm": "a survey on large language model based autonomous agents",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2308.11432"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, Jingsen Zhang, Zhiyuan Chen, Jiakai Tang, Xu Chen, Yankai Lin, et al. A survey on large language model based autonomous agents. arXiv preprint arXiv:2308.11432, 2023a.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_agent2",
+   "title": "The rise and potential of large language model based agents: A survey",
+   "title_norm": "the rise and potential of large language model based agents a survey",
+   "first_surname": "Xi",
+   "year": 2023,
+   "arxiv": [
+    "2309.07864"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhiheng Xi, Wenxiang Chen, Xin Guo, Wei He, Yiwen Ding, Boyang Hong, Ming Zhang, Junzhe Wang, Senjie Jin, Enyu Zhou, et al. The rise and potential of large language model based agents: A survey. arXiv preprint arXiv:2309.07864, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "reflexion",
+   "title": "Reflexion: Language agents with verbal reinforcement learning",
+   "title_norm": "reflexion language agents with verbal reinforcement learning",
+   "first_surname": "Shinn",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Noah Shinn, Federico Cassano, Ashwin Gopinath, Karthik R Narasimhan, and Shunyu Yao. Reflexion: Language agents with verbal reinforcement learning. In Thirty-seventh Conference on Neural Information Processing Systems, 2023.",
+   "gt_cites": 11,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "memorybank",
+   "title": "Memorybank: Enhancing large language models with long-term memory",
+   "title_norm": "memorybank enhancing large language models with long term memory",
+   "first_surname": "Zhong",
+   "year": 2023,
+   "arxiv": [
+    "2305.10250"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wanjun Zhong, Lianghong Guo, Qiqi Gao, and Yanlin Wang. Memorybank: Enhancing large language models with long-term memory. arXiv preprint arXiv:2305.10250, 2023.",
+   "gt_cites": 13,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ret_llm",
+   "title": "Ret-llm: Towards a general read-write memory for large language models",
+   "title_norm": "ret llm towards a general read write memory for large language models",
+   "first_surname": "Modarressi",
+   "year": 2023,
+   "arxiv": [
+    "2305.14322"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ali Modarressi, Ayyoob Imani, Mohsen Fayyaz, and Hinrich Schütze. Ret-llm: Towards a general read-write memory for large language models. arXiv preprint arXiv:2305.14322, 2023.",
+   "gt_cites": 9,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_sft_llm",
+   "title": "Instruction tuning for large language models: A survey",
+   "title_norm": "instruction tuning for large language models a survey",
+   "first_surname": "Zhang",
+   "year": 2023,
+   "arxiv": [
+    "2308.10792"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shengyu Zhang, Linfeng Dong, Xiaoya Li, Sen Zhang, Xiaofei Sun, Shuhe Wang, Jiwei Li, Runyi Hu, Tianwei Zhang, Fei Wu, et al. Instruction tuning for large language models: A survey. arXiv preprint arXiv:2308.10792, 2023a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_alignment1",
+   "title": "Large language model alignment: A survey",
+   "title_norm": "large language model alignment a survey",
+   "first_surname": "Shen",
+   "year": 2023,
+   "arxiv": [
+    "2309.15025"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Tianhao Shen, Renren Jin, Yufei Huang, Chuang Liu, Weilong Dong, Zishan Guo, Xinwei Wu, Yan Liu, and Deyi Xiong. Large language model alignment: A survey. arXiv preprint arXiv:2309.15025, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_alignment2",
+   "title": "Aligning large language models with human: A survey",
+   "title_norm": "aligning large language models with human a survey",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2307.12966"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yufei Wang, Wanjun Zhong, Liangyou Li, Fei Mi, Xingshan Zeng, Wenyong Huang, Lifeng Shang, Xin Jiang, and Qun Liu. Aligning large language models with human: A survey. arXiv preprint arXiv:2307.12966, 2023b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_alignment3",
+   "title": "Trustworthy llms: a survey and guideline for evaluating large language models' alignment",
+   "title_norm": "trustworthy llms a survey and guideline for evaluating large language models alignment",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [
+    "2308.05374"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yang Liu, Yuanshun Yao, Jean-Francois Ton, Xiaoying Zhang, Ruocheng Guo Hao Cheng, Yegor Klochkov, Muhammad Faaiz Taufiq, and Hang Li. Trustworthy llms: a survey and guideline for evaluating large language models' alignment. arXiv preprint arXiv:2308.05374, 2023a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_retrieval_llm",
+   "title": "Retrieval-augmented generation for large language models: A survey",
+   "title_norm": "retrieval augmented generation for large language models a survey",
+   "first_surname": "Gao",
+   "year": 2023,
+   "arxiv": [
+    "2312.10997"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yunfan Gao, Yun Xiong, Xinyu Gao, Kangxiang Jia, Jinliu Pan, Yuxi Bi, Yi Dai, Jiawei Sun, and Haofen Wang. Retrieval-augmented generation for large language models: A survey. arXiv preprint arXiv:2312.10997, 2023b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_knowledge_editing_llm",
+   "title": "Knowledge editing for large language models: A survey",
+   "title_norm": "knowledge editing for large language models a survey",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2310.16218"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Song Wang, Yaochen Zhu, Haochen Liu, Zaiyi Zheng, Chen Chen, et al. Knowledge editing for large language models: A survey. arXiv preprint arXiv:2310.16218, 2023c.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_knowledge_editing_llm2",
+   "title": "Editing large language models: Problems, methods, and opportunities",
+   "title_norm": "editing large language models problems methods and opportunities",
+   "first_surname": "Yao",
+   "year": 2023,
+   "arxiv": [
+    "2305.13172"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, and Ningyu Zhang. Editing large language models: Problems, methods, and opportunities. arXiv preprint arXiv:2305.13172, 2023a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_knowledge_editing_llm3",
+   "title": "Easyedit: An easy-to-use knowledge editing framework for large language models",
+   "title_norm": "easyedit an easy to use knowledge editing framework for large language models",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2308.07269"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Peng Wang, Ningyu Zhang, Xin Xie, Yunzhi Yao, Bozhong Tian, Mengru Wang, Zekun Xi, Siyuan Cheng, Kangwei Liu, Guozhou Zheng, et al. Easyedit: An easy-to-use knowledge editing framework for large language models. arXiv preprint arXiv:2308.07269, 2023d.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_knowledge_editing_llm4",
+   "title": "Trends in integration of knowledge and large language models: A survey and taxonomy of methods, benchmarks, and applications",
+   "title_norm": "trends in integration of knowledge and large language models a survey and taxonomy of methods benchmarks and applications",
+   "first_surname": "Feng",
+   "year": 2023,
+   "arxiv": [
+    "2311.05876"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhangyin Feng, Weitao Ma, Weijiang Yu, Lei Huang, Haotian Wang, Qianglong Chen, Weihua Peng, Xiaocheng Feng, Bing Qin, et al. Trends in integration of knowledge and large language models: A survey and taxonomy of methods, benchmarks, and applications. arXiv preprint arXiv:2311.05876, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_knowledge_editing_llm5",
+   "title": "A comprehensive study of knowledge editing for large language models",
+   "title_norm": "a comprehensive study of knowledge editing for large language models",
+   "first_surname": "Zhang",
+   "year": 2024,
+   "arxiv": [
+    "2401.01286"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ningyu Zhang, Yunzhi Yao, Bozhong Tian, Peng Wang, Shumin Deng, Mengru Wang, Zekun Xi, Shengyu Mao, Jintian Zhang, Yuansheng Ni, et al. A comprehensive study of knowledge editing for large language models. arXiv preprint arXiv:2401.01286, 2024a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_tool_learning",
+   "title": "Tool learning with foundation models",
+   "title_norm": "tool learning with foundation models",
+   "first_surname": "Qin",
+   "year": 2023,
+   "arxiv": [
+    "2304.08354"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yujia Qin, Shengding Hu, Yankai Lin, Weize Chen, Ning Ding, Ganqu Cui, Zheni Zeng, Yufei Huang, Chaojun Xiao, Chi Han, et al. Tool learning with foundation models. arXiv preprint arXiv:2304.08354, 2023a.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_long_context_llm",
+   "title": "Advancing transformer architecture in long-context large language models: A comprehensive survey",
+   "title_norm": "advancing transformer architecture in long context large language models a comprehensive survey",
+   "first_surname": "Huang",
+   "year": 2023,
+   "arxiv": [
+    "2311.12351"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yunpeng Huang, Jingwei Xu, Zixu Jiang, Junyu Lai, Zenan Li, Yuan Yao, Taolue Chen, Lijuan Yang, Zhou Xin, and Xiaoxing Ma. Advancing transformer architecture in long-context large language models: A comprehensive survey. arXiv preprint arXiv:2311.12351, 2023a.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_long_context_llm2",
+   "title": "Beyond the limits: A survey of techniques to extend the context length in large language models",
+   "title_norm": "beyond the limits a survey of techniques to extend the context length in large language models",
+   "first_surname": "Wang",
+   "year": 2024,
+   "arxiv": [
+    "2402.02244"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xindi Wang, Mahsa Salmani, Parsa Omidi, Xiangyu Ren, Mehdi Rezagholizadeh, and Armaghan Eshaghi. Beyond the limits: A survey of techniques to extend the context length in large language models. arXiv preprint arXiv:2402.02244, 2024a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_long_context_llm3",
+   "title": "The what, why, and how of context length extension techniques in large language models–a detailed survey",
+   "title_norm": "the what why and how of context length extension techniques in large language models a detailed survey",
+   "first_surname": "Pawar",
+   "year": 2024,
+   "arxiv": [
+    "2401.07872"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Saurav Pawar, SM Tonmoy, SM Zaman, Vinija Jain, Aman Chadha, and Amitava Das. The what, why, and how of context length extension techniques in large language models–a detailed survey. arXiv preprint arXiv:2401.07872, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_multimodal1",
+   "title": "Multimodal large language models: A survey",
+   "title_norm": "multimodal large language models a survey",
+   "first_surname": "Wu",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jiayang Wu, Wensheng Gan, Zefeng Chen, Shicheng Wan, and S Yu Philip. Multimodal large language models: A survey. In 2023 IEEE International Conference on Big Data (BigData), pages 2247–2256. IEEE, 2023a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_multimodal2",
+   "title": "How to bridge the gap between modalities: A comprehensive survey on multimodal large language model",
+   "title_norm": "how to bridge the gap between modalities a comprehensive survey on multimodal large language model",
+   "first_surname": "Song",
+   "year": 2023,
+   "arxiv": [
+    "2311.07594"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shezheng Song, Xiaopeng Li, and Shasha Li. How to bridge the gap between modalities: A comprehensive survey on multimodal large language model. arXiv preprint arXiv:2311.07594, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_multimodal3",
+   "title": "The (r) evolution of multimodal large language models: A survey",
+   "title_norm": "the r evolution of multimodal large language models a survey",
+   "first_surname": "Caffagni",
+   "year": 2024,
+   "arxiv": [
+    "2402.12451"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Davide Caffagni, Federico Cocchi, Luca Barsellotti, Nicholas Moratelli, Sara Sarto, Lorenzo Baraldi, Marcella Cornia, and Rita Cucchiara. The (r) evolution of multimodal large language models: A survey. arXiv preprint arXiv:2402.12451, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_multimodal4",
+   "title": "A survey on multimodal large language models",
+   "title_norm": "a survey on multimodal large language models",
+   "first_surname": "Yin",
+   "year": 2023,
+   "arxiv": [
+    "2306.13549"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shukang Yin, Chaoyou Fu, Sirui Zhao, Ke Li, Xing Sun, Tong Xu, and Enhong Chen. A survey on multimodal large language models. arXiv preprint arXiv:2306.13549, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_efficiency1",
+   "title": "Beyond efficiency: A systematic survey of resource-efficient large language models",
+   "title_norm": "beyond efficiency a systematic survey of resource efficient large language models",
+   "first_surname": "Bai",
+   "year": 2024,
+   "arxiv": [
+    "2401.00625"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Guangji Bai, Zheng Chai, Chen Ling, Shiyu Wang, Jiaying Lu, Nan Zhang, Tingwei Shi, Ziyang Yu, Mengdan Zhu, Yifei Zhang, et al. Beyond efficiency: A systematic survey of resource-efficient large language models. arXiv preprint arXiv:2401.00625, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_efficiency2",
+   "title": "Efficient large language models: A survey",
+   "title_norm": "efficient large language models a survey",
+   "first_surname": "Wan",
+   "year": 2023,
+   "arxiv": [
+    "2312.03863"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhongwei Wan, Xin Wang, Che Liu, Samiul Alam, Yu Zheng, Zhongnan Qu, Shen Yan, Yi Zhu, Quanlu Zhang, Mosharaf Chowdhury, et al. Efficient large language models: A survey. arXiv preprint arXiv:2312.03863, 1, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_efficiency3",
+   "title": "Towards efficient generative large language model serving: A survey from algorithms to systems",
+   "title_norm": "towards efficient generative large language model serving a survey from algorithms to systems",
+   "first_surname": "Miao",
+   "year": 2023,
+   "arxiv": [
+    "2312.15234"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xupeng Miao, Gabriele Oliaro, Zhihao Zhang, Xinhao Cheng, Hongyi Jin, Tianqi Chen, and Zhihao Jia. Towards efficient generative large language model serving: A survey from algorithms to systems. arXiv preprint arXiv:2312.15234, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_efficiency5",
+   "title": "Parameter-efficient fine-tuning methods for pretrained language models: A critical review and assessment",
+   "title_norm": "parameter efficient fine tuning methods for pretrained language models a critical review and assessment",
+   "first_surname": "Xu",
+   "year": 2023,
+   "arxiv": [
+    "2312.12148"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Lingling Xu, Haoran Xie, Si-Zhao Joe Qin, Xiaohui Tao, and Fu Lee Wang. Parameter-efficient fine-tuning methods for pretrained language models: A critical review and assessment. arXiv preprint arXiv:2312.12148, 2023a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_efficiency6",
+   "title": "A survey on model compression for large language models",
+   "title_norm": "a survey on model compression for large language models",
+   "first_surname": "Zhu",
+   "year": 2023,
+   "arxiv": [
+    "2308.07633"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xunyu Zhu, Jian Li, Yong Liu, Can Ma, and Weiping Wang. A survey on model compression for large language models. arXiv preprint arXiv:2308.07633, 2023a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_efficiency7",
+   "title": "A survey on model compression and acceleration for pretrained language models",
+   "title_norm": "a survey on model compression and acceleration for pretrained language models",
+   "first_surname": "Xu",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Canwen Xu and Julian McAuley. A survey on model compression and acceleration for pretrained language models. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 37, pages 10566–10575, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_efficiency8",
+   "title": "Model compression and efficient inference for large language models: A survey",
+   "title_norm": "model compression and efficient inference for large language models a survey",
+   "first_surname": "Wang",
+   "year": 2024,
+   "arxiv": [
+    "2402.09748"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wenxiao Wang, Wei Chen, Yicong Luo, Yongliu Long, Zhengkai Lin, Liye Zhang, Binbin Lin, Deng Cai, and Xiaofei He. Model compression and efficient inference for large language models: A survey. arXiv preprint arXiv:2402.09748, 2024b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_efficiency9",
+   "title": "A comprehensive survey of compression algorithms for language models",
+   "title_norm": "a comprehensive survey of compression algorithms for language models",
+   "first_surname": "Park",
+   "year": 2024,
+   "arxiv": [
+    "2401.15347"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Seungcheol Park, Jaehyeon Choi, Sojin Lee, and U Kang. A comprehensive survey of compression algorithms for language models. arXiv preprint arXiv:2401.15347, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_evaluation",
+   "title": "A survey on evaluation of large language models",
+   "title_norm": "a survey on evaluation of large language models",
+   "first_surname": "Chang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yupeng Chang, Xu Wang, Jindong Wang, Yuan Wu, Linyi Yang, Kaijie Zhu, Hao Chen, Xiaoyuan Yi, Cunxiang Wang, Yidong Wang, et al. A survey on evaluation of large language models. ACM Transactions on Intelligent Systems and Technology, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_evaluation2",
+   "title": "Evaluating large language models: A comprehensive survey",
+   "title_norm": "evaluating large language models a comprehensive survey",
+   "first_surname": "Guo",
+   "year": 2023,
+   "arxiv": [
+    "2310.19736"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zishan Guo, Renren Jin, Chuang Liu, Yufei Huang, Dan Shi, Linhao Yu, Yan Liu, Jiaxuan Li, Bojian Xiong, Deyi Xiong, et al. Evaluating large language models: A comprehensive survey. arXiv preprint arXiv:2310.19736, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply",
+   "title": "Harnessing the power of llms in practice: A survey on chatgpt and beyond",
+   "title_norm": "harnessing the power of llms in practice a survey on chatgpt and beyond",
+   "first_surname": "Yang",
+   "year": 2023,
+   "arxiv": [
+    "2304.13712"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jingfeng Yang, Hongye Jin, Ruixiang Tang, Xiaotian Han, Qizhang Feng, Haoming Jiang, Bing Yin, and Xia Hu. Harnessing the power of llms in practice: A survey on chatgpt and beyond. arXiv preprint arXiv:2304.13712, 2023a.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_info1",
+   "title": "Large language models for information retrieval: A survey",
+   "title_norm": "large language models for information retrieval a survey",
+   "first_surname": "Zhu",
+   "year": 2023,
+   "arxiv": [
+    "2308.07107"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yutao Zhu, Huaying Yuan, Shuting Wang, Jiongnan Liu, Wenhan Liu, Chenlong Deng, Zhicheng Dou, and Ji-Rong Wen. Large language models for information retrieval: A survey. arXiv preprint arXiv:2308.07107, 2023b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_info2",
+   "title": "Large language models for generative information extraction: A survey",
+   "title_norm": "large language models for generative information extraction a survey",
+   "first_surname": "Xu",
+   "year": 2023,
+   "arxiv": [
+    "2312.17617"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Derong Xu, Wei Chen, Wenjun Peng, Chao Zhang, Tong Xu, Xiangyu Zhao, Xian Wu, Yefeng Zheng, and Enhong Chen. Large language models for generative information extraction: A survey. arXiv preprint arXiv:2312.17617, 2023b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_software1",
+   "title": "Large language models for software engineering: Survey and open problems",
+   "title_norm": "large language models for software engineering survey and open problems",
+   "first_surname": "Fan",
+   "year": 2023,
+   "arxiv": [
+    "2310.03533"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Angela Fan, Beliz Gokkaya, Mark Harman, Mitya Lyubarskiy, Shubho Sengupta, Shin Yoo, and Jie M Zhang. Large language models for software engineering: Survey and open problems. arXiv preprint arXiv:2310.03533, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_software2",
+   "title": "Software testing with large language models: Survey, landscape, and vision",
+   "title_norm": "software testing with large language models survey landscape and vision",
+   "first_surname": "Wang",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Junjie Wang, Yuchao Huang, Chunyang Chen, Zhe Liu, Song Wang, and Qing Wang. Software testing with large language models: Survey, landscape, and vision. IEEE Transactions on Software Engineering, 2024c.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_software3",
+   "title": "A survey of large language models for code: Evolution, benchmarking, and future trends",
+   "title_norm": "a survey of large language models for code evolution benchmarking and future trends",
+   "first_surname": "Zheng",
+   "year": 2023,
+   "arxiv": [
+    "2311.10372"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zibin Zheng, Kaiwen Ning, Yanlin Wang, Jingwen Zhang, Dewu Zheng, Mingxi Ye, and Jiachi Chen. A survey of large language models for code: Evolution, benchmarking, and future trends. arXiv preprint arXiv:2311.10372, 2023a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_robotics",
+   "title": "Large language models for robotics: A survey",
+   "title_norm": "large language models for robotics a survey",
+   "first_surname": "Zeng",
+   "year": 2023,
+   "arxiv": [
+    "2311.07226"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Fanlong Zeng, Wensheng Gan, Yongheng Wang, Ning Liu, and Philip S Yu. Large language models for robotics: A survey. arXiv preprint arXiv:2311.07226, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_driving1",
+   "title": "A survey on multimodal large language models for autonomous driving",
+   "title_norm": "a survey on multimodal large language models for autonomous driving",
+   "first_surname": "Cui",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Can Cui, Yunsheng Ma, Xu Cao, Wenqian Ye, Yang Zhou, Kaizhao Liang, Jintai Chen, Juanwu Lu, Zichong Yang, Kuei-Da Liao, et al. A survey on multimodal large language models for autonomous driving. In Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision, pages 958–979, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_driving2",
+   "title": "A survey of large language models for autonomous driving",
+   "title_norm": "a survey of large language models for autonomous driving",
+   "first_surname": "Yang",
+   "year": 2023,
+   "arxiv": [
+    "2311.01043"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhenjie Yang, Xiaosong Jia, Hongyang Li, and Junchi Yan. A survey of large language models for autonomous driving. arXiv preprint arXiv:2311.01043, 2023b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_med1",
+   "title": "A survey of large language models for healthcare: from data, technology, and applications to accountability and ethics",
+   "title_norm": "a survey of large language models for healthcare from data technology and applications to accountability and ethics",
+   "first_surname": "He",
+   "year": 2023,
+   "arxiv": [
+    "2310.05694"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Kai He, Rui Mao, Qika Lin, Yucheng Ruan, Xiang Lan, Mengling Feng, and Erik Cambria. A survey of large language models for healthcare: from data, technology, and applications to accountability and ethics. arXiv preprint arXiv:2310.05694, 2023a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_med2",
+   "title": "A survey of large language models in medicine: Progress, application, and challenge",
+   "title_norm": "a survey of large language models in medicine progress application and challenge",
+   "first_surname": "Zhou",
+   "year": 2023,
+   "arxiv": [
+    "2311.05112"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hongjian Zhou, Boyang Gu, Xinyu Zou, Yiru Li, Sam S Chen, Peilin Zhou, Junling Liu, Yining Hua, Chengfeng Mao, Xian Wu, et al. A survey of large language models in medicine: Progress, application, and challenge. arXiv preprint arXiv:2311.05112, 2023a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_med3",
+   "title": "Pre-trained language models in biomedical domain: A systematic survey",
+   "title_norm": "pre trained language models in biomedical domain a systematic survey",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Benyou Wang, Qianqian Xie, Jiahuan Pei, Zhihong Chen, Prayag Tiwari, Zhao Li, and Jie Fu. Pre-trained language models in biomedical domain: A systematic survey. ACM Computing Surveys, 56 (3): 1–52, 2023e.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_finance",
+   "title": "Large language models in finance: A survey",
+   "title_norm": "large language models in finance a survey",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yinheng Li, Shaofei Wang, Han Ding, and Hang Chen. Large language models in finance: A survey. In Proceedings of the Fourth ACM International Conference on AI in Finance, pages 374–382, 2023a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_psy",
+   "title": "Towards a psychological generalist ai: A survey of current applications of large language models and future prospects",
+   "title_norm": "towards a psychological generalist ai a survey of current applications of large language models and future prospects",
+   "first_surname": "He",
+   "year": 2023,
+   "arxiv": [
+    "2312.04578"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Tianyu He, Guanghui Fu, Yijing Yu, Fan Wang, Jianqiang Li, Qing Zhao, Changwei Song, Hongzhi Qi, Dan Luo, Huijing Zou, et al. Towards a psychological generalist ai: A survey of current applications of large language models and future prospects. arXiv preprint arXiv:2312.04578, 2023b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_recsys",
+   "title": "Large language models for generative recommendation: A survey and visionary discussions",
+   "title_norm": "large language models for generative recommendation a survey and visionary discussions",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2309.01157"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Lei Li, Yongfeng Zhang, Dugang Liu, and Li Chen. Large language models for generative recommendation: A survey and visionary discussions. arXiv preprint arXiv:2309.01157, 2023b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_recsys2",
+   "title": "How can recommender systems benefit from large language models: A survey",
+   "title_norm": "how can recommender systems benefit from large language models a survey",
+   "first_surname": "Lin",
+   "year": 2023,
+   "arxiv": [
+    "2306.05817"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jianghao Lin, Xinyi Dai, Yunjia Xi, Weiwen Liu, Bo Chen, Xiangyang Li, Chenxu Zhu, Huifeng Guo, Yong Yu, Ruiming Tang, et al. How can recommender systems benefit from large language models: A survey. arXiv preprint arXiv:2306.05817, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_apply_recsys3",
+   "title": "Generative recommendation: Towards next-generation recommender paradigm",
+   "title_norm": "generative recommendation towards next generation recommender paradigm",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2304.03516"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wenjie Wang, Xinyu Lin, Fuli Feng, Xiangnan He, and Tat-Seng Chua. Generative recommendation: Towards next-generation recommender paradigm. arXiv preprint arXiv:2304.03516, 2023f.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_hallucination1",
+   "title": "Siren's song in the ai ocean: a survey on hallucination in large language models",
+   "title_norm": "siren s song in the ai ocean a survey on hallucination in large language models",
+   "first_surname": "Zhang",
+   "year": 2023,
+   "arxiv": [
+    "2309.01219"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yue Zhang, Yafu Li, Leyang Cui, Deng Cai, Lemao Liu, Tingchen Fu, Xinting Huang, Enbo Zhao, Yu Zhang, Yulong Chen, et al. Siren's song in the ai ocean: a survey on hallucination in large language models. arXiv preprint arXiv:2309.01219, 2023b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_hallucination2",
+   "title": "A survey on hallucination in large language models: Principles, taxonomy, challenges, and open questions",
+   "title_norm": "a survey on hallucination in large language models principles taxonomy challenges and open questions",
+   "first_surname": "Huang",
+   "year": 2023,
+   "arxiv": [
+    "2311.05232"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Lei Huang, Weijiang Yu, Weitao Ma, Weihong Zhong, Zhangyin Feng, Haotian Wang, Qianglong Chen, Weihua Peng, Xiaocheng Feng, Bing Qin, et al. A survey on hallucination in large language models: Principles, taxonomy, challenges, and open questions. arXiv preprint arXiv:2311.05232, 2023b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_hallucination3",
+   "title": "A survey of hallucination in large foundation models",
+   "title_norm": "a survey of hallucination in large foundation models",
+   "first_surname": "Rawte",
+   "year": 2023,
+   "arxiv": [
+    "2309.05922"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Vipula Rawte, Amit Sheth, and Amitava Das. A survey of hallucination in large foundation models. arXiv preprint arXiv:2309.05922, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_hallucination4",
+   "title": "Cognitive mirage: A review of hallucinations in large language models",
+   "title_norm": "cognitive mirage a review of hallucinations in large language models",
+   "first_surname": "Ye",
+   "year": 2023,
+   "arxiv": [
+    "2309.06794"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hongbin Ye, Tong Liu, Aijia Zhang, Wei Hua, and Weiqiang Jia. Cognitive mirage: A review of hallucinations in large language models. arXiv preprint arXiv:2309.06794, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_hallucination5",
+   "title": "Survey of hallucination in natural language generation",
+   "title_norm": "survey of hallucination in natural language generation",
+   "first_surname": "Ji",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko Ishii, Ye Jin Bang, Andrea Madotto, and Pascale Fung. Survey of hallucination in natural language generation. ACM Computing Surveys, 55 (12): 1–38, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_hallucination6",
+   "title": "A comprehensive survey of hallucination mitigation techniques in large language models",
+   "title_norm": "a comprehensive survey of hallucination mitigation techniques in large language models",
+   "first_surname": "Tonmoy",
+   "year": 2024,
+   "arxiv": [
+    "2401.01313"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "SM Tonmoy, SM Zaman, Vinija Jain, Anku Rani, Vipula Rawte, Aman Chadha, and Amitava Das. A comprehensive survey of hallucination mitigation techniques in large language models. arXiv preprint arXiv:2401.01313, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_hallucination7",
+   "title": "A survey on large language model hallucination via a creativity perspective",
+   "title_norm": "a survey on large language model hallucination via a creativity perspective",
+   "first_surname": "Jiang",
+   "year": 2024,
+   "arxiv": [
+    "2402.06647"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xuhui Jiang, Yuxing Tian, Fengrui Hua, Chengjin Xu, Yuanzhuo Wang, and Jian Guo. A survey on large language model hallucination via a creativity perspective. arXiv preprint arXiv:2402.06647, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_bias_fairness1",
+   "title": "Bias and fairness in large language models: A survey",
+   "title_norm": "bias and fairness in large language models a survey",
+   "first_surname": "Gallegos",
+   "year": 2023,
+   "arxiv": [
+    "2309.00770"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Isabel O Gallegos, Ryan A Rossi, Joe Barrow, Md Mehrab Tanjim, Sungchul Kim, Franck Dernoncourt, Tong Yu, Ruiyi Zhang, and Nesreen K Ahmed. Bias and fairness in large language models: A survey. arXiv preprint arXiv:2309.00770, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_bias_fairness2",
+   "title": "Gender bias and stereotypes in large language models",
+   "title_norm": "gender bias and stereotypes in large language models",
+   "first_surname": "Kotek",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Hadas Kotek, Rikker Dockum, and David Sun. Gender bias and stereotypes in large language models. In Proceedings of The ACM Collective Intelligence Conference, pages 12–24, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_bias_fairness3",
+   "title": "A survey on fairness in large language models",
+   "title_norm": "a survey on fairness in large language models",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2308.10149"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yingji Li, Mengnan Du, Rui Song, Xin Wang, and Ying Wang. A survey on fairness in large language models. arXiv preprint arXiv:2308.10149, 2023c.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_explainability",
+   "title": "Explainability for large language models: A survey",
+   "title_norm": "explainability for large language models a survey",
+   "first_surname": "Zhao",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Haiyan Zhao, Hanjie Chen, Fan Yang, Ninghao Liu, Huiqi Deng, Hengyi Cai, Shuaiqiang Wang, Dawei Yin, and Mengnan Du. Explainability for large language models: A survey. ACM Transactions on Intelligent Systems and Technology, 2023a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_security1",
+   "title": "A survey on large language model (llm) security and privacy: The good, the bad, and the ugly",
+   "title_norm": "a survey on large language model llm security and privacy the good the bad and the ugly",
+   "first_surname": "Yao",
+   "year": 2023,
+   "arxiv": [
+    "2312.02003"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yifan Yao, Jinhao Duan, Kaidi Xu, Yuanfang Cai, Eric Sun, and Yue Zhang. A survey on large language model (llm) security and privacy: The good, the bad, and the ugly. arXiv preprint arXiv:2312.02003, 1, 2023b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_security2",
+   "title": "Survey of vulnerabilities in large language models revealed by adversarial attacks",
+   "title_norm": "survey of vulnerabilities in large language models revealed by adversarial attacks",
+   "first_surname": "Shayegani",
+   "year": 2023,
+   "arxiv": [
+    "2310.10844"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Erfan Shayegani, Md Abdullah Al Mamun, Yu Fu, Pedram Zaree, Yue Dong, and Nael Abu-Ghazaleh. Survey of vulnerabilities in large language models revealed by adversarial attacks. arXiv preprint arXiv:2310.10844, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_security3",
+   "title": "Privacy issues in large language models: A survey",
+   "title_norm": "privacy issues in large language models a survey",
+   "first_surname": "Neel",
+   "year": 2023,
+   "arxiv": [
+    "2312.06717"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Seth Neel and Peter Chang. Privacy issues in large language models: A survey. arXiv preprint arXiv:2312.06717, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_security4",
+   "title": "Identifying and mitigating privacy risks stemming from language models: A survey",
+   "title_norm": "identifying and mitigating privacy risks stemming from language models a survey",
+   "first_surname": "Smith",
+   "year": 2023,
+   "arxiv": [
+    "2310.01424"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Victoria Smith, Ali Shahin Shamsabadi, Carolyn Ashurst, and Adrian Weller. Identifying and mitigating privacy risks stemming from language models: A survey. arXiv preprint arXiv:2310.01424, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_security5",
+   "title": "Attacks, defenses and evaluations for llm conversation safety: A survey",
+   "title_norm": "attacks defenses and evaluations for llm conversation safety a survey",
+   "first_surname": "Dong",
+   "year": 2024,
+   "arxiv": [
+    "2402.09283"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhichen Dong, Zhanhui Zhou, Chao Yang, Jing Shao, and Yu Qiao. Attacks, defenses and evaluations for llm conversation safety: A survey. arXiv preprint arXiv:2402.09283, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_security6",
+   "title": "Security and privacy challenges of large language models: A survey",
+   "title_norm": "security and privacy challenges of large language models a survey",
+   "first_surname": "Das",
+   "year": 2024,
+   "arxiv": [
+    "2402.00888"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Badhan Chandra Das, M Hadi Amini, and Yanzhao Wu. Security and privacy challenges of large language models: A survey. arXiv preprint arXiv:2402.00888, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm1",
+   "title": "A survey of large language models",
+   "title_norm": "a survey of large language models",
+   "first_surname": "Zhao",
+   "year": 2023,
+   "arxiv": [
+    "2303.18223"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wayne Xin Zhao, Kun Zhou, Junyi Li, Tianyi Tang, Xiaolei Wang, Yupeng Hou, Yingqian Min, Beichen Zhang, Junjie Zhang, Zican Dong, et al. A survey of large language models. arXiv preprint arXiv:2303.18223, 2023b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm2",
+   "title": "A survey on large language models: Applications, challenges, limitations, and practical usage",
+   "title_norm": "a survey on large language models applications challenges limitations and practical usage",
+   "first_surname": "Hadi",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Muhammad Usman Hadi, Rizwan Qureshi, Abbas Shah, Muhammad Irfan, Anas Zafar, Muhammad Bilal Shaikh, Naveed Akhtar, Jia Wu, Seyedali Mirjalili, et al. A survey on large language models: Applications, challenges, limitations, and practical usage. Authorea Preprints, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm3",
+   "title": "Recent advances in natural language processing via large pre-trained language models: A survey",
+   "title_norm": "recent advances in natural language processing via large pre trained language models a survey",
+   "first_surname": "Min",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Bonan Min, Hayley Ross, Elior Sulem, Amir Pouran Ben Veyseh, Thien Huu Nguyen, Oscar Sainz, Eneko Agirre, Ilana Heintz, and Dan Roth. Recent advances in natural language processing via large pre-trained language models: A survey. ACM Computing Surveys, 56 (2): 1–40, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_augment",
+   "title": "Augmented language models: a survey",
+   "title_norm": "augmented language models a survey",
+   "first_surname": "Mialon",
+   "year": 2023,
+   "arxiv": [
+    "2302.07842"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Grégoire Mialon, Roberto Dessì, Maria Lomeli, Christoforos Nalmpantis, Ram Pasunuru, Roberta Raileanu, Baptiste Rozière, Timo Schick, Jane Dwivedi-Yu, Asli Celikyilmaz, et al. Augmented language models: a survey. arXiv preprint arXiv:2302.07842, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_agent_planning",
+   "title": "Understanding the planning of llm agents: A survey",
+   "title_norm": "understanding the planning of llm agents a survey",
+   "first_surname": "Huang",
+   "year": 2024,
+   "arxiv": [
+    "2402.02716"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xu Huang, Weiwen Liu, Xiaolong Chen, Xingmei Wang, Hao Wang, Defu Lian, Yasheng Wang, Ruiming Tang, and Enhong Chen. Understanding the planning of llm agents: A survey. arXiv preprint arXiv:2402.02716, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_agent4",
+   "title": "Large language model based multi-agents: A survey of progress and challenges",
+   "title_norm": "large language model based multi agents a survey of progress and challenges",
+   "first_surname": "Guo",
+   "year": 2024,
+   "arxiv": [
+    "2402.01680"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Taicheng Guo, Xiuying Chen, Yaqi Wang, Ruidi Chang, Shichao Pei, Nitesh V Chawla, Olaf Wiest, and Xiangliang Zhang. Large language model based multi-agents: A survey of progress and challenges. arXiv preprint arXiv:2402.01680, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_agent3",
+   "title": "Personal llm agents: Insights and survey about the capability, efficiency and security",
+   "title_norm": "personal llm agents insights and survey about the capability efficiency and security",
+   "first_surname": "Li",
+   "year": 2024,
+   "arxiv": [
+    "2401.05459"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yuanchun Li, Hao Wen, Weijun Wang, Xiangyu Li, Yizhen Yuan, Guohong Liu, Jiacheng Liu, Wenxing Xu, Xiang Wang, Yi Sun, et al. Personal llm agents: Insights and survey about the capability, efficiency and security. arXiv preprint arXiv:2401.05459, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_agent5",
+   "title": "An in-depth survey of large language model-based artificial intelligence agents",
+   "title_norm": "an in depth survey of large language model based artificial intelligence agents",
+   "first_surname": "Zhao",
+   "year": 2023,
+   "arxiv": [
+    "2309.14365"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Pengyu Zhao, Zijian Jin, and Ning Cheng. An in-depth survey of large language model-based artificial intelligence agents. arXiv preprint arXiv:2309.14365, 2023c.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_agent6",
+   "title": "Exploring large language model based intelligent agents: Definitions, methods, and prospects",
+   "title_norm": "exploring large language model based intelligent agents definitions methods and prospects",
+   "first_surname": "Cheng",
+   "year": 2024,
+   "arxiv": [
+    "2401.03428"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yuheng Cheng, Ceyao Zhang, Zhengwen Zhang, Xiangrui Meng, Sirui Hong, Wenhao Li, Zihao Wang, Zekai Wang, Feng Yin, Junhua Zhao, et al. Exploring large language model based intelligent agents: Definitions, methods, and prospects. arXiv preprint arXiv:2401.03428, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_agent7",
+   "title": "Agent ai: Surveying the horizons of multimodal interaction",
+   "title_norm": "agent ai surveying the horizons of multimodal interaction",
+   "first_surname": "Durante",
+   "year": 2024,
+   "arxiv": [
+    "2401.03568"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zane Durante, Qiuyuan Huang, Naoki Wake, Ran Gong, Jae Sung Park, Bidipta Sarkar, Rohan Taori, Yusuke Noda, Demetri Terzopoulos, Yejin Choi, et al. Agent ai: Surveying the horizons of multimodal interaction. arXiv preprint arXiv:2401.03568, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_agent8",
+   "title": "Llm as os (llmao), agents as apps: Envisioning aios, agents and the aios-agent ecosystem",
+   "title_norm": "llm as os llmao agents as apps envisioning aios agents and the aios agent ecosystem",
+   "first_surname": "Ge",
+   "year": 2023,
+   "arxiv": [
+    "2312.03815"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yingqiang Ge, Yujie Ren, Wenyue Hua, Shuyuan Xu, Juntao Tan, and Yongfeng Zhang. Llm as os (llmao), agents as apps: Envisioning aios, agents and the aios-agent ecosystem. arXiv preprint arXiv:2312.03815, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_llm_efficiency4",
+   "title": "Delta tuning: A comprehensive study of parameter efficient methods for pre-trained language models",
+   "title_norm": "delta tuning a comprehensive study of parameter efficient methods for pre trained language models",
+   "first_surname": "Ding",
+   "year": 2022,
+   "arxiv": [
+    "2203.06904"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ning Ding, Yujia Qin, Guang Yang, Fuchao Wei, Zonghan Yang, Yusheng Su, Shengding Hu, Yulin Chen, Chi-Min Chan, Weize Chen, et al. Delta tuning: A comprehensive study of parameter efficient methods for pre-trained language models. arXiv preprint arXiv:2203.06904, 2022.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "expel",
+   "title": "Expel: Llm agents are experiential learners",
+   "title_norm": "expel llm agents are experiential learners",
+   "first_surname": "Zhao",
+   "year": 2023,
+   "arxiv": [
+    "2308.10144"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Andrew Zhao, Daniel Huang, Quentin Xu, Matthieu Lin, Yong-Jin Liu, and Gao Huang. Expel: Llm agents are experiential learners. arXiv preprint arXiv:2308.10144, 2023d.",
+   "gt_cites": 8,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "generative_agents",
+   "title": "Generative agents: Interactive simulacra of human behavior",
+   "title_norm": "generative agents interactive simulacra of human behavior",
+   "first_surname": "Park",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Joon Sung Park, Joseph O'Brien, Carrie Jun Cai, Meredith Ringel Morris, Percy Liang, and Michael S Bernstein. Generative agents: Interactive simulacra of human behavior. In Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology, pages 1–22, 2023.",
+   "gt_cites": 8,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "solso1979cognitive",
+   "title": "Cognitive psychology",
+   "title_norm": "cognitive psychology",
+   "first_surname": "Solso",
+   "year": 1979,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Robert L Solso and Jerome Kagan. Cognitive psychology. Houghton Mifflin Harcourt P, 1979.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "craik1972levels",
+   "title": "Levels of processing: A framework for memory research",
+   "title_norm": "levels of processing a framework for memory research",
+   "first_surname": "Craik",
+   "year": 1972,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Fergus IM Craik and Robert S Lockhart. Levels of processing: A framework for memory research. Journal of verbal learning and verbal behavior, 11 (6): 671–684, 1972.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "leydesdorff2017memory",
+   "title": "Memory cultures: Memory, subjectivity and recognition",
+   "title_norm": "memory cultures memory subjectivity and recognition",
+   "first_surname": "Leydesdorff",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Selma Leydesdorff. Memory cultures: Memory, subjectivity and recognition. Routledge, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "johnson1983mental",
+   "title": "Mental models: Towards a cognitive science of language, inference, and consciousness",
+   "title_norm": "mental models towards a cognitive science of language inference and consciousness",
+   "first_surname": "Johnson-Laird",
+   "year": 1983,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Philip Nicholas Johnson-Laird. Mental models: Towards a cognitive science of language, inference, and consciousness. Number 6. Harvard University Press, 1983.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "laird2019soar",
+   "title": "The Soar cognitive architecture",
+   "title_norm": "the soar cognitive architecture",
+   "first_surname": "Laird",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "John E Laird. The Soar cognitive architecture. MIT press, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "sun2001duality",
+   "title": "Duality of the mind: A bottom-up approach toward cognition",
+   "title_norm": "duality of the mind a bottom up approach toward cognition",
+   "first_surname": "Sun",
+   "year": 2001,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ron Sun. Duality of the mind: A bottom-up approach toward cognition. Psychology Press, 2001.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_rl",
+   "title": "Reinforcement learning: An introduction",
+   "title_norm": "reinforcement learning an introduction",
+   "first_surname": "Sutton",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Richard S Sutton and Andrew G Barto. Reinforcement learning: An introduction. MIT press, 2018.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "synapse",
+   "title": "Synapse: Trajectory-as-exemplar prompting with memory for computer control",
+   "title_norm": "synapse trajectory as exemplar prompting with memory for computer control",
+   "first_surname": "Zheng",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Longtao Zheng, Rundong Wang, Xinrun Wang, and Bo An. Synapse: Trajectory-as-exemplar prompting with memory for computer control. In NeurIPS 2023 Foundation Models for Decision Making Workshop, 2023b.",
+   "gt_cites": 6,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "montazeralghaem2020reinforcement",
+   "title": "A reinforcement learning framework for relevance feedback",
+   "title_norm": "a reinforcement learning framework for relevance feedback",
+   "first_surname": "Montazeralghaem",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ali Montazeralghaem, Hamed Zamani, and James Allan. A reinforcement learning framework for relevance feedback. In Proceedings of the 43rd international acm sigir conference on research and development in information retrieval, pages 59–68, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gitm",
+   "title": "Ghost in the minecraft: Generally capable agents for open-world enviroments via large language models with text-based knowledge and memory",
+   "title_norm": "ghost in the minecraft generally capable agents for open world enviroments via large language models with text based knowledge and memory",
+   "first_surname": "Zhu",
+   "year": 2023,
+   "arxiv": [
+    "2305.17144"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xizhou Zhu, Yuntao Chen, Hao Tian, Chenxin Tao, Weijie Su, Chenyu Yang, Gao Huang, Bin Li, Lewei Lu, Xiaogang Wang, et al. Ghost in the minecraft: Generally capable agents for open-world enviroments via large language models with text-based knowledge and memory. arXiv preprint arXiv:2305.17144, 2023c.",
+   "gt_cites": 10,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "memochat",
+   "title": "Memochat: Tuning llms to use memos for consistent long-range open-domain conversation",
+   "title_norm": "memochat tuning llms to use memos for consistent long range open domain conversation",
+   "first_surname": "Lu",
+   "year": 2023,
+   "arxiv": [
+    "2308.08239"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Junru Lu, Siyu An, Mingbao Lin, Gabriele Pergola, Yulan He, Di Yin, Xing Sun, and Yunsheng Wu. Memochat: Tuning llms to use memos for consistent long-range open-domain conversation. arXiv preprint arXiv:2308.08239, 2023.",
+   "gt_cites": 12,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "recagent",
+   "title": "When large language model based agent meets user behavior analysis: A novel user simulation paradigm",
+   "title_norm": "when large language model based agent meets user behavior analysis a novel user simulation paradigm",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Lei Wang, Jingsen Zhang, Hao Yang, Zhiyuan Chen, Jiakai Tang, Zeyu Zhang, Xu Chen, Yankai Lin, Ruihua Song, Wayne Xin Zhao, Jun Xu, Zhicheng Dou, Jun Wang, and Ji-Rong Wen. When large language model based agent meets user behavior analysis: A novel user simulation paradigm, 2023g.",
+   "gt_cites": 9,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chatdb",
+   "title": "Chatdb: Augmenting llms with databases as their symbolic memory",
+   "title_norm": "chatdb augmenting llms with databases as their symbolic memory",
+   "first_surname": "Hu",
+   "year": 2023,
+   "arxiv": [
+    "2306.03901"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chenxu Hu, Jie Fu, Chenzhuang Du, Simian Luo, Junbo Zhao, and Hang Zhao. Chatdb: Augmenting llms with databases as their symbolic memory. arXiv preprint arXiv:2306.03901, 2023.",
+   "gt_cites": 7,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "tim",
+   "title": "Think-in-memory: Recalling and post-thinking enable llms with long-term memory",
+   "title_norm": "think in memory recalling and post thinking enable llms with long term memory",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [
+    "2311.08719"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Lei Liu, Xiaoyan Yang, Yue Shen, Binbin Hu, Zhiqiang Zhang, Jinjie Gu, and Guannan Zhang. Think-in-memory: Recalling and post-thinking enable llms with long-term memory. arXiv preprint arXiv:2311.08719, 2023b.",
+   "gt_cites": 8,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "scm",
+   "title": "Unleashing infinite-length input capacity for large-scale language models with self-controlled memory system",
+   "title_norm": "unleashing infinite length input capacity for large scale language models with self controlled memory system",
+   "first_surname": "Liang",
+   "year": 2023,
+   "arxiv": [
+    "2304.13343"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xinnian Liang, Bing Wang, Hui Huang, Shuangzhi Wu, Peihao Wu, Lu Lu, Zejun Ma, and Zhoujun Li. Unleashing infinite-length input capacity for large-scale language models with self-controlled memory system. arXiv preprint arXiv:2304.13343, 2023.",
+   "gt_cites": 7,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "voyager",
+   "title": "Voyager: An open-ended embodied agent with large language models",
+   "title_norm": "voyager an open ended embodied agent with large language models",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2305.16291"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi Fan, and Anima Anandkumar. Voyager: An open-ended embodied agent with large language models. arXiv preprint arXiv:2305.16291, 2023h.",
+   "gt_cites": 9,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "memgpt",
+   "title": "Memgpt: Towards llms as operating systems",
+   "title_norm": "memgpt towards llms as operating systems",
+   "first_surname": "Packer",
+   "year": 2023,
+   "arxiv": [
+    "2310.08560"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Charles Packer, Vivian Fang, Shishir G Patil, Kevin Lin, Sarah Wooders, and Joseph E Gonzalez. Memgpt: Towards llms as operating systems. arXiv preprint arXiv:2310.08560, 2023.",
+   "gt_cites": 9,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mpc",
+   "title": "Prompted llms as chatbot modules for long open-domain conversation",
+   "title_norm": "prompted llms as chatbot modules for long open domain conversation",
+   "first_surname": "Lee",
+   "year": 2023,
+   "arxiv": [
+    "2305.04533"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Gibbeum Lee, Volker Hartmann, Jongho Park, Dimitris Papailiopoulos, and Kangwook Lee. Prompted llms as chatbot modules for long open-domain conversation. arXiv preprint arXiv:2305.04533, 2023.",
+   "gt_cites": 10,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "recmind",
+   "title": "Recmind: Large language model powered agent for recommendation",
+   "title_norm": "recmind large language model powered agent for recommendation",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2308.14296"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yancheng Wang, Ziyan Jiang, Zheng Chen, Fan Yang, Yingxue Zhou, Eunah Cho, Xing Fan, Xiaojiang Huang, Yanbin Lu, and Yingzhen Yang. Recmind: Large language model powered agent for recommendation. arXiv preprint arXiv:2308.14296, 2023i.",
+   "gt_cites": 6,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "retroformer",
+   "title": "Retroformer: Retrospective large language agents with policy gradient optimization",
+   "title_norm": "retroformer retrospective large language agents with policy gradient optimization",
+   "first_surname": "Yao",
+   "year": 2023,
+   "arxiv": [
+    "2308.02151"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Weiran Yao, Shelby Heinecke, Juan Carlos Niebles, Zhiwei Liu, Yihao Feng, Le Xue, Rithesh Murthy, Zeyuan Chen, Jianguo Zhang, Devansh Arpit, et al. Retroformer: Retrospective large language agents with policy gradient optimization. arXiv preprint arXiv:2308.02151, 2023c.",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "react",
+   "title": "React: Synergizing reasoning and acting in language models",
+   "title_norm": "react synergizing reasoning and acting in language models",
+   "first_surname": "Yao",
+   "year": 2022,
+   "arxiv": [
+    "2210.03629"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao. React: Synergizing reasoning and acting in language models. arXiv preprint arXiv:2210.03629, 2022.",
+   "gt_cites": 7,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "character_llm",
+   "title": "Character-llm: A trainable agent for role-playing",
+   "title_norm": "character llm a trainable agent for role playing",
+   "first_surname": "Shao",
+   "year": 2023,
+   "arxiv": [
+    "2310.10158"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yunfan Shao, Linyang Li, Junqi Dai, and Xipeng Qiu. Character-llm: A trainable agent for role-playing. arXiv preprint arXiv:2310.10158, 2023.",
+   "gt_cites": 7,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mac",
+   "title": "Online adaptation of language models with a memory of amortized contexts",
+   "title_norm": "online adaptation of language models with a memory of amortized contexts",
+   "first_surname": "Tack",
+   "year": 2024,
+   "arxiv": [
+    "2403.04317"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jihoon Tack, Jaehyung Kim, Eric Mitchell, Jinwoo Shin, Yee Whye Teh, and Jonathan Richard Schwarz. Online adaptation of language models with a memory of amortized contexts. arXiv preprint arXiv:2403.04317, 2024.",
+   "gt_cites": 6,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huatuo",
+   "title": "Huatuo: Tuning llama model with chinese medical knowledge",
+   "title_norm": "huatuo tuning llama model with chinese medical knowledge",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2304.06975"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Haochun Wang, Chi Liu, Nuwa Xi, Zewen Qiang, Sendong Zhao, Bing Qin, and Ting Liu. Huatuo: Tuning llama model with chinese medical knowledge. arXiv preprint arXiv:2304.06975, 2023j.",
+   "gt_cites": 8,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "interecagent",
+   "title": "Recommender ai agent: Integrating large language models for interactive recommendations",
+   "title_norm": "recommender ai agent integrating large language models for interactive recommendations",
+   "first_surname": "Huang",
+   "year": 2023,
+   "arxiv": [
+    "2308.16505"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xu Huang, Jianxun Lian, Yuxuan Lei, Jing Yao, Defu Lian, and Xing Xie. Recommender ai agent: Integrating large language models for interactive recommendations. arXiv preprint arXiv:2308.16505, 2023c.",
+   "gt_cites": 6,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "metaagents",
+   "title": "Metaagents: Simulating interactions of human behaviors for llm-based task-oriented coordination via collaborative generative agents",
+   "title_norm": "metaagents simulating interactions of human behaviors for llm based task oriented coordination via collaborative generative agents",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2310.06500"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yuan Li, Yixuan Zhang, and Lichao Sun. Metaagents: Simulating interactions of human behaviors for llm-based task-oriented coordination via collaborative generative agents. arXiv preprint arXiv:2310.06500, 2023d.",
+   "gt_cites": 8,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "tptu",
+   "title": "Tptu: Task planning and tool usage of large language model-based ai agents",
+   "title_norm": "tptu task planning and tool usage of large language model based ai agents",
+   "first_surname": "Ruan",
+   "year": 2023,
+   "arxiv": [
+    "2308.03427"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jingqing Ruan, Yihong Chen, Bin Zhang, Zhiwei Xu, Tianpeng Bao, Guoqing Du, Shiwei Shi, Hangyu Mao, Xingyu Zeng, and Rui Zhao. Tptu: Task planning and tool usage of large language model-based ai agents. arXiv preprint arXiv:2308.03427, 2023.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "tptu_v2",
+   "title": "Tptu-v2: Boosting task planning and tool usage of large language model-based agents in real-world systems",
+   "title_norm": "tptu v2 boosting task planning and tool usage of large language model based agents in real world systems",
+   "first_surname": "Kong",
+   "year": 2023,
+   "arxiv": [
+    "2311.11315"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yilun Kong, Jingqing Ruan, Yihong Chen, Bin Zhang, Tianpeng Bao, Shiwei Shi, Guoqing Du, Xiaoru Hu, Hangyu Mao, Ziyue Li, et al. Tptu-v2: Boosting task planning and tool usage of large language model-based agents in real-world systems. arXiv preprint arXiv:2311.11315, 2023.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "metagpt",
+   "title": "Metagpt: Meta programming for multi-agent collaborative framework",
+   "title_norm": "metagpt meta programming for multi agent collaborative framework",
+   "first_surname": "Hong",
+   "year": 2023,
+   "arxiv": [
+    "2308.00352"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Sirui Hong, Xiawu Zheng, Jonathan Chen, Yuheng Cheng, Jinlin Wang, Ceyao Zhang, Zili Wang, Steven Ka Shing Yau, Zijuan Lin, Liyang Zhou, et al. Metagpt: Meta programming for multi-agent collaborative framework. arXiv preprint arXiv:2308.00352, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "investlm",
+   "title": "Investlm: A large language model for investment using financial domain instruction tuning",
+   "title_norm": "investlm a large language model for investment using financial domain instruction tuning",
+   "first_surname": "Yang",
+   "year": 2023,
+   "arxiv": [
+    "2309.13064"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yi Yang, Yixuan Tang, and Kar Yan Tam. Investlm: A large language model for investment using financial domain instruction tuning. arXiv preprint arXiv:2309.13064, 2023c.",
+   "gt_cites": 7,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "codeagent",
+   "title": "Codeagent: Enhancing code generation with tool-integrated agent systems for real-world repo-level coding challenges",
+   "title_norm": "codeagent enhancing code generation with tool integrated agent systems for real world repo level coding challenges",
+   "first_surname": "Zhang",
+   "year": 2024,
+   "arxiv": [
+    "2401.07339"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Kechi Zhang, Jia Li, Ge Li, Xianjie Shi, and Zhi Jin. Codeagent: Enhancing code generation with tool-integrated agent systems for real-world repo-level coding challenges. arXiv preprint arXiv:2401.07339, 2024b.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chatdoctor",
+   "title": "Chatdoctor: A medical chat model fine-tuned on llama model using medical domain knowledge",
+   "title_norm": "chatdoctor a medical chat model fine tuned on llama model using medical domain knowledge",
+   "first_surname": "Yunxiang",
+   "year": 2023,
+   "arxiv": [
+    "2303.14070"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Li Yunxiang, Li Zihan, Zhang Kai, Dan Ruilong, and Zhang You. Chatdoctor: A medical chat model fine-tuned on llama model using medical domain knowledge. arXiv preprint arXiv:2303.14070, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "longchat",
+   "title": "How long can context length of open-source llms truly promise?",
+   "title_norm": "how long can context length of open source llms truly promise",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Dacheng Li, Rulin Shao, Anze Xie, Ying Sheng, Lianmin Zheng, Joseph Gonzalez, Ion Stoica, Xuezhe Ma, and Hao Zhang. How long can context length of open-source llms truly promise? In NeurIPS 2023 Workshop on Instruction Tuning and Instruction Following, 2023e.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "memory_sandbox",
+   "title": "Memory sandbox: Transparent and interactive memory management for conversational agents",
+   "title_norm": "memory sandbox transparent and interactive memory management for conversational agents",
+   "first_surname": "Huang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ziheng Huang, Sebastian Gutierrez, Hemanth Kamana, and Stephen MacNeil. Memory sandbox: Transparent and interactive memory management for conversational agents. In Adjunct Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology, pages 1–3, 2023d.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "giraffe",
+   "title": "Giraffe: Adventures in expanding context lengths in llms",
+   "title_norm": "giraffe adventures in expanding context lengths in llms",
+   "first_surname": "Pal",
+   "year": 2023,
+   "arxiv": [
+    "2308.10882"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Arka Pal, Deep Karkhanis, Manley Roberts, Samuel Dooley, Arvind Sundararajan, and Siddartha Naidu. Giraffe: Adventures in expanding context lengths in llms. arXiv preprint arXiv:2308.10882, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "longllama",
+   "title": "Focused transformer: Contrastive training for context scaling",
+   "title_norm": "focused transformer contrastive training for context scaling",
+   "first_surname": "Tworkowski",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Szymon Tworkowski, Konrad Staniszewski, Mikołaj Pacek, Yuhuai Wu, Henryk Michalewski, and Piotr Miłoś. Focused transformer: Contrastive training for context scaling, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lost_in_the_middle",
+   "title": "Lost in the middle: How language models use long contexts",
+   "title_norm": "lost in the middle how language models use long contexts",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [
+    "2307.03172"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Nelson F Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, and Percy Liang. Lost in the middle: How language models use long contexts. arXiv preprint arXiv:2307.03172, 2023c.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "principle_of_locality",
+   "title": "The locality principle",
+   "title_norm": "the locality principle",
+   "first_surname": "Denning",
+   "year": 2005,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Peter J Denning. The locality principle. Communications of the ACM, 48 (7): 19–24, 2005.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ebbinghaus1885memory",
+   "title": "Memory: A contribution to experimental psychology, trans",
+   "title_norm": "memory a contribution to experimental psychology trans",
+   "first_surname": "Ebbinghaus",
+   "year": 1885,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Hermann Ebbinghaus. Memory: A contribution to experimental psychology, trans. HA Ruger & CE Bussenius. Teachers College.[rWvH], 1885.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "murre2015replication",
+   "title": "Replication and analysis of ebbinghaus’ forgetting curve",
+   "title_norm": "replication and analysis of ebbinghaus forgetting curve",
+   "first_surname": "Murre",
+   "year": 2015,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jaap MJ Murre and Joeri Dros. Replication and analysis of ebbinghaus’ forgetting curve. PloS one, 10 (7): e0120644, 2015.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "faiss",
+   "title": "Billion-scale similarity search with gpus",
+   "title_norm": "billion scale similarity search with gpus",
+   "first_surname": "Johnson",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jeff Johnson, Matthijs Douze, and Hervé Jégou. Billion-scale similarity search with gpus. IEEE Transactions on Big Data, 7 (3): 535–547, 2019.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "toolformer",
+   "title": "Toolformer: Language models can teach themselves to use tools",
+   "title_norm": "toolformer language models can teach themselves to use tools",
+   "first_surname": "Schick",
+   "year": 2023,
+   "arxiv": [
+    "2302.04761"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, Roberta Raileanu, Maria Lomeli, Luke Zettlemoyer, Nicola Cancedda, and Thomas Scialom. Toolformer: Language models can teach themselves to use tools. arXiv preprint arXiv:2302.04761, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "toolllm",
+   "title": "Toolllm: Facilitating large language models to master 16000+ real-world apis",
+   "title_norm": "toolllm facilitating large language models to master 16000 real world apis",
+   "first_surname": "Qin",
+   "year": 2023,
+   "arxiv": [
+    "2307.16789"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yujia Qin, Shihao Liang, Yining Ye, Kunlun Zhu, Lan Yan, Yaxi Lu, Yankai Lin, Xin Cong, Xiangru Tang, Bill Qian, et al. Toolllm: Facilitating large language models to master 16000+ real-world apis. arXiv preprint arXiv:2307.16789, 2023b.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "llama",
+   "title": "Llama: Open and efficient foundation language models",
+   "title_norm": "llama open and efficient foundation language models",
+   "first_surname": "Touvron",
+   "year": 2023,
+   "arxiv": [
+    "2302.13971"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, et al. Llama: Open and efficient foundation language models. arXiv preprint arXiv:2302.13971, 2023.",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "tora",
+   "title": "Tora: A tool-integrated reasoning agent for mathematical problem solving",
+   "title_norm": "tora a tool integrated reasoning agent for mathematical problem solving",
+   "first_surname": "Gou",
+   "year": 2023,
+   "arxiv": [
+    "2309.17452"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhibin Gou, Zhihong Shao, Yeyun Gong, Yujiu Yang, Minlie Huang, Nan Duan, Weizhu Chen, et al. Tora: A tool-integrated reasoning agent for mathematical problem solving. arXiv preprint arXiv:2309.17452, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "doctorglm",
+   "title": "Doctorglm: Fine-tuning your chinese doctor is not a herculean task",
+   "title_norm": "doctorglm fine tuning your chinese doctor is not a herculean task",
+   "first_surname": "Xiong",
+   "year": 2023,
+   "arxiv": [
+    "2304.01097"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Honglin Xiong, Sheng Wang, Yitao Zhu, Zihao Zhao, Yuxiao Liu, Qian Wang, and Dinggang Shen. Doctorglm: Fine-tuning your chinese doctor is not a herculean task. arXiv preprint arXiv:2304.01097, 2023.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chatglm",
+   "title": "Glm-130b: An open bilingual pre-trained model",
+   "title_norm": "glm 130b an open bilingual pre trained model",
+   "first_surname": "Zeng",
+   "year": 2022,
+   "arxiv": [
+    "2210.02414"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Aohan Zeng, Xiao Liu, Zhengxiao Du, Zihan Wang, Hanyu Lai, Ming Ding, Zhuoyi Yang, Yifan Xu, Wendi Zheng, Xiao Xia, et al. Glm-130b: An open bilingual pre-trained model. arXiv preprint arXiv:2210.02414, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lora",
+   "title": "Lora: Low-rank adaptation of large language models",
+   "title_norm": "lora low rank adaptation of large language models",
+   "first_surname": "Hu",
+   "year": 2021,
+   "arxiv": [
+    "2106.09685"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Edward J Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen. Lora: Low-rank adaptation of large language models. arXiv preprint arXiv:2106.09685, 2021.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "radiology_gpt",
+   "title": "Radiology-gpt: A large language model for radiology",
+   "title_norm": "radiology gpt a large language model for radiology",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [
+    "2306.08666"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhengliang Liu, Aoxiao Zhong, Yiwei Li, Longtao Yang, Chao Ju, Zihao Wu, Chong Ma, Peng Shu, Cheng Chen, Sekeun Kim, et al. Radiology-gpt: A large language model for radiology. arXiv preprint arXiv:2306.08666, 2023d.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "knowledgeeditor",
+   "title": "Editing factual knowledge in language models",
+   "title_norm": "editing factual knowledge in language models",
+   "first_surname": "De Cao",
+   "year": 2021,
+   "arxiv": [
+    "2104.08164"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Nicola De Cao, Wilker Aziz, and Ivan Titov. Editing factual knowledge in language models. arXiv preprint arXiv:2104.08164, 2021.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mend",
+   "title": "Fast model editing at scale",
+   "title_norm": "fast model editing at scale",
+   "first_surname": "Mitchell",
+   "year": 2021,
+   "arxiv": [
+    "2110.11309"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, and Christopher D Manning. Fast model editing at scale. arXiv preprint arXiv:2110.11309, 2021.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "personalityedit",
+   "title": "Editing personality for large language models",
+   "title_norm": "editing personality for large language models",
+   "first_surname": "Mao",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Shengyu Mao, Ningyu Zhang, Xiaohan Wang, Mengru Wang, Yunzhi Yao, Yong Jiang, Pengjun Xie, Fei Huang, and Huajun Chen. Editing personality for large language models. 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "app_paper",
+   "title": "Neighboring perturbations of knowledge editing on large language models",
+   "title_norm": "neighboring perturbations of knowledge editing on large language models",
+   "first_surname": "Ma",
+   "year": 2024,
+   "arxiv": [
+    "2401.17623"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jun-Yu Ma, Jia-Chen Gu, Ningyu Zhang, and Zhen-Hua Ling. Neighboring perturbations of knowledge editing on large language models. arXiv preprint arXiv:2401.17623, 2024.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dinm",
+   "title": "Detoxifying large language models via knowledge editing",
+   "title_norm": "detoxifying large language models via knowledge editing",
+   "first_surname": "Wang",
+   "year": 2024,
+   "arxiv": [
+    "2403.14472"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Mengru Wang, Ningyu Zhang, Ziwen Xu, Zekun Xi, Shumin Deng, Yunzhi Yao, Qishen Zhang, Linyi Yang, Jindong Wang, and Huajun Chen. Detoxifying large language models via knowledge editing. arXiv preprint arXiv:2403.14472, 2024d.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zeroscrolls",
+   "title": "Zeroscrolls: A zero-shot benchmark for long text understanding",
+   "title_norm": "zeroscrolls a zero shot benchmark for long text understanding",
+   "first_surname": "Shaham",
+   "year": 2023,
+   "arxiv": [
+    "2305.14196"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Uri Shaham, Maor Ivgi, Avia Efrat, Jonathan Berant, and Omer Levy. Zeroscrolls: A zero-shot benchmark for long text understanding. arXiv preprint arXiv:2305.14196, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "longbench",
+   "title": "Longbench: A bilingual, multitask benchmark for long context understanding",
+   "title_norm": "longbench a bilingual multitask benchmark for long context understanding",
+   "first_surname": "Bai",
+   "year": 2023,
+   "arxiv": [
+    "2308.14508"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yushi Bai, Xin Lv, Jiajie Zhang, Hongchang Lyu, Jiankai Tang, Zhidian Huang, Zhengxiao Du, Xiao Liu, Aohan Zeng, Lei Hou, et al. Longbench: A bilingual, multitask benchmark for long context understanding. arXiv preprint arXiv:2308.14508, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "longeval",
+   "title": "How long can context length of open-source llms truly promise?",
+   "title_norm": "how long can context length of open source llms truly promise",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Dacheng Li, Rulin Shao, Anze Xie, Ying Sheng, Lianmin Zheng, Joseph Gonzalez, Ion Stoica, Xuezhe Ma, and Hao Zhang. How long can context length of open-source llms truly promise? In NeurIPS 2023 Workshop on Instruction Tuning and Instruction Following, 2023f.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "alfworld",
+   "title": "Alfworld: Aligning text and embodied environments for interactive learning",
+   "title_norm": "alfworld aligning text and embodied environments for interactive learning",
+   "first_surname": "Shridhar",
+   "year": 2020,
+   "arxiv": [
+    "2010.03768"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Mohit Shridhar, Xingdi Yuan, Marc-Alexandre Côté, Yonatan Bisk, Adam Trischler, and Matthew Hausknecht. Alfworld: Aligning text and embodied environments for interactive learning. arXiv preprint arXiv:2010.03768, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "rtlfixer",
+   "title": "Rtlfixer: Automatically fixing rtl syntax errors with large language models",
+   "title_norm": "rtlfixer automatically fixing rtl syntax errors with large language models",
+   "first_surname": "Tsai",
+   "year": 2023,
+   "arxiv": [
+    "2311.16543"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "YunDa Tsai, Mingjie Liu, and Haoxing Ren. Rtlfixer: Automatically fixing rtl syntax errors with large language models. arXiv preprint arXiv:2311.16543, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chatharuhi",
+   "title": "Chatharuhi: Reviving anime character in reality via large language model",
+   "title_norm": "chatharuhi reviving anime character in reality via large language model",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2308.09597"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Cheng Li, Ziang Leng, Chenxi Yan, Junyi Shen, Hao Wang, Weishi Mi, Yaying Fei, Xiaoyang Feng, Song Yan, HaoSheng Wang, et al. Chatharuhi: Reviving anime character in reality via large language model. arXiv preprint arXiv:2308.09597, 2023g.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gamegpt",
+   "title": "Gamegpt: Multi-agent collaborative framework for game development",
+   "title_norm": "gamegpt multi agent collaborative framework for game development",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [
+    "2310.08067"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Dake Chen, Hanbin Wang, Yunhao Huo, Yuzhao Li, and Haoyang Zhang. Gamegpt: Multi-agent collaborative framework for game development. arXiv preprint arXiv:2310.08067, 2023a.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "rolellm",
+   "title": "Rolellm: Benchmarking, eliciting, and enhancing role-playing abilities of large language models",
+   "title_norm": "rolellm benchmarking eliciting and enhancing role playing abilities of large language models",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2310.00746"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zekun Moore Wang, Zhongyuan Peng, Haoran Que, Jiaheng Liu, Wangchunshu Zhou, Yuhan Wu, Hongcheng Guo, Ruitong Gan, Zehao Ni, Man Zhang, et al. Rolellm: Benchmarking, eliciting, and enhancing role-playing abilities of large language models. arXiv preprint arXiv:2310.00746, 2023k.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "narrativeplay",
+   "title": "Narrativeplay: Interactive narrative understanding",
+   "title_norm": "narrativeplay interactive narrative understanding",
+   "first_surname": "Zhao",
+   "year": 2023,
+   "arxiv": [
+    "2310.01459"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Runcong Zhao, Wenjia Zhang, Jiazheng Li, Lixing Zhu, Yanran Li, Yulan He, and Lin Gui. Narrativeplay: Interactive narrative understanding. arXiv preprint arXiv:2310.01459, 2023e.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "characterglm",
+   "title": "Characterglm: Customizing chinese conversational ai characters with large language models",
+   "title_norm": "characterglm customizing chinese conversational ai characters with large language models",
+   "first_surname": "Zhou",
+   "year": 2023,
+   "arxiv": [
+    "2311.16832"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jinfeng Zhou, Zhuang Chen, Dazhen Wan, Bosi Wen, Yi Song, Jifan Yu, Yongkang Huang, Libiao Peng, Jiaming Yang, Xiyao Xiao, et al. Characterglm: Customizing chinese conversational ai characters with large language models. arXiv preprint arXiv:2311.16832, 2023b.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lyfe_agents",
+   "title": "Lyfe agents: Generative agents for low-cost real-time social interactions",
+   "title_norm": "lyfe agents generative agents for low cost real time social interactions",
+   "first_surname": "Kaiya",
+   "year": 2023,
+   "arxiv": [
+    "2310.02172"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhao Kaiya, Michelangelo Naim, Jovana Kondic, Manuel Cortes, Jiaxin Ge, Shuying Luo, Guangyu Robert Yang, and Andrew Ahn. Lyfe agents: Generative agents for low-cost real-time social interactions. arXiv preprint arXiv:2310.02172, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhang2023agentcf",
+   "title": "Agentcf: Collaborative learning with autonomous language agents for recommender systems",
+   "title_norm": "agentcf collaborative learning with autonomous language agents for recommender systems",
+   "first_surname": "Zhang",
+   "year": 2023,
+   "arxiv": [
+    "2310.09233"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Junjie Zhang, Yupeng Hou, Ruobing Xie, Wenqi Sun, Julian McAuley, Wayne Xin Zhao, Leyu Lin, and Ji-Rong Wen. Agentcf: Collaborative learning with autonomous language agents for recommender systems. arXiv preprint arXiv:2310.09233, 2023c.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "waragent",
+   "title": "War and peace (waragent): Large language model-based multi-agent simulation of world wars",
+   "title_norm": "war and peace waragent large language model based multi agent simulation of world wars",
+   "first_surname": "Hua",
+   "year": 2023,
+   "arxiv": [
+    "2311.17227"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wenyue Hua, Lizhou Fan, Lingyao Li, Kai Mei, Jianchao Ji, Yingqiang Ge, Libby Hemphill, and Yongfeng Zhang. War and peace (waragent): Large language model-based multi-agent simulation of world wars. arXiv preprint arXiv:2311.17227, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "cmedknowqa",
+   "title": "Knowledge-tuning large language models with structured medical knowledge bases for reliable response generation in chinese",
+   "title_norm": "knowledge tuning large language models with structured medical knowledge bases for reliable response generation in chinese",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2309.04175"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Haochun Wang, Sendong Zhao, Zewen Qiang, Zijian Li, Nuwa Xi, Yanrui Du, MuZhen Cai, Haoqiang Guo, Yuhan Chen, Haoming Xu, et al. Knowledge-tuning large language models with structured medical knowledge bases for reliable response generation in chinese. arXiv preprint arXiv:2309.04175, 2023l.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ehragent",
+   "title": "Ehragent: Code empowers large language models for complex tabular reasoning on electronic health records",
+   "title_norm": "ehragent code empowers large language models for complex tabular reasoning on electronic health records",
+   "first_surname": "Shi",
+   "year": 2024,
+   "arxiv": [
+    "2401.07128"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wenqi Shi, Ran Xu, Yuchen Zhuang, Yue Yu, Jieyu Zhang, Hang Wu, Yuanda Zhu, Joyce Ho, Carl Yang, and May D Wang. Ehragent: Code empowers large language models for complex tabular reasoning on electronic health records. arXiv preprint arXiv:2401.07128, 2024.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "autogen",
+   "title": "Autogen: Enabling next-gen llm applications via multi-agent conversation framework",
+   "title_norm": "autogen enabling next gen llm applications via multi agent conversation framework",
+   "first_surname": "Wu",
+   "year": 2023,
+   "arxiv": [
+    "2308.08155"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, Shaokun Zhang, Erkang Zhu, Beibin Li, Li Jiang, Xiaoyun Zhang, and Chi Wang. Autogen: Enabling next-gen llm applications via multi-agent conversation framework. arXiv preprint arXiv:2308.08155, 2023b.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "tradinggpt",
+   "title": "Tradinggpt: Multi-agent system with layered memory and distinct characters for enhanced financial trading performance",
+   "title_norm": "tradinggpt multi agent system with layered memory and distinct characters for enhanced financial trading performance",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2309.03736"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yang Li, Yangyang Yu, Haohang Li, Zhi Chen, and Khaldoun Khashanah. Tradinggpt: Multi-agent system with layered memory and distinct characters for enhanced financial trading performance. arXiv preprint arXiv:2309.03736, 2023h.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "quantagent",
+   "title": "Quantagent: Seeking holy grail in trading by self-improving large language model",
+   "title_norm": "quantagent seeking holy grail in trading by self improving large language model",
+   "first_surname": "Wang",
+   "year": 2024,
+   "arxiv": [
+    "2402.03755"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Saizhuo Wang, Hang Yuan, Lionel M Ni, and Jian Guo. Quantagent: Seeking holy grail in trading by self-improving large language model. arXiv preprint arXiv:2402.03755, 2024e.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "finmem",
+   "title": "Finmem: A performance-enhanced llm trading agent with layered memory and character design",
+   "title_norm": "finmem a performance enhanced llm trading agent with layered memory and character design",
+   "first_surname": "Yu",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yangyang Yu, Haohang Li, Zhi Chen, Yuechen Jiang, Yang Li, Denghui Zhang, Rong Liu, Jordan W Suchow, and Khaldoun Khashanah. Finmem: A performance-enhanced llm trading agent with layered memory and character design. arXiv e-prints, pages arXiv–2311, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "koa2024learning",
+   "title": "Learning to generate explainable stock predictions using self-reflective large language models",
+   "title_norm": "learning to generate explainable stock predictions using self reflective large language models",
+   "first_surname": "Koa",
+   "year": 2024,
+   "arxiv": [
+    "2402.03659"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Kelvin JL Koa, Yunshan Ma, Ritchie Ng, and Tat-Seng Chua. Learning to generate explainable stock predictions using self-reflective large language models. arXiv preprint arXiv:2402.03659, 2024.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chemistx",
+   "title": "Chemist-x: Large language model-empowered agent for reaction condition recommendation in chemical synthesis",
+   "title_norm": "chemist x large language model empowered agent for reaction condition recommendation in chemical synthesis",
+   "first_surname": "Chen",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Kexin Chen, Junyou Li, Kunyi Wang, Yuyang Du, Jiahui Yu, Jiamin Lu, Lanqing Li, Jiezhong Qiu, Jianzhang Pan, Yi Huang, Qun Fang, Pheng Ann Heng, and Guangyong Chen. Chemist-x: Large language model-empowered agent for reaction condition recommendation in chemical synthesis, 2024.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "jarvis1",
+   "title": "Jarvis-1: Open-world multi-task agents with memory-augmented multimodal language models",
+   "title_norm": "jarvis 1 open world multi task agents with memory augmented multimodal language models",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2311.05997"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zihao Wang, Shaofei Cai, Anji Liu, Yonggang Jin, Jinbing Hou, Bowei Zhang, Haowei Lin, Zhaofeng He, Zilong Zheng, Yaodong Yang, et al. Jarvis-1: Open-world multi-task agents with memory-augmented multimodal language models. arXiv preprint arXiv:2311.05997, 2023m.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chemdfm",
+   "title": "Chemdfm: Dialogue foundation model for chemistry",
+   "title_norm": "chemdfm dialogue foundation model for chemistry",
+   "first_surname": "Zhao",
+   "year": 2024,
+   "arxiv": [
+    "2401.14818"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zihan Zhao, Da Ma, Lu Chen, Liangtai Sun, Zihao Li, Hongshen Xu, Zichen Zhu, Su Zhu, Shuai Fan, Guodong Shen, et al. Chemdfm: Dialogue foundation model for chemistry. arXiv preprint arXiv:2401.14818, 2024.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "larp",
+   "title": "Larp: Language-agent role play for open-world games",
+   "title_norm": "larp language agent role play for open world games",
+   "first_surname": "Yan",
+   "year": 2023,
+   "arxiv": [
+    "2312.17653"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ming Yan, Ruihao Li, Hao Zhang, Hao Wang, Zhilan Yang, and Ji Yan. Larp: Language-agent role play for open-world games. arXiv preprint arXiv:2312.17653, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "matchat",
+   "title": "Matchat: A large language model and application service platform for materials science",
+   "title_norm": "matchat a large language model and application service platform for materials science",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Zi-Yi Chen, Fan-Kai Xie, Meng Wan, Yang Yuan, Miao Liu, Zong-Guo Wang, Sheng Meng, and Yan-Gang Wang. Matchat: A large language model and application service platform for materials science. Chinese Physics B, 32 (11): 118104, 2023b.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2023large",
+   "title": "Large language model-empowered agents for simulating macroeconomic activities",
+   "title_norm": "large language model empowered agents for simulating macroeconomic activities",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2310.10436"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Nian Li, Chen Gao, Yong Li, and Qingmin Liao. Large language model-empowered agents for simulating macroeconomic activities. arXiv preprint arXiv:2310.10436, 2023i.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kwaiagents",
+   "title": "Kwaiagents: Generalized information-seeking agent system with large language models",
+   "title_norm": "kwaiagents generalized information seeking agent system with large language models",
+   "first_surname": "Pan",
+   "year": 2023,
+   "arxiv": [
+    "2312.04889"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Haojie Pan, Zepeng Zhai, Hao Yuan, Yaojia Lv, Ruiji Fu, Ming Liu, Zhongyuan Wang, and Bing Qin. Kwaiagents: Generalized information-seeking agent system with large language models. arXiv preprint arXiv:2312.04889, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "cmekg",
+   "title": "Preliminary study on the construction of chinese medical knowledge graph",
+   "title_norm": "preliminary study on the construction of chinese medical knowledge graph",
+   "first_surname": "Byambasuren",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Odma Byambasuren, Yunfei Yang, Zhifang Sui, Damai Dai, Baobao Chang, Sujian Li, and Hongying Zan. Preliminary study on the construction of chinese medical knowledge graph. Journal of Chinese Information Processing, 33 (10): 1–9, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "rcagent",
+   "title": "Rcagent: Cloud root cause analysis by autonomous agents with tool-augmented large language models",
+   "title_norm": "rcagent cloud root cause analysis by autonomous agents with tool augmented large language models",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2310.16340"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zefan Wang, Zichuan Liu, Yingying Zhang, Aoxiao Zhong, Lunting Fan, Lingfei Wu, and Qingsong Wen. Rcagent: Cloud root cause analysis by autonomous agents with tool-augmented large language models. arXiv preprint arXiv:2310.16340, 2023n.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "agent_om",
+   "title": "Agent-om: Leveraging large language models for ontology matching",
+   "title_norm": "agent om leveraging large language models for ontology matching",
+   "first_surname": "Qiang",
+   "year": 2023,
+   "arxiv": [
+    "2312.00326"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhangcheng Qiang, Weiqing Wang, and Kerry Taylor. Agent-om: Leveraging large language models for ontology matching. arXiv preprint arXiv:2312.00326, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dilu",
+   "title": "Dilu: A knowledge-driven approach to autonomous driving with large language models",
+   "title_norm": "dilu a knowledge driven approach to autonomous driving with large language models",
+   "first_surname": "Wen",
+   "year": 2023,
+   "arxiv": [
+    "2309.16292"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Licheng Wen, Daocheng Fu, Xin Li, Xinyu Cai, Tao Ma, Pinlong Cai, Min Dou, Botian Shi, Liang He, and Yu Qiao. Dilu: A knowledge-driven approach to autonomous driving with large language models. arXiv preprint arXiv:2309.16292, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "xuat",
+   "title": "Xuat-copilot: Multi-agent collaborative system for automated user acceptance testing with large language model",
+   "title_norm": "xuat copilot multi agent collaborative system for automated user acceptance testing with large language model",
+   "first_surname": "Wang",
+   "year": 2024,
+   "arxiv": [
+    "2401.02705"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhitao Wang, Wei Wang, Zirao Li, Long Wang, Can Yi, Xinjie Xu, Luyang Cao, Hanjing Su, Shouzhi Chen, and Jun Zhou. Xuat-copilot: Multi-agent collaborative system for automated user acceptance testing with large language model. arXiv preprint arXiv:2401.02705, 2024f.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2023scalable",
+   "title": "Scalable multi-robot collaboration with large language models: Centralized or decentralized systems?",
+   "title_norm": "scalable multi robot collaboration with large language models centralized or decentralized systems",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [
+    "2309.15943"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yongchao Chen, Jacob Arkin, Yang Zhang, Nicholas Roy, and Chuchu Fan. Scalable multi-robot collaboration with large language models: Centralized or decentralized systems? arXiv preprint arXiv:2309.15943, 2023c.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mandi2023roco",
+   "title": "Roco: Dialectic multi-robot collaboration with large language models",
+   "title_norm": "roco dialectic multi robot collaboration with large language models",
+   "first_surname": "Mandi",
+   "year": 2023,
+   "arxiv": [
+    "2307.04738"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhao Mandi, Shreeya Jain, and Shuran Song. Roco: Dialectic multi-robot collaboration with large language models. arXiv preprint arXiv:2307.04738, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "light2023text",
+   "title": "From text to tactic: Evaluating llms playing the game of avalon",
+   "title_norm": "from text to tactic evaluating llms playing the game of avalon",
+   "first_surname": "Light",
+   "year": 2023,
+   "arxiv": [
+    "2310.05036"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jonathan Light, Min Cai, Sheng Shen, and Ziniu Hu. From text to tactic: Evaluating llms playing the game of avalon. arXiv preprint arXiv:2310.05036, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "survey_life_long_learning",
+   "title": "Lifelong machine learning: a paradigm for continuous learning",
+   "title_norm": "lifelong machine learning a paradigm for continuous learning",
+   "first_surname": "Liu",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Bing Liu. Lifelong machine learning: a paradigm for continuous learning. Frontiers of Computer Science, 11: 359–361, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "aher2023using",
+   "title": "Using large language models to simulate multiple humans and replicate human subject studies",
+   "title_norm": "using large language models to simulate multiple humans and replicate human subject studies",
+   "first_surname": "Aher",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Gati V Aher, Rosa I Arriaga, and Adam Tauman Kalai. Using large language models to simulate multiple humans and replicate human subject studies. In International Conference on Machine Learning, pages 337–371. PMLR, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  }
+ ]
+}

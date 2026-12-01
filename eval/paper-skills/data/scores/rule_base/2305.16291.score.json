@@ -1,0 +1,36 @@
+{
+ "gt": 92,
+ "extracted": 92,
+ "titled_gt": 89,
+ "seg_recall": 0.9888,
+ "seg_precision": 0.9565,
+ "merged": 0,
+ "missed": 1,
+ "spurious": 4,
+ "year_acc": 1.0,
+ "arxiv": {
+  "tp": 2,
+  "fp": 0,
+  "fn": 52
+ },
+ "doi": {
+  "tp": 0,
+  "fp": 0,
+  "fn": 0
+ },
+ "cite_link_recall": 1.0,
+ "reported_uncited": 0,
+ "reported_dangling": 1,
+ "citation_style": "numeric",
+ "citing_sentences": 67,
+ "missed_titles": [
+  "On the opportunities and risks of foundation models"
+ ],
+ "spurious_raw": [
+  "Significant-gravitas/auto-gpt: An experimental open-source attempt to make gpt-4 fully autonomous., ",
+  "Introducing chatgpt, 2022.",
+  "New and improved embedding model, 2022.",
+  "Rishi Bommasani, Drew A. Hudson, Ehsan Adeli, Russ Altman, Simran Arora, Sydney von Arx, Michael S. "
+ ],
+ "merged_examples": []
+}

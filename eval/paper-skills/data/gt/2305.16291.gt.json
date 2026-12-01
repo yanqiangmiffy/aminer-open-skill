@@ -1,0 +1,1313 @@
+{
+ "id": "2305.16291",
+ "n": 92,
+ "nocite_all": false,
+ "entries": [
+  {
+   "key": "kolve2017ai2thor",
+   "title": "Ai2-thor: An interactive 3d environment for visual ai",
+   "title_norm": "ai2 thor an interactive 3d environment for visual ai",
+   "first_surname": "Kolve",
+   "year": 2017,
+   "arxiv": [
+    "1712.05474"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Eric Kolve, Roozbeh Mottaghi, Winson Han, Eli VanderBilt, Luca Weihs, Alvaro Herrasti, Daniel Gordon, Yuke Zhu, Abhinav Gupta, and Ali Farhadi. Ai2-thor: An interactive 3d environment for visual ai. arXiv preprint arXiv: Arxiv-1712.05474, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "savva2019habitat",
+   "title": "Habitat: A platform for embodied AI research",
+   "title_norm": "habitat a platform for embodied ai research",
+   "first_surname": "Savva",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Manolis Savva, Jitendra Malik, Devi Parikh, Dhruv Batra, Abhishek Kadian, Oleksandr Maksymets, Yili Zhao, Erik Wijmans, Bhavana Jain, Julian Straub, Jia Liu, and Vladlen Koltun. Habitat: A platform for embodied AI research. In 2019 IEEE/CVF International Conference on Computer Vision, ICCV 2019, Seoul, Korea (South), October 27 - November 2, 2019, pages 9338–9346. IEEE, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhu2020robosuite",
+   "title": "robosuite: A modular simulation framework and benchmark for robot learning",
+   "title_norm": "robosuite a modular simulation framework and benchmark for robot learning",
+   "first_surname": "Zhu",
+   "year": 2020,
+   "arxiv": [
+    "2009.12293"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yuke Zhu, Josiah Wong, Ajay Mandlekar, and Roberto Martín-Martín. robosuite: A modular simulation framework and benchmark for robot learning. arXiv preprint arXiv: Arxiv-2009.12293, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "xia2019igibson0.5",
+   "title": "Interactive gibson benchmark (igibson 0.5): A benchmark for interactive navigation in cluttered environments",
+   "title_norm": "interactive gibson benchmark igibson 0 5 a benchmark for interactive navigation in cluttered environments",
+   "first_surname": "Xia",
+   "year": 2019,
+   "arxiv": [
+    "1910.14442"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Fei Xia, William B. Shen, Chengshu Li, Priya Kasimbeg, Micael Tchapmi, Alexander Toshev, Li Fei-Fei, Roberto Martín-Martín, and Silvio Savarese. Interactive gibson benchmark (igibson 0.5): A benchmark for interactive navigation in cluttered environments. arXiv preprint arXiv: Arxiv-1910.14442, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shen2020igibson",
+   "title": "igibson 1.0: a simulation environment for interactive tasks in large realistic scenes",
+   "title_norm": "igibson 1 0 a simulation environment for interactive tasks in large realistic scenes",
+   "first_surname": "Shen",
+   "year": 2020,
+   "arxiv": [
+    "2012.02924"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Bokui Shen, Fei Xia, Chengshu Li, Roberto Martín-Martín, Linxi Fan, Guanzhi Wang, Claudia Pérez-D'Arpino, Shyamal Buch, Sanjana Srivastava, Lyne P. Tchapmi, Micael E. Tchapmi, Kent Vainio, Josiah Wong, Li Fei-Fei, and Silvio Savarese. igibson 1.0: a simulation environment for interactive tasks in large realistic scenes. arXiv preprint arXiv: Arxiv-2012.02924, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kober2013reinforcement",
+   "title": "Reinforcement learning in robotics: A survey",
+   "title_norm": "reinforcement learning in robotics a survey",
+   "first_surname": "Kober",
+   "year": 2013,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jens Kober, J Andrew Bagnell, and Jan Peters. Reinforcement learning in robotics: A survey. The International Journal of Robotics Research, 32(11):1238–1274, 2013.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "arulkumaran2017deep",
+   "title": "Deep reinforcement learning: A brief survey",
+   "title_norm": "deep reinforcement learning a brief survey",
+   "first_surname": "Arulkumaran",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Kai Arulkumaran, Marc Peter Deisenroth, Miles Brundage, and Anil Anthony Bharath. Deep reinforcement learning: A brief survey. IEEE Signal Processing Magazine, 34(6):26–38, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "openai2022vpt",
+   "title": "Video pretraining (vpt): Learning to act by watching unlabeled online videos",
+   "title_norm": "video pretraining vpt learning to act by watching unlabeled online videos",
+   "first_surname": "Baker",
+   "year": 2022,
+   "arxiv": [
+    "2206.11795"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Bowen Baker, Ilge Akkaya, Peter Zhokhov, Joost Huizinga, Jie Tang, Adrien Ecoffet, Brandon Houghton, Raul Sampedro, and Jeff Clune. Video pretraining (vpt): Learning to act by watching unlabeled online videos. arXiv preprint arXiv: Arxiv-2206.11795, 2022.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "team2021creating",
+   "title": "Creating multimodal interactive agents with imitation and self-supervised learning",
+   "title_norm": "creating multimodal interactive agents with imitation and self supervised learning",
+   "first_surname": "Team",
+   "year": 2021,
+   "arxiv": [
+    "2112.03763"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "DeepMind Interactive Agents Team, Josh Abramson, Arun Ahuja, Arthur Brussee, Federico Carnevale, Mary Cassin, Felix Fischer, Petko Georgiev, Alex Goldin, Mansi Gupta, Tim Harley, Felix Hill, Peter C Humphreys, Alden Hung, Jessica Landon, Timothy Lillicrap, Hamza Merzic, Alistair Muldal, Adam Santoro, Guy Scully, Tamara von Glehn, Greg Wayne, Nathaniel Wong, Chen Yan, and Rui Zhu. Creating multimodal interactive agents with imitation and self-supervised learning. arXiv preprint arXiv: Arxiv-2112.03763, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "vinyals2019alphastar",
+   "title": "Alphastar: Mastering the real-time strategy game starcraft ii",
+   "title_norm": "alphastar mastering the real time strategy game starcraft ii",
+   "first_surname": "Vinyals",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Oriol Vinyals, Igor Babuschkin, Junyoung Chung, Michael Mathieu, Max Jaderberg, Wojciech M Czarnecki, Andrew Dudzik, Aja Huang, Petko Georgiev, Richard Powell, et al. Alphastar: Mastering the real-time strategy game starcraft ii. DeepMind blog, 2, 2019.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ecoffet2019goexplore",
+   "title": "Go-explore: a new approach for hard-exploration problems",
+   "title_norm": "go explore a new approach for hard exploration problems",
+   "first_surname": "Ecoffet",
+   "year": 2019,
+   "arxiv": [
+    "1901.10995"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Adrien Ecoffet, Joost Huizinga, Joel Lehman, Kenneth O. Stanley, and Jeff Clune. Go-explore: a new approach for hard-exploration problems. arXiv preprint arXiv: Arxiv-1901.10995, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huizinga2022evolving",
+   "title": "Evolving multimodal robot behavior via many stepping stones with the combinatorial multiobjective evolutionary algorithm",
+   "title_norm": "evolving multimodal robot behavior via many stepping stones with the combinatorial multiobjective evolutionary algorithm",
+   "first_surname": "Huizinga",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Joost Huizinga and Jeff Clune. Evolving multimodal robot behavior via many stepping stones with the combinatorial multiobjective evolutionary algorithm. Evolutionary computation, 30(2):131–164, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2020enhanced",
+   "title": "Enhanced POET: open-ended reinforcement learning through unbounded invention of learning challenges and their solutions",
+   "title_norm": "enhanced poet open ended reinforcement learning through unbounded invention of learning challenges and their solutions",
+   "first_surname": "Wang",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Rui Wang, Joel Lehman, Aditya Rawal, Jiale Zhi, Yulun Li, Jeffrey Clune, and Kenneth O. Stanley. Enhanced POET: open-ended reinforcement learning through unbounded invention of learning challenges and their solutions. In Proceedings of the 37th International Conference on Machine Learning, ICML 2020, 13-18 July 2020, Virtual Event, volume 119 of Proceedings of Machine Learning Research, pages 9940–9951. PMLR, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kanitscheider2021multitask",
+   "title": "Multi-task curriculum learning in a complex, visual, hard-exploration domain: Minecraft",
+   "title_norm": "multi task curriculum learning in a complex visual hard exploration domain minecraft",
+   "first_surname": "Kanitscheider",
+   "year": 2021,
+   "arxiv": [
+    "2106.14876"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ingmar Kanitscheider, Joost Huizinga, David Farhi, William Hebgen Guss, Brandon Houghton, Raul Sampedro, Peter Zhokhov, Bowen Baker, Adrien Ecoffet, Jie Tang, Oleg Klimov, and Jeff Clune. Multi-task curriculum learning in a complex, visual, hard-exploration domain: Minecraft. arXiv preprint arXiv: Arxiv-2106.14876, 2021.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dennis2020paired",
+   "title": "Emergent complexity and zero-shot transfer via unsupervised environment design",
+   "title_norm": "emergent complexity and zero shot transfer via unsupervised environment design",
+   "first_surname": "Dennis",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Michael Dennis, Natasha Jaques, Eugene Vinitsky, Alexandre M. Bayen, Stuart Russell, Andrew Critch, and Sergey Levine. Emergent complexity and zero-shot transfer via unsupervised environment design. In Hugo Larochelle, Marc'Aurelio Ranzato, Raia Hadsell, Maria-Florina Balcan, and Hsuan-Tien Lin, editors, Advances in Neural Information Processing Systems 33: Annual Conference on Neural Information Processing Systems 2020, NeurIPS 2020, December 6-12, 2020, virtual, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liang2022code",
+   "title": "Code as policies: Language model programs for embodied control",
+   "title_norm": "code as policies language model programs for embodied control",
+   "first_surname": "Liang",
+   "year": 2022,
+   "arxiv": [
+    "2209.07753"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jacky Liang, Wenlong Huang, Fei Xia, Peng Xu, Karol Hausman, Brian Ichter, Pete Florence, and Andy Zeng. Code as policies: Language model programs for embodied control. arXiv preprint arXiv: Arxiv-2209.07753, 2022.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "sun2020program",
+   "title": "Program guided agent",
+   "title_norm": "program guided agent",
+   "first_surname": "Sun",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Shao-Hua Sun, Te-Lin Wu, and Joseph J. Lim. Program guided agent. In 8th International Conference on Learning Representations, ICLR 2020, Addis Ababa, Ethiopia, April 26-30, 2020. OpenReview.net, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhao2021proto",
+   "title": "Proto: Program-guided transformer for program-guided tasks",
+   "title_norm": "proto program guided transformer for program guided tasks",
+   "first_surname": "Zhao",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Zelin Zhao, Karan Samel, Binghong Chen, and Le Song. Proto: Program-guided transformer for program-guided tasks. In Marc'Aurelio Ranzato, Alina Beygelzimer, Yann N. Dauphin, Percy Liang, and Jennifer Wortman Vaughan, editors, Advances in Neural Information Processing Systems 34: Annual Conference on Neural Information Processing Systems 2021, NeurIPS 2021, December 6-14, 2021, virtual, pages 17021–17036, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "jiang2022vima",
+   "title": "Vima: General robot manipulation with multimodal prompts",
+   "title_norm": "vima general robot manipulation with multimodal prompts",
+   "first_surname": "Jiang",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yunfan Jiang, Agrim Gupta, Zichen Zhang, Guanzhi Wang, Yongqiang Dou, Yanjun Chen, Li Fei-Fei, Anima Anandkumar, Yuke Zhu, and Linxi (Jim) Fan. Vima: General robot manipulation with multimodal prompts. ARXIV.ORG, 2022.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shridhar2021cliport",
+   "title": "Cliport: What and where pathways for robotic manipulation",
+   "title_norm": "cliport what and where pathways for robotic manipulation",
+   "first_surname": "Shridhar",
+   "year": 2021,
+   "arxiv": [
+    "2109.12098"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Mohit Shridhar, Lucas Manuelli, and Dieter Fox. Cliport: What and where pathways for robotic manipulation. arXiv preprint arXiv: Arxiv-2109.12098, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "fan2021secant",
+   "title": "SECANT: self-expert cloning for zero-shot generalization of visual policies",
+   "title_norm": "secant self expert cloning for zero shot generalization of visual policies",
+   "first_surname": "Fan",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Linxi Fan, Guanzhi Wang, De-An Huang, Zhiding Yu, Li Fei-Fei, Yuke Zhu, and Animashree Anandkumar. SECANT: self-expert cloning for zero-shot generalization of visual policies. In Marina Meila and Tong Zhang, editors, Proceedings of the 38th International Conference on Machine Learning, ICML 2021, 18-24 July 2021, Virtual Event, volume 139 of Proceedings of Machine Learning Research, pages 3088–3099. PMLR, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "singh2022progprompt",
+   "title": "Progprompt: Generating situated robot task plans using large language models",
+   "title_norm": "progprompt generating situated robot task plans using large language models",
+   "first_surname": "Singh",
+   "year": 2022,
+   "arxiv": [
+    "2209.11302"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ishika Singh, Valts Blukis, Arsalan Mousavian, Ankit Goyal, Danfei Xu, Jonathan Tremblay, Dieter Fox, Jesse Thomason, and Animesh Garg. Progprompt: Generating situated robot task plans using large language models. arXiv preprint arXiv: Arxiv-2209.11302, 2022.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "fan2022minedojo",
+   "title": "Minedojo: Building open-ended embodied agents with internet-scale knowledge",
+   "title_norm": "minedojo building open ended embodied agents with internet scale knowledge",
+   "first_surname": "Fan",
+   "year": 2022,
+   "arxiv": [
+    "2206.08853"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Linxi Fan, Guanzhi Wang, Yunfan Jiang, Ajay Mandlekar, Yuncong Yang, Haoyi Zhu, Andrew Tang, De-An Huang, Yuke Zhu, and Anima Anandkumar. Minedojo: Building open-ended embodied agents with internet-scale knowledge. arXiv preprint arXiv: Arxiv-2206.08853, 2022.",
+   "gt_cites": 8,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zeng2022socratic",
+   "title": "Socratic models: Composing zero-shot multimodal reasoning with language",
+   "title_norm": "socratic models composing zero shot multimodal reasoning with language",
+   "first_surname": "Zeng",
+   "year": 2022,
+   "arxiv": [
+    "2204.00598"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Andy Zeng, Adrian Wong, Stefan Welker, Krzysztof Choromanski, Federico Tombari, Aveek Purohit, Michael Ryoo, Vikas Sindhwani, Johnny Lee, Vincent Vanhoucke, and Pete Florence. Socratic models: Composing zero-shot multimodal reasoning with language. arXiv preprint arXiv: Arxiv-2204.00598, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ahn2022saycan",
+   "title": "Do as i can, not as i say: Grounding language in robotic affordances",
+   "title_norm": "do as i can not as i say grounding language in robotic affordances",
+   "first_surname": "Ahn",
+   "year": 2022,
+   "arxiv": [
+    "2204.01691"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Michael Ahn, Anthony Brohan, Noah Brown, Yevgen Chebotar, Omar Cortes, Byron David, Chelsea Finn, Keerthana Gopalakrishnan, Karol Hausman, Alex Herzog, Daniel Ho, Jasmine Hsu, Julian Ibarz, Brian Ichter, Alex Irpan, Eric Jang, Rosario Jauregui Ruano, Kyle Jeffrey, Sally Jesmonth, Nikhil J Joshi, Ryan Julian, Dmitry Kalashnikov, Yuheng Kuang, Kuang-Huei Lee, Sergey Levine, Yao Lu, Linda Luu, Carolina Parada, Peter Pastor, Jornell Quiambao, Kanishka Rao, Jarek Rettinghouse, Diego Reyes, Pierre Sermanet, Nicolas Sievers, Clayton Tan, Alexander Toshev, Vincent Vanhoucke, Fei Xia, Ted Xiao, Peng Xu, Sichun Xu, and Mengyuan Yan. Do as i can, not as i say: Grounding language in robotic affordances. arXiv preprint arXiv: Arxiv-2204.01691, 2022.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2022inner",
+   "title": "Inner monologue: Embodied reasoning through planning with language models",
+   "title_norm": "inner monologue embodied reasoning through planning with language models",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [
+    "2207.05608"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wenlong Huang, Fei Xia, Ted Xiao, Harris Chan, Jacky Liang, Pete Florence, Andy Zeng, Jonathan Tompson, Igor Mordatch, Yevgen Chebotar, Pierre Sermanet, Noah Brown, Tomas Jackson, Linda Luu, Sergey Levine, Karol Hausman, and Brian Ichter. Inner monologue: Embodied reasoning through planning with language models. arXiv preprint arXiv: Arxiv-2207.05608, 2022.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2022language",
+   "title": "Language models as zero-shot planners: Extracting actionable knowledge for embodied agents",
+   "title_norm": "language models as zero shot planners extracting actionable knowledge for embodied agents",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Wenlong Huang, Pieter Abbeel, Deepak Pathak, and Igor Mordatch. Language models as zero-shot planners: Extracting actionable knowledge for embodied agents. In Kamalika Chaudhuri, Stefanie Jegelka, Le Song, Csaba Szepesvári, Gang Niu, and Sivan Sabato, editors, International Conference on Machine Learning, ICML 2022, 17-23 July 2022, Baltimore, Maryland, USA, volume 162 of Proceedings of Machine Learning Research, pages 9118–9147. PMLR, 2022.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "autogpt",
+   "title": "",
+   "title_norm": "",
+   "first_surname": "autonomous.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Significant-gravitas/auto-gpt: An experimental open-source attempt to make gpt-4 fully autonomous., 2023.",
+   "gt_cites": 12,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2022react",
+   "title": "React: Synergizing reasoning and acting in language models",
+   "title_norm": "react synergizing reasoning and acting in language models",
+   "first_surname": "Yao",
+   "year": 2022,
+   "arxiv": [
+    "2210.03629"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao. React: Synergizing reasoning and acting in language models. arXiv preprint arXiv: Arxiv-2210.03629, 2022.",
+   "gt_cites": 14,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shinn2023reflexion",
+   "title": "Reflexion: an autonomous agent with dynamic memory and self-reflection",
+   "title_norm": "reflexion an autonomous agent with dynamic memory and self reflection",
+   "first_surname": "Shinn",
+   "year": 2023,
+   "arxiv": [
+    "2303.11366"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Noah Shinn, Beck Labash, and Ashwin Gopinath. Reflexion: an autonomous agent with dynamic memory and self-reflection. arXiv preprint arXiv: Arxiv-2303.11366, 2023.",
+   "gt_cites": 11,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "parisi2023continual",
+   "title": "Continual lifelong learning with neural networks: A review",
+   "title_norm": "continual lifelong learning with neural networks a review",
+   "first_surname": "Parisi",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "German Ignacio Parisi, Ronald Kemker, Jose L. Part, Christopher Kanan, and Stefan Wermter. Continual lifelong learning with neural networks: A review. Neural Networks, 113:54–71, 2019.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023comprehensive",
+   "title": "A comprehensive survey of continual learning: Theory, method and application",
+   "title_norm": "a comprehensive survey of continual learning theory method and application",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2302.00487"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Liyuan Wang, Xingxing Zhang, Hang Su, and Jun Zhu. A comprehensive survey of continual learning: Theory, method and application. arXiv preprint arXiv: Arxiv-2302.00487, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mnih2013playing",
+   "title": "Playing atari with deep reinforcement learning",
+   "title_norm": "playing atari with deep reinforcement learning",
+   "first_surname": "Mnih",
+   "year": 2013,
+   "arxiv": [
+    "1312.5602"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. Playing atari with deep reinforcement learning. arXiv preprint arXiv: Arxiv-1312.5602, 2013.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "openai2019dota",
+   "title": "Dota 2 with large scale deep reinforcement learning",
+   "title_norm": "dota 2 with large scale deep reinforcement learning",
+   "first_surname": "OpenAI",
+   "year": 2019,
+   "arxiv": [
+    "1912.06680"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "OpenAI, :, Christopher Berner, Greg Brockman, Brooke Chan, Vicki Cheung, Przemysław Dębiak, Christy Dennison, David Farhi, Quirin Fischer, Shariq Hashme, Chris Hesse, Rafal Józefowicz, Scott Gray, Catherine Olsson, Jakub Pachocki, Michael Petrov, Henrique P. d. O. Pinto, Jonathan Raiman, Tim Salimans, Jeremy Schlatter, Jonas Schneider, Szymon Sidor, Ilya Sutskever, Jie Tang, Filip Wolski, and Susan Zhang. Dota 2 with large scale deep reinforcement learning. arXiv preprint arXiv: Arxiv-1912.06680, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "openai2023gpt4",
+   "title": "Gpt-4 technical report",
+   "title_norm": "gpt 4 technical report",
+   "first_surname": "OpenAI.",
+   "year": 2023,
+   "arxiv": [
+    "2303.08774"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "OpenAI. Gpt-4 technical report. arXiv preprint arXiv: Arxiv-2303.08774, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei2022emergent",
+   "title": "Emergent abilities of large language models",
+   "title_norm": "emergent abilities of large language models",
+   "first_surname": "Wei",
+   "year": 2022,
+   "arxiv": [
+    "2206.07682"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, and William Fedus. Emergent abilities of large language models. arXiv preprint arXiv: Arxiv-2206.07682, 2022.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "brown2020gpt3",
+   "title": "Language models are few-shot learners",
+   "title_norm": "language models are few shot learners",
+   "first_surname": "Brown",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, Sandhini Agarwal, Ariel Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon Child, Aditya Ramesh, Daniel M. Ziegler, Jeffrey Wu, Clemens Winter, Christopher Hesse, Mark Chen, Eric Sigler, Mateusz Litwin, Scott Gray, Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec Radford, Ilya Sutskever, and Dario Amodei. Language models are few-shot learners. In Hugo Larochelle, Marc'Aurelio Ranzato, Raia Hadsell, Maria-Florina Balcan, and Hsuan-Tien Lin, editors, Advances in Neural Information Processing Systems 33: Annual Conference on Neural Information Processing Systems 2020, NeurIPS 2020, December 6-12, 2020, virtual, 2020.",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "raffel2020t5",
+   "title": "Exploring the limits of transfer learning with a unified text-to-text transformer",
+   "title_norm": "exploring the limits of transfer learning with a unified text to text transformer",
+   "first_surname": "Raffel",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, and Peter J. Liu. Exploring the limits of transfer learning with a unified text-to-text transformer. J. Mach. Learn. Res., 21:140:1–140:67, 2020.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "eysenbach2018diversity",
+   "title": "Diversity is all you need: Learning skills without a reward function",
+   "title_norm": "diversity is all you need learning skills without a reward function",
+   "first_surname": "Eysenbach",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Benjamin Eysenbach, Abhishek Gupta, Julian Ibarz, and Sergey Levine. Diversity is all you need: Learning skills without a reward function. In 7th International Conference on Learning Representations, ICLR 2019, New Orleans, LA, USA, May 6-9, 2019. OpenReview.net, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "conti2018novelty",
+   "title": "Improving exploration in evolution strategies for deep reinforcement learning via a population of novelty-seeking agents",
+   "title_norm": "improving exploration in evolution strategies for deep reinforcement learning via a population of novelty seeking agents",
+   "first_surname": "Conti",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Edoardo Conti, Vashisht Madhavan, Felipe Petroski Such, Joel Lehman, Kenneth O. Stanley, and Jeff Clune. Improving exploration in evolution strategies for deep reinforcement learning via a population of novelty-seeking agents. In Samy Bengio, Hanna M. Wallach, Hugo Larochelle, Kristen Grauman, Nicolò Cesa-Bianchi, and Roman Garnett, editors, Advances in Neural Information Processing Systems 31: Annual Conference on Neural Information Processing Systems 2018, NeurIPS 2018, December 3-8, 2018, Montréal, Canada, pages 5032–5043, 2018.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "openai2021codex",
+   "title": "Evaluating large language models trained on code",
+   "title_norm": "evaluating large language models trained on code",
+   "first_surname": "Chen",
+   "year": 2021,
+   "arxiv": [
+    "2107.03374"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Ponde de Oliveira Pinto, Jared Kaplan, Harri Edwards, Yuri Burda, Nicholas Joseph, Greg Brockman, Alex Ray, Raul Puri, Gretchen Krueger, Michael Petrov, Heidy Khlaaf, Girish Sastry, Pamela Mishkin, Brooke Chan, Scott Gray, Nick Ryder, Mikhail Pavlov, Alethea Power, Lukasz Kaiser, Mohammad Bavarian, Clemens Winter, Philippe Tillet, Felipe Petroski Such, Dave Cummings, Matthias Plappert, Fotios Chantzis, Elizabeth Barnes, Ariel Herbert-Voss, William Hebgen Guss, Alex Nichol, Alex Paino, Nikolas Tezak, Jie Tang, Igor Babuschkin, Suchir Balaji, Shantanu Jain, William Saunders, Christopher Hesse, Andrew N. Carr, Jan Leike, Josh Achiam, Vedant Misra, Evan Morikawa, Alec Radford, Matthew Knight, Miles Brundage, Mira Murati, Katie Mayer, Peter Welinder, Bob McGrew, Dario Amodei, Sam McCandlish, Ilya Sutskever, and Wojciech Zaremba. Evaluating large language models trained on code. arXiv preprint arXiv: Arxiv-2107.03374, 2021.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2019paired",
+   "title": "Paired open-ended trailblazer (poet): Endlessly generating increasingly complex and diverse learning environments and their solutions",
+   "title_norm": "paired open ended trailblazer poet endlessly generating increasingly complex and diverse learning environments and their solutions",
+   "first_surname": "Wang",
+   "year": 2019,
+   "arxiv": [
+    "1901.01753"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Rui Wang, Joel Lehman, Jeff Clune, and Kenneth O. Stanley. Paired open-ended trailblazer (poet): Endlessly generating increasingly complex and diverse learning environments and their solutions. arXiv preprint arXiv: Arxiv-1901.01753, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "portelas2020automatic",
+   "title": "Automatic curriculum learning for deep RL: A short survey",
+   "title_norm": "automatic curriculum learning for deep rl a short survey",
+   "first_surname": "Portelas",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Rémy Portelas, Cédric Colas, Lilian Weng, Katja Hofmann, and Pierre-Yves Oudeyer. Automatic curriculum learning for deep RL: A short survey. In Christian Bessiere, editor, Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence, IJCAI 2020, pages 4819–4825. ijcai.org, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "forestier2022intrinsically",
+   "title": "Intrinsically motivated goal exploration processes with automatic curriculum learning",
+   "title_norm": "intrinsically motivated goal exploration processes with automatic curriculum learning",
+   "first_surname": "Forestier",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Sébastien Forestier, Rémy Portelas, Yoan Mollard, and Pierre-Yves Oudeyer. Intrinsically motivated goal exploration processes with automatic curriculum learning. The Journal of Machine Learning Research, 23(1):6818–6858, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ellis2020dreamcoder",
+   "title": "Dreamcoder: Growing generalizable, interpretable knowledge with wake-sleep bayesian program learning",
+   "title_norm": "dreamcoder growing generalizable interpretable knowledge with wake sleep bayesian program learning",
+   "first_surname": "Ellis",
+   "year": 2020,
+   "arxiv": [
+    "2006.08381"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Kevin Ellis, Catherine Wong, Maxwell Nye, Mathias Sable-Meyer, Luc Cary, Lucas Morales, Luke Hewitt, Armando Solar-Lezama, and Joshua B. Tenenbaum. Dreamcoder: Growing generalizable, interpretable knowledge with wake-sleep bayesian program learning. arXiv preprint arXiv: Arxiv-2006.08381, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei2022chain",
+   "title": "Chain of thought prompting elicits reasoning in large language models",
+   "title_norm": "chain of thought prompting elicits reasoning in large language models",
+   "first_surname": "Wei",
+   "year": 2022,
+   "arxiv": [
+    "2201.11903"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Ed Chi, Quoc Le, and Denny Zhou. Chain of thought prompting elicits reasoning in large language models. arXiv preprint arXiv: Arxiv-2201.11903, 2022.",
+   "gt_cites": 8,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mnih2016asynchronous",
+   "title": "Asynchronous methods for deep reinforcement learning",
+   "title_norm": "asynchronous methods for deep reinforcement learning",
+   "first_surname": "Mnih",
+   "year": 2016,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Volodymyr Mnih, Adrià Puigdomènech Badia, Mehdi Mirza, Alex Graves, Timothy P. Lillicrap, Tim Harley, David Silver, and Koray Kavukcuoglu. Asynchronous methods for deep reinforcement learning. In Maria-Florina Balcan and Kilian Q. Weinberger, editors, Proceedings of the 33nd International Conference on Machine Learning, ICML 2016, New York City, NY, USA, June 19-24, 2016, volume 48 of JMLR Workshop and Conference Proceedings, pages 1928–1937. JMLR.org, 2016.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "schulman2017proximal",
+   "title": "Proximal policy optimization algorithms",
+   "title_norm": "proximal policy optimization algorithms",
+   "first_surname": "Schulman",
+   "year": 2017,
+   "arxiv": [
+    "1707.06347"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. Proximal policy optimization algorithms. arXiv preprint arXiv: Arxiv-1707.06347, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lillicrap2016continuous",
+   "title": "Continuous control with deep reinforcement learning",
+   "title_norm": "continuous control with deep reinforcement learning",
+   "first_surname": "Lillicrap",
+   "year": 2016,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Timothy P. Lillicrap, Jonathan J. Hunt, Alexander Pritzel, Nicolas Heess, Tom Erez, Yuval Tassa, David Silver, and Daan Wierstra. Continuous control with deep reinforcement learning. In Yoshua Bengio and Yann LeCun, editors, 4th International Conference on Learning Representations, ICLR 2016, San Juan, Puerto Rico, May 2-4, 2016, Conference Track Proceedings, 2016.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chatgpt",
+   "title": "",
+   "title_norm": "",
+   "first_surname": "chatgpt",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Introducing chatgpt, 2022.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "embedding",
+   "title": "",
+   "title_norm": "",
+   "first_surname": "New",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "New and improved embedding model, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mineflayer",
+   "title": "Prismarinejs/mineflayer: Create minecraft bots with a powerful, stable, and high level javascript api",
+   "title_norm": "prismarinejs mineflayer create minecraft bots with a powerful stable and high level javascript api",
+   "first_surname": "PrismarineJS.",
+   "year": 2013,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "PrismarineJS. Prismarinejs/mineflayer: Create minecraft bots with a powerful, stable, and high level javascript api., 2013.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "nottingham2023embodied",
+   "title": "Do embodied agents dream of pixelated sheep?: Embodied decision making using language guided world modelling",
+   "title_norm": "do embodied agents dream of pixelated sheep embodied decision making using language guided world modelling",
+   "first_surname": "Nottingham",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Kolby Nottingham, Prithviraj Ammanabrolu, Alane Suhr, Yejin Choi, Hanna Hajishirzi, Sameer Singh, and Roy Fox. Do embodied agents dream of pixelated sheep?: Embodied decision making using language guided world modelling. ARXIV.ORG, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "cai2023openworld",
+   "title": "Open-world multi-task control through goal-aware representation learning and adaptive horizon prediction",
+   "title_norm": "open world multi task control through goal aware representation learning and adaptive horizon prediction",
+   "first_surname": "Cai",
+   "year": 2023,
+   "arxiv": [
+    "2301.10034"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shaofei Cai, Zihao Wang, Xiaojian Ma, Anji Liu, and Yitao Liang. Open-world multi-task control through goal-aware representation learning and adaptive horizon prediction. arXiv preprint arXiv: Arxiv-2301.10034, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023describe",
+   "title": "Describe, explain, plan and select: Interactive planning with large language models enables open-world multi-task agents",
+   "title_norm": "describe explain plan and select interactive planning with large language models enables open world multi task agents",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2302.01560"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zihao Wang, Shaofei Cai, Anji Liu, Xiaojian Ma, and Yitao Liang. Describe, explain, plan and select: Interactive planning with large language models enables open-world multi-task agents. arXiv preprint arXiv: Arxiv-2302.01560, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bubeck2023sparks",
+   "title": "Sparks of artificial general intelligence: Early experiments with gpt-4",
+   "title_norm": "sparks of artificial general intelligence early experiments with gpt 4",
+   "first_surname": "Bubeck",
+   "year": 2023,
+   "arxiv": [
+    "2303.12712"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Sébastien Bubeck, Varun Chandrasekaran, Ronen Eldan, Johannes Gehrke, Eric Horvitz, Ece Kamar, Peter Lee, Yin Tat Lee, Yuanzhi Li, Scott Lundberg, Harsha Nori, Hamid Palangi, Marco Tulio Ribeiro, and Yi Zhang. Sparks of artificial general intelligence: Early experiments with gpt-4. arXiv preprint arXiv: Arxiv-2303.12712, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu2023summary",
+   "title": "Summary of chatgpt/gpt-4 research and perspective towards the future of large language models",
+   "title_norm": "summary of chatgpt gpt 4 research and perspective towards the future of large language models",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [
+    "2304.01852"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yiheng Liu, Tianle Han, Siyuan Ma, Jiayue Zhang, Yuanyuan Yang, Jiaming Tian, Hao He, Antong Li, Mengshen He, Zhengliang Liu, Zihao Wu, Dajiang Zhu, Xiang Li, Ning Qiang, Dingang Shen, Tianming Liu, and Bao Ge. Summary of chatgpt/gpt-4 research and perspective towards the future of large language models. arXiv preprint arXiv: Arxiv-2304.01852, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu2023prismer",
+   "title": "Prismer: A vision-language model with an ensemble of experts",
+   "title_norm": "prismer a vision language model with an ensemble of experts",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [
+    "2303.02506"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shikun Liu, Linxi Fan, Edward Johns, Zhiding Yu, Chaowei Xiao, and Anima Anandkumar. Prismer: A vision-language model with an ensemble of experts. arXiv preprint arXiv: Arxiv-2303.02506, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "driess2023palme",
+   "title": "Palm-e: An embodied multimodal language model",
+   "title_norm": "palm e an embodied multimodal language model",
+   "first_surname": "Driess",
+   "year": 2023,
+   "arxiv": [
+    "2303.03378"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Danny Driess, Fei Xia, Mehdi S. M. Sajjadi, Corey Lynch, Aakanksha Chowdhery, Brian Ichter, Ayzaan Wahid, Jonathan Tompson, Quan Vuong, Tianhe Yu, Wenlong Huang, Yevgen Chebotar, Pierre Sermanet, Daniel Duckworth, Sergey Levine, Vincent Vanhoucke, Karol Hausman, Marc Toussaint, Klaus Greff, Andy Zeng, Igor Mordatch, and Pete Florence. Palm-e: An embodied multimodal language model. arXiv preprint arXiv: Arxiv-2303.03378, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "touvron2023llama",
+   "title": "Llama: Open and efficient foundation language models",
+   "title_norm": "llama open and efficient foundation language models",
+   "first_surname": "Touvron",
+   "year": 2023,
+   "arxiv": [
+    "2302.13971"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, Aurelien Rodriguez, Armand Joulin, Edouard Grave, and Guillaume Lample. Llama: Open and efficient foundation language models. arXiv preprint arXiv: Arxiv-2302.13971, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "guss2019minerl",
+   "title": "Minerl: A large-scale dataset of minecraft demonstrations",
+   "title_norm": "minerl a large scale dataset of minecraft demonstrations",
+   "first_surname": "Guss",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "William H. Guss, Brandon Houghton, Nicholay Topin, Phillip Wang, Cayden Codel, Manuela Veloso, and Ruslan Salakhutdinov. Minerl: A large-scale dataset of minecraft demonstrations. In Sarit Kraus, editor, Proceedings of the Twenty-Eighth International Joint Conference on Artificial Intelligence, IJCAI 2019, Macao, China, August 10-16, 2019, pages 2442–2448. ijcai.org, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "guss2019minerl2",
+   "title": "The minerl 2019 competition on sample efficient reinforcement learning using human priors",
+   "title_norm": "the minerl 2019 competition on sample efficient reinforcement learning using human priors",
+   "first_surname": "Guss",
+   "year": 2019,
+   "arxiv": [
+    "1904.10079"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "William H. Guss, Cayden Codel, Katja Hofmann, Brandon Houghton, Noboru Kuno, Stephanie Milani, Sharada Mohanty, Diego Perez Liebana, Ruslan Salakhutdinov, Nicholay Topin, Manuela Veloso, and Phillip Wang. The minerl 2019 competition on sample efficient reinforcement learning using human priors. arXiv preprint arXiv: Arxiv-1904.10079, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "guss2021minerl",
+   "title": "The minerl 2020 competition on sample efficient reinforcement learning using human priors",
+   "title_norm": "the minerl 2020 competition on sample efficient reinforcement learning using human priors",
+   "first_surname": "Guss",
+   "year": 2021,
+   "arxiv": [
+    "2101.11071"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "William H. Guss, Mario Ynocente Castro, Sam Devlin, Brandon Houghton, Noboru Sean Kuno, Crissman Loomis, Stephanie Milani, Sharada Mohanty, Keisuke Nakata, Ruslan Salakhutdinov, John Schulman, Shinya Shiroshita, Nicholay Topin, Avinash Ummadisingu, and Oriol Vinyals. The minerl 2020 competition on sample efficient reinforcement learning using human priors. arXiv preprint arXiv: Arxiv-2101.11071, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kanervisto2022minerl",
+   "title": "Minerl diamond 2021 competition: Overview, results, and lessons learned",
+   "title_norm": "minerl diamond 2021 competition overview results and lessons learned",
+   "first_surname": "Kanervisto",
+   "year": 2022,
+   "arxiv": [
+    "2202.10583"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Anssi Kanervisto, Stephanie Milani, Karolis Ramanauskas, Nicholay Topin, Zichuan Lin, Junyou Li, Jianing Shi, Deheng Ye, Qiang Fu, Wei Yang, Weijun Hong, Zhongyue Huang, Haicheng Chen, Guangjun Zeng, Yue Lin, Vincent Micheli, Eloi Alonso, François Fleuret, Alexander Nikulin, Yury Belousov, Oleg Svidchenko, and Aleksei Shpilman. Minerl diamond 2021 competition: Overview, results, and lessons learned. arXiv preprint arXiv: Arxiv-2202.10583, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "johnson16malmo",
+   "title": "The malmo platform for artificial intelligence experimentation",
+   "title_norm": "the malmo platform for artificial intelligence experimentation",
+   "first_surname": "Johnson",
+   "year": 2016,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Matthew Johnson, Katja Hofmann, Tim Hutton, and David Bignell. The malmo platform for artificial intelligence experimentation. In Subbarao Kambhampati, editor, Proceedings of the Twenty-Fifth International Joint Conference on Artificial Intelligence, IJCAI 2016, New York, NY, USA, 9-15 July 2016, pages 4246–4247. IJCAI/AAAI Press, 2016.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lin2021juewumc",
+   "title": "Juewu-mc: Playing minecraft with sample-efficient hierarchical reinforcement learning",
+   "title_norm": "juewu mc playing minecraft with sample efficient hierarchical reinforcement learning",
+   "first_surname": "Lin",
+   "year": 2021,
+   "arxiv": [
+    "2112.04907"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zichuan Lin, Junyou Li, Jianing Shi, Deheng Ye, Qiang Fu, and Wei Yang. Juewu-mc: Playing minecraft with sample-efficient hierarchical reinforcement learning. arXiv preprint arXiv: Arxiv-2112.04907, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mao2021seihai",
+   "title": "Seihai: A sample-efficient hierarchical ai for the minerl competition",
+   "title_norm": "seihai a sample efficient hierarchical ai for the minerl competition",
+   "first_surname": "Mao",
+   "year": 2021,
+   "arxiv": [
+    "2111.08857"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hangyu Mao, Chao Wang, Xiaotian Hao, Yihuan Mao, Yiming Lu, Chengjie Wu, Jianye Hao, Dong Li, and Pingzhong Tang. Seihai: A sample-efficient hierarchical ai for the minerl competition. arXiv preprint arXiv: Arxiv-2111.08857, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "skrynnik2021hierarchical",
+   "title": "Hierarchical deep q-network from imperfect demonstrations in minecraft",
+   "title_norm": "hierarchical deep q network from imperfect demonstrations in minecraft",
+   "first_surname": "Skrynnik",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Alexey Skrynnik, Aleksey Staroverov, Ermek Aitygulov, Kirill Aksenov, Vasilii Davydov, and Aleksandr I. Panov. Hierarchical deep q-network from imperfect demonstrations in minecraft. Cogn. Syst. Res., 65:74–78, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hafner2023mastering",
+   "title": "Mastering diverse domains through world models",
+   "title_norm": "mastering diverse domains through world models",
+   "first_surname": "Hafner",
+   "year": 2023,
+   "arxiv": [
+    "2301.04104"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, and Timothy Lillicrap. Mastering diverse domains through world models. arXiv preprint arXiv: Arxiv-2301.04104, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "volum2022craft",
+   "title": "Craft an iron sword: Dynamically generating interactive game characters by prompting large language models tuned on code",
+   "title_norm": "craft an iron sword dynamically generating interactive game characters by prompting large language models tuned on code",
+   "first_surname": "Volum",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ryan Volum, Sudha Rao, Michael Xu, Gabriel DesGarennes, Chris Brockett, Benjamin Van Durme, Olivia Deng, Akanksha Malhotra, and Bill Dolan. Craft an iron sword: Dynamically generating interactive game characters by prompting large language models tuned on code. In Proceedings of the 3rd Wordplay: When Language Meets Games Workshop (Wordplay 2022), pages 25–43, Seattle, United States, 2022. Association for Computational Linguistics.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yuan2023plan4mc",
+   "title": "Plan4mc: Skill reinforcement learning and planning for open-world minecraft tasks",
+   "title_norm": "plan4mc skill reinforcement learning and planning for open world minecraft tasks",
+   "first_surname": "Yuan",
+   "year": 2023,
+   "arxiv": [
+    "2303.16563"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Haoqi Yuan, Chi Zhang, Hongcheng Wang, Feiyang Xie, Penglin Cai, Hao Dong, and Zongqing Lu. Plan4mc: Skill reinforcement learning and planning for open-world minecraft tasks. arXiv preprint arXiv: 2303.16563, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bommasani2021opportunities",
+   "title": "On the opportunities and risks of foundation models",
+   "title_norm": "on the opportunities and risks of foundation models",
+   "first_surname": "Bommasani",
+   "year": 2021,
+   "arxiv": [
+    "2108.07258"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Rishi Bommasani, Drew A. Hudson, Ehsan Adeli, Russ Altman, Simran Arora, Sydney von Arx, Michael S. Bernstein, Jeannette Bohg, Antoine Bosselut, Emma Brunskill, Erik Brynjolfsson, Shyamal Buch, Dallas Card, Rodrigo Castellon, Niladri Chatterji, Annie Chen, Kathleen Creel, Jared Quincy Davis, Dora Demszky, Chris Donahue, Moussa Doumbouya, Esin Durmus, Stefano Ermon, John Etchemendy, Kawin Ethayarajh, Li Fei-Fei, Chelsea Finn, Trevor Gale, Lauren Gillespie, Karan Goel, Noah Goodman, Shelby Grossman, Neel Guha, Tatsunori Hashimoto, Peter Henderson, John Hewitt, Daniel E. Ho, Jenny Hong, Kyle Hsu, Jing Huang, Thomas Icard, Saahil Jain, Dan Jurafsky, Pratyusha Kalluri, Siddharth Karamcheti, Geoff Keeling, Fereshte Khani, Omar Khattab, Pang Wei Koh, Mark Krass, Ranjay Krishna, Rohith Kuditipudi, Ananya Kumar, Faisal Ladhak, Mina Lee, Tony Lee, Jure Leskovec, Isabelle Levent, Xiang Lisa Li, Xuechen Li, Tengyu Ma, Ali Malik, Christopher D. Manning, Suvir Mirchandani, Eric Mitchell, Zanele Munyikwa, Suraj Nair, Avanika Narayan, Deepak Narayanan, Ben Newman, Allen Nie, Juan Carlos Niebles, Hamed Nilforoshan, Julian Nyarko, Giray Ogut, Laurel Orr, Isabel Papadimitriou, Joon Sung Park, Chris Piech, Eva Portelance, Christopher Potts, Aditi Raghunathan, Rob Reich, Hongyu Ren, Frieda Rong, Yusuf Roohani, Camilo Ruiz, Jack Ryan, Christopher Ré, Dorsa Sadigh, Shiori Sagawa, Keshav Santhanam, Andy Shih, Krishnan Srinivasan, Alex Tamkin, Rohan Taori, Armin W. Thomas, Florian Tramèr, Rose E. Wan",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chowdhery2022palm",
+   "title": "Palm: Scaling language modeling with pathways",
+   "title_norm": "palm scaling language modeling with pathways",
+   "first_surname": "Chowdhery",
+   "year": 2022,
+   "arxiv": [
+    "2204.02311"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Aakanksha Chowdhery, Sharan Narang, Jacob Devlin, Maarten Bosma, Gaurav Mishra, Adam Roberts, Paul Barham, Hyung Won Chung, Charles Sutton, Sebastian Gehrmann, Parker Schuh, Kensen Shi, Sasha Tsvyashchenko, Joshua Maynez, Abhishek Rao, Parker Barnes, Yi Tay, Noam Shazeer, Vinodkumar Prabhakaran, Emily Reif, Nan Du, Ben Hutchinson, Reiner Pope, James Bradbury, Jacob Austin, Michael Isard, Guy Gur-Ari, Pengcheng Yin, Toju Duke, Anselm Levskaya, Sanjay Ghemawat, Sunipa Dev, Henryk Michalewski, Xavier Garcia, Vedant Misra, Kevin Robinson, Liam Fedus, Denny Zhou, Daphne Ippolito, David Luan, Hyeontaek Lim, Barret Zoph, Alexander Spiridonov, Ryan Sepassi, David Dohan, Shivani Agrawal, Mark Omernick, Andrew M. Dai, Thanumalayan Sankaranarayana Pillai, Marie Pellat, Aitor Lewkowycz, Erica Moreira, Rewon Child, Oleksandr Polozov, Katherine Lee, Zongwei Zhou, Xuezhi Wang, Brennan Saeta, Mark Diaz, Orhan Firat, Michele Catasta, Jason Wei, Kathy Meier-Hellstern, Douglas Eck, Jeff Dean, Slav Petrov, and Noah Fiedel. Palm: Scaling language modeling with pathways. arXiv preprint arXiv: Arxiv-2204.02311, 2022.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chung2022flan",
+   "title": "Scaling instruction-finetuned language models",
+   "title_norm": "scaling instruction finetuned language models",
+   "first_surname": "Chung",
+   "year": 2022,
+   "arxiv": [
+    "2210.11416"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hyung Won Chung, Le Hou, Shayne Longpre, Barret Zoph, Yi Tay, William Fedus, Eric Li, Xuezhi Wang, Mostafa Dehghani, Siddhartha Brahma, Albert Webson, Shixiang Shane Gu, Zhuyun Dai, Mirac Suzgun, Xinyun Chen, Aakanksha Chowdhery, Sharan Narang, Gaurav Mishra, Adams Yu, Vincent Zhao, Yanping Huang, Andrew Dai, Hongkun Yu, Slav Petrov, Ed H. Chi, Jeff Dean, Jacob Devlin, Adam Roberts, Denny Zhou, Quoc V. Le, and Jason Wei. Scaling instruction-finetuned language models. arXiv preprint arXiv: Arxiv-2210.11416, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "duan2022survey",
+   "title": "A survey of embodied AI: from simulators to research tasks",
+   "title_norm": "a survey of embodied ai from simulators to research tasks",
+   "first_surname": "Duan",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jiafei Duan, Samson Yu, Hui Li Tan, Hongyuan Zhu, and Cheston Tan. A survey of embodied AI: from simulators to research tasks. IEEE Trans. Emerg. Top. Comput. Intell., 6(2):230–244, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "batra2020rearrangement",
+   "title": "Rearrangement: A challenge for embodied ai",
+   "title_norm": "rearrangement a challenge for embodied ai",
+   "first_surname": "Batra",
+   "year": 2020,
+   "arxiv": [
+    "2011.01975"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Dhruv Batra, Angel X. Chang, Sonia Chernova, Andrew J. Davison, Jia Deng, Vladlen Koltun, Sergey Levine, Jitendra Malik, Igor Mordatch, Roozbeh Mottaghi, Manolis Savva, and Hao Su. Rearrangement: A challenge for embodied ai. arXiv preprint arXiv: Arxiv-2011.01975, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ravichandar2020recent",
+   "title": "Recent advances in robot learning from demonstration",
+   "title_norm": "recent advances in robot learning from demonstration",
+   "first_surname": "Ravichandar",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Harish Ravichandar, Athanasios S Polydoros, Sonia Chernova, and Aude Billard. Recent advances in robot learning from demonstration. Annual review of control, robotics, and autonomous systems, 3:297–330, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "collins2021review",
+   "title": "A review of physics simulators for robotic applications",
+   "title_norm": "a review of physics simulators for robotic applications",
+   "first_surname": "Collins",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jack Collins, Shelvin Chand, Anthony Vanderkop, and David Howard. A review of physics simulators for robotic applications. IEEE Access, 9:51416–51431, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "min2021film",
+   "title": "Film: Following instructions in language with modular methods",
+   "title_norm": "film following instructions in language with modular methods",
+   "first_surname": "Min",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "So Yeon Min, Devendra Singh Chaplot, Pradeep Ravikumar, Yonatan Bisk, and R. Salakhutdinov. Film: Following instructions in language with modular methods. International Conference on Learning Representations, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "blukis2021a",
+   "title": "A persistent spatial semantic representation for high-level natural language instruction execution",
+   "title_norm": "a persistent spatial semantic representation for high level natural language instruction execution",
+   "first_surname": "Blukis",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Valts Blukis, Chris Paxton, Dieter Fox, Animesh Garg, and Yoav Artzi. A persistent spatial semantic representation for high-level natural language instruction execution. In 5th Annual Conference on Robot Learning, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "nair2023dera",
+   "title": "Dera: Enhancing large language model completions with dialog-enabled resolving agents",
+   "title_norm": "dera enhancing large language model completions with dialog enabled resolving agents",
+   "first_surname": "Nair",
+   "year": 2023,
+   "arxiv": [
+    "2303.17071"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Varun Nair, Elliot Schumacher, Geoffrey Tso, and Anitha Kannan. Dera: Enhancing large language model completions with dialog-enabled resolving agents. arXiv preprint arXiv: Arxiv-2303.17071, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "park2023generative",
+   "title": "Generative agents: Interactive simulacra of human behavior",
+   "title_norm": "generative agents interactive simulacra of human behavior",
+   "first_surname": "Park",
+   "year": 2023,
+   "arxiv": [
+    "2304.03442"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Joon Sung Park, Joseph C. O'Brien, Carrie J. Cai, Meredith Ringel Morris, Percy Liang, and Michael S. Bernstein. Generative agents: Interactive simulacra of human behavior. arXiv preprint arXiv: Arxiv-2304.03442, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wu2023spring",
+   "title": "Spring: Gpt-4 out-performs rl algorithms by studying papers and reasoning",
+   "title_norm": "spring gpt 4 out performs rl algorithms by studying papers and reasoning",
+   "first_surname": "Wu",
+   "year": 2023,
+   "arxiv": [
+    "2305.15486"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yue Wu, Shrimai Prabhumoye, So Yeon Min, Yonatan Bisk, Ruslan Salakhutdinov, Amos Azaria, Tom Mitchell, and Yuanzhi Li. Spring: Gpt-4 out-performs rl algorithms by studying papers and reasoning. arXiv preprint arXiv: 2305.15486, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "nijkamp2022conversational",
+   "title": "A conversational paradigm for program synthesis",
+   "title_norm": "a conversational paradigm for program synthesis",
+   "first_surname": "Nijkamp",
+   "year": 2022,
+   "arxiv": [
+    "2203.13474"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Erik Nijkamp, Bo Pang, Hiroaki Hayashi, Lifu Tu, Huan Wang, Yingbo Zhou, Silvio Savarese, and Caiming Xiong. A conversational paradigm for program synthesis. arXiv preprint arXiv: Arxiv-2203.13474, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "le2022coderl",
+   "title": "Coderl: Mastering code generation through pretrained models and deep reinforcement learning",
+   "title_norm": "coderl mastering code generation through pretrained models and deep reinforcement learning",
+   "first_surname": "Le",
+   "year": 2022,
+   "arxiv": [
+    "2207.01780"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hung Le, Yue Wang, Akhilesh Deepak Gotmare, Silvio Savarese, and Steven C. H. Hoi. Coderl: Mastering code generation through pretrained models and deep reinforcement learning. arXiv preprint arXiv: Arxiv-2207.01780, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2019execution",
+   "title": "Execution-guided neural program synthesis",
+   "title_norm": "execution guided neural program synthesis",
+   "first_surname": "Chen",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Xinyun Chen, Chang Liu, and Dawn Song. Execution-guided neural program synthesis. In 7th International Conference on Learning Representations, ICLR 2019, New Orleans, LA, USA, May 6-9, 2019. OpenReview.net, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2021latent",
+   "title": "Latent execution for neural program synthesis",
+   "title_norm": "latent execution for neural program synthesis",
+   "first_surname": "Chen",
+   "year": 2021,
+   "arxiv": [
+    "2107.00101"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xinyun Chen, Dawn Song, and Yuandong Tian. Latent execution for neural program synthesis. arXiv preprint arXiv: Arxiv-2107.00101, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ellis2019write",
+   "title": "Write, execute, assess: Program synthesis with a REPL",
+   "title_norm": "write execute assess program synthesis with a repl",
+   "first_surname": "Ellis",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Kevin Ellis, Maxwell I. Nye, Yewen Pu, Felix Sosa, Josh Tenenbaum, and Armando Solar-Lezama. Write, execute, assess: Program synthesis with a REPL. In Hanna M. Wallach, Hugo Larochelle, Alina Beygelzimer, Florence d'Alché-Buc, Emily B. Fox, and Roman Garnett, editors, Advances in Neural Information Processing Systems 32: Annual Conference on Neural Information Processing Systems 2019, NeurIPS 2019, December 8-14, 2019, Vancouver, BC, Canada, pages 9165–9174, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2022competitionlevel",
+   "title": "Competition-level code generation with alphacode",
+   "title_norm": "competition level code generation with alphacode",
+   "first_surname": "Li",
+   "year": 2022,
+   "arxiv": [
+    "2203.07814"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yujia Li, David Choi, Junyoung Chung, Nate Kushman, Julian Schrittwieser, Rémi Leblond, Tom Eccles, James Keeling, Felix Gimeno, Agustin Dal Lago, Thomas Hubert, Peter Choy, Cyprien de Masson d'Autume, Igor Babuschkin, Xinyun Chen, Po-Sen Huang, Johannes Welbl, Sven Gowal, Alexey Cherepanov, James Molloy, Daniel J. Mankowitz, Esme Sutherland Robson, Pushmeet Kohli, Nando de Freitas, Koray Kavukcuoglu, and Oriol Vinyals. Competition-level code generation with alphacode. arXiv preprint arXiv: Arxiv-2203.07814, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "cobbe2021training",
+   "title": "Training verifiers to solve math word problems",
+   "title_norm": "training verifiers to solve math word problems",
+   "first_surname": "Cobbe",
+   "year": 2021,
+   "arxiv": [
+    "2110.14168"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Karl Cobbe, Vineet Kosaraju, Mohammad Bavarian, Mark Chen, Heewoo Jun, Lukasz Kaiser, Matthias Plappert, Jerry Tworek, Jacob Hilton, Reiichiro Nakano, Christopher Hesse, and John Schulman. Training verifiers to solve math word problems. arXiv preprint arXiv: Arxiv-2110.14168, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ni2023lever",
+   "title": "Lever: Learning to verify language-to-code generation with execution",
+   "title_norm": "lever learning to verify language to code generation with execution",
+   "first_surname": "Ni",
+   "year": 2023,
+   "arxiv": [
+    "2302.08468"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ansong Ni, Srini Iyer, Dragomir Radev, Ves Stoyanov, Wen tau Yih, Sida I. Wang, and Xi Victoria Lin. Lever: Learning to verify language-to-code generation with execution. arXiv preprint arXiv: Arxiv-2302.08468, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "skreta2023errors",
+   "title": "Errors are useful prompts: Instruction guided task programming with verifier-assisted iterative prompting",
+   "title_norm": "errors are useful prompts instruction guided task programming with verifier assisted iterative prompting",
+   "first_surname": "Skreta",
+   "year": 2023,
+   "arxiv": [
+    "2303.14100"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Marta Skreta, Naruki Yoshikawa, Sebastian Arellano-Rubach, Zhi Ji, Lasse Bjørn Kristensen, Kourosh Darvish, Alán Aspuru-Guzik, Florian Shkurti, and Animesh Garg. Errors are useful prompts: Instruction guided task programming with verifier-assisted iterative prompting. arXiv preprint arXiv: Arxiv-2303.14100, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  }
+ ]
+}

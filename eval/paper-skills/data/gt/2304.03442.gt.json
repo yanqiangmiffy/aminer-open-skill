@@ -1,0 +1,1578 @@
+{
+ "id": "2304.03442",
+ "n": 109,
+ "nocite_all": false,
+ "entries": [
+  {
+   "key": "abercrombie2023mirages",
+   "title": "Mirages: On Anthropomorphism in Dialogue Systems",
+   "title_norm": "mirages on anthropomorphism in dialogue systems",
+   "first_surname": "Abercrombie",
+   "year": 2023,
+   "arxiv": [
+    "2305.09800"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Gavin Abercrombie, Amanda Cercas Curry, Tanvi Dinkar, and Zeerak Talat. 2023. Mirages: On Anthropomorphism in Dialogue Systems. arXiv:2305.09800 [cs.CL]",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "77_Ackland2013How",
+   "title": "How dense is a network?",
+   "title_norm": "how dense is a network",
+   "first_surname": "Ackl",
+   "year": 2013,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "http://users.cecs.anu.edu.au/"
+   ],
+   "visible": "Robert Ackland, Jamsheed Shorish, Paul Thomas, and Lexing Xie. 2013. How dense is a network? http://users.cecs.anu.edu.au/ xlx/teaching/css2013/network-density.html.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "adar2014command",
+   "title": "CommandSpace: Modeling the Relationships between Tasks, Descriptions and Features",
+   "title_norm": "commandspace modeling the relationships between tasks descriptions and features",
+   "first_surname": "Adar",
+   "year": 2014,
+   "arxiv": [],
+   "doi": [
+    "10.1145/2642918.2647395"
+   ],
+   "urls": [
+    "https://doi.org/10.1145/2642918.2647395"
+   ],
+   "visible": "Eytan Adar, Mira Dontcheva, and Gierad Laput. 2014. CommandSpace: Modeling the Relationships between Tasks, Descriptions and Features. In Proceedings of the 27th Annual ACM Symposium on User Interface Software and Technology (Honolulu, Hawaii, USA) (UIST '14). Association for Computing Machinery, New York, NY, USA, 167–176. 9781450330695 https://doi.org/10.1145/2642918.2647395 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "amershi2014power",
+   "title": "Power to the people: The role of humans in interactive machine learning",
+   "title_norm": "power to the people the role of humans in interactive machine learning",
+   "first_surname": "Amershi",
+   "year": 2014,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Saleema Amershi, Maya Cakmak, William Bradley Knox, and Todd Kulesza. 2014. Power to the people: The role of humans in interactive machine learning. AI Magazine 35, 4 (2014), 105–120.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "amershi2019guidelines",
+   "title": "Guidelines for human-AI interaction",
+   "title_norm": "guidelines for human ai interaction",
+   "first_surname": "Amershi",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Saleema Amershi, Dan Weld, Mihaela Vorvoreanu, Adam Fourney, Besmira Nushi, Penny Collisson, Jina Suh, Shamsi Iqbal, Paul N Bennett, Kori Inkpen, et al. 2019. Guidelines for human-AI interaction. In Proceedings of the 2019 chi conference on human factors in computing systems. 1–13.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "57_Anderson1993Rules",
+   "title": "Rules of the Mind",
+   "title_norm": "rules of the mind",
+   "first_surname": "Anderson",
+   "year": 1993,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "John R. Anderson. 1993. Rules of the Mind. Lawrence Erlbaum Associates, Hillsdale, NJ. 0-8058-1199-0",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "49_ElectronicArts2009Sims",
+   "title": "The Sims 3",
+   "title_norm": "the sims 3",
+   "first_surname": "Arts",
+   "year": 2009,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Electronic Arts. 2009. The Sims 3. Video game.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "2_aylett1999narrative",
+   "title": "Narrative in virtual environments—towards emergent narrative",
+   "title_norm": "narrative in virtual environments towards emergent narrative",
+   "first_surname": "Aylett",
+   "year": 1999,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ruth Aylett. 1999. Narrative in virtual environments—towards emergent narrative. In Narrative Intelligence: Papers from the AAAI Fall Symposium (Technical Report FS-99-01). AAAI Press, 83–86.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "12_bartneck2004design",
+   "title": "A design-centered framework for social human-robot interaction",
+   "title_norm": "a design centered framework for social human robot interaction",
+   "first_surname": "Bartneck",
+   "year": 2004,
+   "arxiv": [],
+   "doi": [
+    "10.1109/ROMAN.2004.1374827"
+   ],
+   "urls": [
+    "https://doi.org/10.1109/ROMAN.2004.1374827"
+   ],
+   "visible": "Christoph Bartneck and Jodi Forlizzi. 2004. A design-centered framework for social human-robot interaction. In Proceedings of the 13th IEEE International Workshop on Robot and Human Interactive Communication (RO-MAN'04). 591–594. https://doi.org/10.1109/ROMAN.2004.1374827 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "22_bates1994role",
+   "title": "The Role of Emotion in Believable Agents",
+   "title_norm": "the role of emotion in believable agents",
+   "first_surname": "Bates",
+   "year": 1994,
+   "arxiv": [],
+   "doi": [
+    "10.1145/176789.176803"
+   ],
+   "urls": [
+    "https://doi.org/10.1145/176789.176803"
+   ],
+   "visible": "Joseph Bates. 1994. The Role of Emotion in Believable Agents. Commun. ACM 37, 7 (1994), 122–125. https://doi.org/10.1145/176789.176803 doi:",
+   "gt_cites": 6,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "51_Berner2019Dota",
+   "title": "Dota 2 with Large Scale Deep Reinforcement Learning",
+   "title_norm": "dota 2 with large scale deep reinforcement learning",
+   "first_surname": "Berner",
+   "year": 2019,
+   "arxiv": [
+    "1912.06680"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Christopher Berner, Greg Brockman, Brooke Chan, Vicki Cheung, Przemysław Dębiak, Christy Dennison, David Farhi, Quirin Fischer, Shariq Hashme, Chris Hesse, Rafal Józefowicz, Scott Gray, Catherine Olsson, Jakub Pachocki, Michael Petrov, Henrique P. d.O. Pinto, Jonathan Raiman, Tim Salimans, Jeremy Schlatter, Jonas Schneider, Szymon Sidor, Ilya Sutskever, Jie Tang, Filip Wolski, and Susan Zhang. 2019. Dota 2 with Large Scale Deep Reinforcement Learning. arXiv preprint arXiv:1912.06680 (2019).",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "binz2023using",
+   "title": "Using cognitive psychology to understand GPT-3",
+   "title_norm": "using cognitive psychology to understand gpt 3",
+   "first_surname": "Binz",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Marcel Binz and Eric Schulz. 2023. Using cognitive psychology to understand GPT-3. Proceedings of the National Academy of Sciences 120, 6 (2023), e2218523120.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "48_BioWare2007Mass",
+   "title": "Mass Effect",
+   "title_norm": "mass effect",
+   "first_surname": "BioWare",
+   "year": 2007,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "BioWare. 2007. Mass Effect. Video game.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "41_Bledsoe1986Dream",
+   "title": "I had a dream: AAAI presidential address",
+   "title_norm": "i had a dream aaai presidential address",
+   "first_surname": "Bledsoe",
+   "year": 1986,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Woody Bledsoe. 1986. I had a dream: AAAI presidential address. AI Magazine 7, 1 (1986), 57–61.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "60_bommasani2022opportunities",
+   "title": "On the Opportunities and Risks of Foundation Models",
+   "title_norm": "on the opportunities and risks of foundation models",
+   "first_surname": "Bommasani",
+   "year": 2022,
+   "arxiv": [
+    "2108.07258"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Rishi Bommasani, Drew A. Hudson, Ehsan Adeli, and et al. 2022. On the Opportunities and Risks of Foundation Models. arXiv:2108.07258 [cs.LG]",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "3_brenner2010creating",
+   "title": "Creating dynamic story plots with continual multiagent planning",
+   "title_norm": "creating dynamic story plots with continual multiagent planning",
+   "first_surname": "Brenner",
+   "year": 2010,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Michael Brenner. 2010. Creating dynamic story plots with continual multiagent planning. In Proceedings of the 24th AAAI Conference on Artificial Intelligence.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "23_brooks2000cog",
+   "title": "The Cog Project: Building a Humanoid Robot",
+   "title_norm": "the cog project building a humanoid robot",
+   "first_surname": "Brooks",
+   "year": 2000,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Rodney A. Brooks, Cynthia Breazeal, Marko Marjanovic, Brian Scassellati, and Matthew Williamson. 2000. The Cog Project: Building a Humanoid Robot. In Computation for Metaphors, Analogy, and Agents (Lecture Notes on Artificial Intelligence, 1562), Chrystopher Nehaniv (Ed.). Springer-Verlag, Berlin, 52–87.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "59_brown2020language",
+   "title": "Language Models are Few-Shot Learners",
+   "title_norm": "language models are few shot learners",
+   "first_surname": "Brown",
+   "year": 2020,
+   "arxiv": [
+    "2005.14165"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, Sandhini Agarwal, Ariel Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon Child, Aditya Ramesh, Daniel M. Ziegler, Jeffrey Wu, Clemens Winter, Christopher Hesse, Mark Chen, Eric Sigler, Mateusz Litwin, Scott Gray, Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec Radford, Ilya Sutskever, and Dario Amodei. 2020. Language Models are Few-Shot Learners. arXiv:2005.14165 [cs.CL]",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bubeck2023sparks",
+   "title": "Sparks of artificial general intelligence: Early experiments with gpt-4",
+   "title_norm": "sparks of artificial general intelligence early experiments with gpt 4",
+   "first_surname": "Bubeck",
+   "year": 2023,
+   "arxiv": [
+    "2303.12712"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Sébastien Bubeck, Varun Chandrasekaran, Ronen Eldan, Johannes Gehrke, Eric Horvitz, Ece Kamar, Peter Lee, Yin Tat Lee, Yuanzhi Li, Scott Lundberg, et al. 2023. Sparks of artificial general intelligence: Early experiments with gpt-4. arXiv preprint arXiv:2303.12712 (2023).",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "43_Burkinshaw2009Alice",
+   "title": "Alice and Kev: The Story of Being Homeless in The Sims 3",
+   "title_norm": "alice and kev the story of being homeless in the sims 3",
+   "first_surname": "Burkinshaw",
+   "year": 2009,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Robin Burkinshaw. 2009. Alice and Kev: The Story of Being Homeless in The Sims 3.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "66_callison-burch-etal-2022-dungeons",
+   "title": "Dungeons and Dragons as a Dialog Challenge for Artificial Intelligence",
+   "title_norm": "dungeons and dragons as a dialog challenge for artificial intelligence",
+   "first_surname": "Callison-Burch",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://aclanthology.org/2022.emnlp-main.637"
+   ],
+   "visible": "Chris Callison-Burch, Gaurav Singh Tomar, Lara Martin, Daphne Ippolito, Suma Bailis, and David Reitter. 2022. Dungeons and Dragons as a Dialog Challenge for Artificial Intelligence. In Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing. Association for Computational Linguistics, Abu Dhabi, United Arab Emirates, 9379–9393. https://aclanthology.org/2022.emnlp-main.637",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "card1980keystroke",
+   "title": "The keystroke-level model for user performance time with interactive systems",
+   "title_norm": "the keystroke level model for user performance time with interactive systems",
+   "first_surname": "Card",
+   "year": 1980,
+   "arxiv": [],
+   "doi": [
+    "10.1145/358886.358895"
+   ],
+   "urls": [
+    "https://doi.org/10.1145/358886.358895",
+    "https://doi.org/10.1145/358886.358895"
+   ],
+   "visible": "Stuart K Card, Thomas P Moran, and Allen Newell. 1980. The keystroke-level model for user performance time with interactive systems. Commun. ACM 23, 7 (1980), 396–410. 0001-0782 https://doi.org/10.1145/358886.358895 doi: arXiv:https://doi.org/10.1145/358886.358895",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "card1983psychology",
+   "title": "The psychology of human-computer interaction",
+   "title_norm": "the psychology of human computer interaction",
+   "first_surname": "Card",
+   "year": 1983,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Stuart K Card, Thomas P Moran, and Alan Newell. 1983. The psychology of human-computer interaction. (1983).",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "52_Champandard2012Tutorial",
+   "title": "Tutorial presentation",
+   "title_norm": "tutorial presentation",
+   "first_surname": "Champandard",
+   "year": 2012,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Alex Champandard. 2012. Tutorial presentation. In IEEE Conference on Computational Intelligence and Games.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "34_Choi2021Believable",
+   "title": "A Believable Agent for First-Person Shooter Games",
+   "title_norm": "a believable agent for first person shooter games",
+   "first_surname": "Choi",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Dong kyu Choi, Tolga Konik, Negin Nejati, Chunki Park, and Pat Langley. 2021. A Believable Agent for First-Person Shooter Games. In Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment, Vol. 3. 71–73.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dey2001understanding",
+   "title": "Understanding and using context",
+   "title_norm": "understanding and using context",
+   "first_surname": "Dey",
+   "year": 2001,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Anind K Dey. 2001. Understanding and using context. Personal and ubiquitous computing 5 (2001), 4–7.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "29_dill2011game",
+   "title": "A Game AI Approach to Autonomous Control of Virtual Characters",
+   "title_norm": "a game ai approach to autonomous control of virtual characters",
+   "first_surname": "Dill",
+   "year": 2011,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Kevin Dill and L Martin. 2011. A Game AI Approach to Autonomous Control of Virtual Characters. In Proceedings of the Interservice/Industry Training, Simulation, and Education Conference (I/ITSEC'11). Orlando, FL, USA.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "easley2010networks",
+   "title": "Networks, crowds, and markets: Reasoning about a highly connected world",
+   "title_norm": "networks crowds and markets reasoning about a highly connected world",
+   "first_surname": "Easley",
+   "year": 2010,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "David Easley and Jon Kleinberg. 2010. Networks, crowds, and markets: Reasoning about a highly connected world. Cambridge university press.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "80_Elo",
+   "title": "The Proposed USCF Rating System, Its Development, Theory, and Applications",
+   "title_norm": "the proposed uscf rating system its development theory and applications",
+   "first_surname": "Elo",
+   "year": 1967,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Arpad E Elo. 1967. The Proposed USCF Rating System, Its Development, Theory, and Applications. Chess Life XXII, 8 (August 1967), 242–247.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "fails2003interactive",
+   "title": "Interactive machine learning",
+   "title_norm": "interactive machine learning",
+   "first_surname": "Fails",
+   "year": 2003,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jerry Alan Fails and Dan R Olsen Jr. 2003. Interactive machine learning. In Proceedings of the 8th international conference on Intelligent user interfaces. ACM, 39–45.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "fast2016augur",
+   "title": "Augur: Mining human behaviors from fiction to power interactive systems",
+   "title_norm": "augur mining human behaviors from fiction to power interactive systems",
+   "first_surname": "Fast",
+   "year": 2016,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ethan Fast, William McGrath, Pranav Rajpurkar, and Michael S Bernstein. 2016. Augur: Mining human behaviors from fiction to power interactive systems. In Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems. 237–247.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "fiebrink2010wekinator",
+   "title": "The Wekinator: a system for real-time, interactive machine learning in music",
+   "title_norm": "the wekinator a system for real time interactive machine learning in music",
+   "first_surname": "Fiebrink",
+   "year": 2010,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Rebecca Fiebrink and Perry R Cook. 2010. The Wekinator: a system for real-time, interactive machine learning in music. In Proceedings of The Eleventh International Society for Music Information Retrieval Conference (ISMIR 2010)(Utrecht), Vol. 3. Citeseer, 2–1.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "78_open_coding",
+   "title": "An Introduction to Qualitative Research",
+   "title_norm": "an introduction to qualitative research",
+   "first_surname": "Flick",
+   "year": 2009,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Uwe Flick. 2009. An Introduction to Qualitative Research. SAGE.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Fogarty2008",
+   "title": "CueFlik: Interactive Concept Learning in Image Search",
+   "title_norm": "cueflik interactive concept learning in image search",
+   "first_surname": "Fogarty",
+   "year": 2008,
+   "arxiv": [],
+   "doi": [
+    "10.1145/1357054.1357061"
+   ],
+   "urls": [
+    "https://doi.org/10.1145/1357054.1357061"
+   ],
+   "visible": "James Fogarty, Desney Tan, Ashish Kapoor, and Simon Winder. 2008. CueFlik: Interactive Concept Learning in Image Search. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (Florence, Italy) (CHI '08). Association for Computing Machinery, New York, NY, USA, 29–38. 9781605580111 https://doi.org/10.1145/1357054.1357061 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "fourney2011query",
+   "title": "Query-feature graphs: bridging user vocabulary and system functionality",
+   "title_norm": "query feature graphs bridging user vocabulary and system functionality",
+   "first_surname": "Fourney",
+   "year": 2011,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Adam Fourney, Richard Mann, and Michael Terry. 2011. Query-feature graphs: bridging user vocabulary and system functionality. In Proceedings of the ACM Symposium on User Interface Software and Technology (UIST) (Santa Barbara, California, USA). ACM.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "44_Francis2010Minecraft",
+   "title": "The Minecraft Experiment, day 1: Chasing Waterfalls",
+   "title_norm": "the minecraft experiment day 1 chasing waterfalls",
+   "first_surname": "Francis",
+   "year": 2010,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "http://www.pcgamer.com/2010/11/20/the-minecraft-experiment-day-1-chasing-waterfalls/"
+   ],
+   "visible": "Tom Francis. 2010. The Minecraft Experiment, day 1: Chasing Waterfalls. http://www.pcgamer.com/2010/11/20/the-minecraft-experiment-day-1-chasing-waterfalls/",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "65_Freiknecht2020Procedural",
+   "title": "Procedural Generation of Interactive Stories using Language Models",
+   "title_norm": "procedural generation of interactive stories using language models",
+   "first_surname": "Freiknecht",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [
+    "10.1145/3402942.3409599"
+   ],
+   "urls": [
+    "https://doi.org/10.1145/3402942.3409599"
+   ],
+   "visible": "Jonas Freiknecht and Wolfgang Effelsberg. 2020. Procedural Generation of Interactive Stories using Language Models. In International Conference on the Foundations of Digital Games (FDG '20). ACM, Bugibba, Malta, 8. https://doi.org/10.1145/3402942.3409599 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "68_Gao2020Making",
+   "title": "Making Pre-trained Language Models Better Few-shot Learners",
+   "title_norm": "making pre trained language models better few shot learners",
+   "first_surname": "Gao",
+   "year": 2020,
+   "arxiv": [
+    "2012.15723"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2012.15723"
+   ],
+   "visible": "Tianyu Gao, Adam Fisch, and Danqi Chen. 2020. Making Pre-trained Language Models Better Few-shot Learners. CoRR abs/2012.15723 (2020). arXiv:2012.15723 https://arxiv.org/abs/2012.15723",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hamalainen2023evaluating",
+   "title": "Evaluating Large Language Models in Generating Synthetic HCI Research Data: a Case Study",
+   "title_norm": "evaluating large language models in generating synthetic hci research data a case study",
+   "first_surname": "Hämäläinen",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Perttu Hämäläinen, Mikke Tavast, and Anton Kunnari. 2023. Evaluating Large Language Models in Generating Synthetic HCI Research Data: a Case Study. In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems. ACM.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "38_Hausknecht2020Interactive",
+   "title": "Interactive Fiction Games: A Colossal Adventure",
+   "title_norm": "interactive fiction games a colossal adventure",
+   "first_surname": "Hausknecht",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [
+    "10.1609/aaai.v34i05.6297"
+   ],
+   "urls": [
+    "https://doi.org/10.1609/aaai.v34i05.6297"
+   ],
+   "visible": "Matthew Hausknecht, Prithviraj Ammanabrolu, Marc-Alexandre Cote, and Xinyu Yuan. 2020. Interactive Fiction Games: A Colossal Adventure. In Proceedings of the AAAI Conference on Artificial Intelligence, Vol. 34. 7903–7910. https://doi.org/10.1609/aaai.v34i05.6297 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "47_Hecker2011Spore",
+   "title": "My Liner Notes for Spore",
+   "title_norm": "my liner notes for spore",
+   "first_surname": "Hecker",
+   "year": 2011,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "http://chrishecker.com/My_liner_notes_for_spore"
+   ],
+   "visible": "Chris Hecker. 2011. My Liner Notes for Spore. http://chrishecker.com/My_liner_notes_for_spore",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "79_TrueSkill",
+   "title": "TrueSkill : A Bayesian Skill Rating System",
+   "title_norm": "trueskill a bayesian skill rating system",
+   "first_surname": "Herbrich",
+   "year": 2006,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://proceedings.neurips.cc/paper_files/paper/2006/file/f44ee263952e65b3610b8ba51229d1f9-Paper.pdf"
+   ],
+   "visible": "Ralf Herbrich, Tom Minka, and Thore Graepel. 2006. TrueSkill : A Bayesian Skill Rating System. In Advances in Neural Information Processing Systems, B. Schölkopf, J. Platt, and T. Hoffman (Eds.), Vol. 19. MIT Press. https://proceedings.neurips.cc/paper_files/paper/2006/file/f44ee263952e65b3610b8ba51229d1f9-Paper.pdf",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hofstadter1995fluid",
+   "title": "Fluid concepts and creative analogies: computer models of the fundamental mechanisms of thought",
+   "title_norm": "fluid concepts and creative analogies computer models of the fundamental mechanisms of thought",
+   "first_surname": "Hofstadter",
+   "year": 1995,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Douglas Hofstadter. 1995. Fluid concepts and creative analogies: computer models of the fundamental mechanisms of thought. Basic Books.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "20_hollan1984steamer",
+   "title": "STEAMER: An Interactive Inspectable Simulation-Based Training System",
+   "title_norm": "steamer an interactive inspectable simulation based training system",
+   "first_surname": "Hollan",
+   "year": 1984,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "James D. Hollan, Edwin L. Hutchins, and Louis Weitzman. 1984. STEAMER: An Interactive Inspectable Simulation-Based Training System. AI Magazine 5, 2 (1984), 23–36.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Holm1979",
+   "title": "A simple sequentially rejective multiple test procedure",
+   "title_norm": "a simple sequentially rejective multiple test procedure",
+   "first_surname": "Holm",
+   "year": 1979,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://doi.org/not"
+   ],
+   "visible": "Sture Holm. 1979. A simple sequentially rejective multiple test procedure. Scandinavian Journal of Statistics 6, 2 (1979), 65–70. https://doi.org/not specified doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "63_horton2023large",
+   "title": "Large Language Models as Simulated Economic Agents: What Can We Learn from Homo Silicus?",
+   "title_norm": "large language models as simulated economic agents what can we learn from homo silicus",
+   "first_surname": "Horton",
+   "year": 2023,
+   "arxiv": [
+    "2301.07543"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "John J. Horton. 2023. Large Language Models as Simulated Economic Agents: What Can We Learn from Homo Silicus? arXiv:2301.07543 [econ.GN]",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "horvitz1999principles",
+   "title": "Principles of mixed-initiative user interfaces",
+   "title_norm": "principles of mixed initiative user interfaces",
+   "first_surname": "Horvitz",
+   "year": 1999,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Eric Horvitz. 1999. Principles of mixed-initiative user interfaces. In Proceedings of the SIGCHI conference on Human Factors in Computing Systems. 159–166.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "67_huang2022inner",
+   "title": "Inner Monologue: Embodied Reasoning through Planning with Language Models",
+   "title_norm": "inner monologue embodied reasoning through planning with language models",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [
+    "2207.05608"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wenlong Huang, Fei Xia, Ted Xiao, Harris Chan, Jacky Liang, Pete Florence, Andy Zeng, Jonathan Tompson, Igor Mordatch, Yevgen Chebotar, Pierre Sermanet, Noah Brown, Tomas Jackson, Linda Luu, Sergey Levine, Karol Hausman, and Brian Ichter. 2022. Inner Monologue: Embodied Reasoning through Planning with Language Models. arXiv:2207.05608 [cs.RO]",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ibister2000consistency",
+   "title": "Consistency of personality in interactive characters: verbal cues, non-verbal cues, and user characteristics",
+   "title_norm": "consistency of personality in interactive characters verbal cues non verbal cues and user characteristics",
+   "first_surname": "Ibister",
+   "year": 2000,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Kristen Ibister and Clifford Nass. 2000. Consistency of personality in interactive characters: verbal cues, non-verbal cues, and user characteristics. International Journal of Human-Computer Studies 52, 1 (2000), 65–80.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "jiang_PromptMaker",
+   "title": "PromptMaker: Prompt-Based Prototyping with Large Language Models",
+   "title_norm": "promptmaker prompt based prototyping with large language models",
+   "first_surname": "Jiang",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [
+    "10.1145/3491101.3503564"
+   ],
+   "urls": [
+    "https://doi.org/10.1145/3491101.3503564"
+   ],
+   "visible": "Ellen Jiang, Kristen Olson, Edwin Toh, Alejandra Molina, Aaron Donsbach, Michael Terry, and Carrie J Cai. 2022. PromptMaker: Prompt-Based Prototyping with Large Language Models. In Extended Abstracts of the 2022 CHI Conference on Human Factors in Computing Systems (New Orleans, LA, USA) (CHI EA '22). Association for Computing Machinery, New York, NY, USA, Article 35, 8 pages. 9781450391566 https://doi.org/10.1145/3491101.3503564 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "john1996goms",
+   "title": "The GOMS family of user interface analysis techniques: Comparison and contrast",
+   "title_norm": "the goms family of user interface analysis techniques comparison and contrast",
+   "first_surname": "John",
+   "year": 1996,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Bonnie E John and David E Kieras. 1996. The GOMS family of user interface analysis techniques: Comparison and contrast. ACM Transactions on Computer-Human Interaction (TOCHI) 3, 4 (1996), 320–351.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "11_jones1999automated",
+   "title": "Automated Intelligent Pilots for Combat Flight Simulation",
+   "title_norm": "automated intelligent pilots for combat flight simulation",
+   "first_surname": "Jones",
+   "year": 1999,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Randolph M Jones, John E Laird, Paul E Nielsen, Karen J Coulter, Patrick Kenny, and Frank V Koss. 1999. Automated Intelligent Pilots for Combat Flight Simulation. AI Magazine 20, 1 (1999), 27–42.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "khattab2023demonstratesearchpredict",
+   "title": "Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP",
+   "title_norm": "demonstrate search predict composing retrieval and language models for knowledge intensive nlp",
+   "first_surname": "Khattab",
+   "year": 2023,
+   "arxiv": [
+    "2212.14024"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Omar Khattab, Keshav Santhanam, Xiang Lisa Li, David Hall, Percy Liang, Christopher Potts, and Matei Zaharia. 2023. Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP. arXiv:2212.14024 [cs.CL]",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "45_Knafla2011Introduction",
+   "title": "Introduction to Behavior Trees",
+   "title_norm": "introduction to behavior trees",
+   "first_surname": "Knafla",
+   "year": 2011,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "http://bjoernknafla.com/introduction-to-behavior-trees"
+   ],
+   "visible": "Bjoern Knafla. 2011. Introduction to Behavior Trees. http://bjoernknafla.com/introduction-to-behavior-trees",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Krishna2022",
+   "title": "Socially situated artificial intelligence enables learning from human interaction",
+   "title_norm": "socially situated artificial intelligence enables learning from human interaction",
+   "first_surname": "Krishna",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [
+    "10.1073/pnas.2115730119"
+   ],
+   "urls": [
+    "https://doi.org/10.1073/pnas.2115730119",
+    "https://www.pnas.org/doi/pdf/10.1073/pnas.2115730119"
+   ],
+   "visible": "Ranjay Krishna, Donsuk Lee, Li Fei-Fei, and Michael S. Bernstein. 2022. Socially situated artificial intelligence enables learning from human interaction. Proceedings of the National Academy of Sciences 119, 39 (2022), e2115730119. https://doi.org/10.1073/pnas.2115730119 doi: arXiv:https://www.pnas.org/doi/pdf/10.1073/pnas.2115730119",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Kruskal1952",
+   "title": "Use of ranks in one-criterion variance analysis",
+   "title_norm": "use of ranks in one criterion variance analysis",
+   "first_surname": "Kruskal",
+   "year": 1952,
+   "arxiv": [],
+   "doi": [
+    "10.1080/01621459.1952.10483441"
+   ],
+   "urls": [
+    "https://doi.org/10.1080/01621459.1952.10483441"
+   ],
+   "visible": "William H Kruskal and WA Wallis. 1952. Use of ranks in one-criterion variance analysis. J. Amer. Statist. Assoc. 47, 260 (1952), 583–621. https://doi.org/10.1080/01621459.1952.10483441 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "72_Phaser",
+   "title": "Welcome to Phaser 3",
+   "title_norm": "welcome to phaser 3",
+   "first_surname": "Labs",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://phaser.io/phaser3."
+   ],
+   "visible": "Phaser Labs. 2023. Welcome to Phaser 3. https://phaser.io/phaser3. Accessed on: 2023-04-03.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "36_Laird2001Knows",
+   "title": "It Knows What You’re Going To Do: Adding Anticipation to a Quakebot",
+   "title_norm": "it knows what you re going to do adding anticipation to a quakebot",
+   "first_surname": "Laird",
+   "year": 2001,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "John Laird. 2001. It Knows What You’re Going To Do: Adding Anticipation to a Quakebot. In Proceedings of the 2001 Workshop on Intelligent Cinematography and Editing. 63–69.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "4_laird2001human",
+   "title": "Human-Level AI's Killer Application: Interactive Computer Games",
+   "title_norm": "human level ai s killer application interactive computer games",
+   "first_surname": "Laird",
+   "year": 2001,
+   "arxiv": [],
+   "doi": [
+    "10.1609/aimag.v22i2.1558"
+   ],
+   "urls": [
+    "https://doi.org/10.1609/aimag.v22i2.1558"
+   ],
+   "visible": "John Laird and Michael VanLent. 2001. Human-Level AI's Killer Application: Interactive Computer Games. AI Magazine 22, 2 (2001), 15. https://doi.org/10.1609/aimag.v22i2.1558 doi:",
+   "gt_cites": 6,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "54_Laird2000It",
+   "title": "It Knows What You’re Going To Do: Adding Anticipation to a QUAKEBOT",
+   "title_norm": "it knows what you re going to do adding anticipation to a quakebot",
+   "first_surname": "Laird",
+   "year": 2000,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "John E. Laird. 2000. It Knows What You’re Going To Do: Adding Anticipation to a QUAKEBOT. In Papers from the AAAI 2000 Spring Symposium on Artificial Intelligence and Interactive Entertainment (Technical Report SS-00-02). AAAI Press, 41–50.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "56_Laird2012Soar",
+   "title": "The Soar Cognitive Architecture",
+   "title_norm": "the soar cognitive architecture",
+   "first_surname": "Laird",
+   "year": 2012,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "John E. Laird. 2012. The Soar Cognitive Architecture. MIT Press. 978-0262122962",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "58_Laird2017Standard",
+   "title": "A Standard Model of the Mind: Toward a Common Computational Framework across Artificial Intelligence, Cognitive Science, Neuroscience, and Robotics",
+   "title_norm": "a standard model of the mind toward a common computational framework across artificial intelligence cognitive science neuroscience and robotics",
+   "first_surname": "Laird",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "John E. Laird, Christian Lebiere, and Paul S. Rosenbloom. 2017. A Standard Model of the Mind: Toward a Common Computational Framework across Artificial Intelligence, Cognitive Science, Neuroscience, and Robotics. AI Magazine 38, 1 (2017), 13–26.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lam2023model",
+   "title": "Model Sketching: Centering Concepts in Early-Stage Machine Learning Model Design",
+   "title_norm": "model sketching centering concepts in early stage machine learning model design",
+   "first_surname": "Lam",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Michelle S Lam, Zixian Ma, Anne Li, Izequiel Freitas, Dakuo Wang, James A Landay, and Michael S Bernstein. 2023. Model Sketching: Centering Concepts in Early-Stage Machine Learning Model Design. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "33_LangleyIcarus",
+   "title": "Interleaving Learning, Problem Solving, and Execution in the Icarus Architecture",
+   "title_norm": "interleaving learning problem solving and execution in the icarus architecture",
+   "first_surname": "Langley",
+   "year": 2005,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Pat Langley, Dongkyu Choi, and Seth Rogers. 2005. Interleaving Learning, Problem Solving, and Execution in the Icarus Architecture. Technical Report. Stanford University, Center for the Study of Language and Information.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "laput2013pixeltone",
+   "title": "PixelTone: A Multimodal Interface for Image Editing",
+   "title_norm": "pixeltone a multimodal interface for image editing",
+   "first_surname": "Linder",
+   "year": 2013,
+   "arxiv": [],
+   "doi": [
+    "10.1145/2468356.2479533"
+   ],
+   "urls": [
+    "https://doi.org/10.1145/2468356.2479533"
+   ],
+   "visible": "Jason Linder, Gierad Laput, Mira Dontcheva, Gregg Wilensky, Walter Chang, Aseem Agarwala, and Eytan Adar. 2013. PixelTone: A Multimodal Interface for Image Editing. In CHI '13 Extended Abstracts on Human Factors in Computing Systems (Paris, France) (CHI EA '13). Association for Computing Machinery, New York, NY, USA, 2829–2830. 9781450319522 https://doi.org/10.1145/2468356.2479533 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "69_Liu2021What",
+   "title": "What Makes Good In-Context Examples for GPT-3?",
+   "title_norm": "what makes good in context examples for gpt 3",
+   "first_surname": "Liu",
+   "year": 2021,
+   "arxiv": [
+    "2101.06804"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2101.06804"
+   ],
+   "visible": "Jiachang Liu, Dinghan Shen, Yizhe Zhang, Bill Dolan, Lawrence Carin, and Weizhu Chen. 2021. What Makes Good In-Context Examples for GPT-3? CoRR abs/2101.06804 (2021). arXiv:2101.06804 https://arxiv.org/abs/2101.06804",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu2022opal",
+   "title": "Opal: Multimodal Image Generation for News Illustration",
+   "title_norm": "opal multimodal image generation for news illustration",
+   "first_surname": "Liu",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Vivian Liu, Han Qiao, and Lydia Chilton. 2022. Opal: Multimodal Image Generation for News Illustration. In Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology. 1–17.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "MaesPattie1995",
+   "title": "Artificial Life Meets Entertainment: Lifelike Autonomous Agents",
+   "title_norm": "artificial life meets entertainment lifelike autonomous agents",
+   "first_surname": "Maes",
+   "year": 1995,
+   "arxiv": [],
+   "doi": [
+    "10.1145/219717.219808"
+   ],
+   "urls": [
+    "https://doi.org/10.1145/219717.219808"
+   ],
+   "visible": "Pattie Maes. 1995. Artificial Life Meets Entertainment: Lifelike Autonomous Agents. Commun. ACM 38, 11 (nov 1995), 108–114. 0001-0782 https://doi.org/10.1145/219717.219808 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "37_McCoy2009Comme",
+   "title": "Comme il Faut: A System for Simulating Social Games Between Autonomous Characters",
+   "title_norm": "comme il faut a system for simulating social games between autonomous characters",
+   "first_surname": "McCoy",
+   "year": 2009,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Josh McCoy, Michael Mateas, and Noah Wardrip-Fruin. 2009. Comme il Faut: A System for Simulating Social Games Between Autonomous Characters. In Proceedings of the 7th International Conference on Digital Arts and Culture. 87–94.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "27_mccoy2011prom",
+   "title": "Prom Week: Social Physics as Gameplay",
+   "title_norm": "prom week social physics as gameplay",
+   "first_surname": "McCoy",
+   "year": 2011,
+   "arxiv": [],
+   "doi": [
+    "10.1145/2159365.2159377"
+   ],
+   "urls": [
+    "https://doi.org/10.1145/2159365.2159377"
+   ],
+   "visible": "Josh McCoy, Mike Treanor, Ben Samuel, Michael Mateas, and Noah Wardrip-Fruin. 2011a. Prom Week: Social Physics as Gameplay. In Proceedings of the 6th International Conference on Foundations of Digital Games (FDG'11). ACM, Bordeaux, France, 70–77. https://doi.org/10.1145/2159365.2159377 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "26_mccoy2012prom",
+   "title": "Prom Week",
+   "title_norm": "prom week",
+   "first_surname": "McCoy",
+   "year": 2012,
+   "arxiv": [],
+   "doi": [
+    "10.1145/2282338.2282340"
+   ],
+   "urls": [
+    "https://doi.org/10.1145/2282338.2282340"
+   ],
+   "visible": "Josh McCoy, Mike Treanor, Ben Samuel, Anna Reed, Michael Mateas, and Noah Wardrip-Fruin. 2012. Prom Week. In Proceedings of the 7th International Conference on Foundations of Digital Games (FDG'12). ACM, Raleigh, NC, USA, 1–8. https://doi.org/10.1145/2282338.2282340 doi:",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "28_mccoy2011comme",
+   "title": "Comme il faut: A System for Authoring Playable Social Models",
+   "title_norm": "comme il faut a system for authoring playable social models",
+   "first_surname": "McCoy",
+   "year": 2011,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Josh McCoy, Mike Treanor, Ben Samuel, Noah Wardrip-Fruin, and Michael Mateas. 2011b. Comme il faut: A System for Authoring Playable Social Models. In Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment (AIIDE'11). AAAI, Stanford, CA, USA, 38–43.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "39_Minsky1970Draft",
+   "title": "Draft of a proposal to ARPA for research on artificial intelligence at MIT, 1970–71",
+   "title_norm": "draft of a proposal to arpa for research on artificial intelligence at mit 1970 71",
+   "first_surname": "Minsky",
+   "year": 1970,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Marvin Minsky and Seymour Papert. 1970. Draft of a proposal to ARPA for research on artificial intelligence at MIT, 1970–71.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "24_miyashita2017developing",
+   "title": "Developing Game AI Agent Behaving Like Human by Mixing Reinforcement Learning and Supervised Learning",
+   "title_norm": "developing game ai agent behaving like human by mixing reinforcement learning and supervised learning",
+   "first_surname": "Miyashita",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [
+    "10.1109/SNPD.2017.8023884"
+   ],
+   "urls": [
+    "https://doi.org/10.1109/SNPD.2017.8023884"
+   ],
+   "visible": "Shohei Miyashita, Xinyu Lian, Xiao Zeng, Takashi Matsubara, and Kuniaki Uehara. 2017. Developing Game AI Agent Behaving Like Human by Mixing Reinforcement Learning and Supervised Learning. In Proceedings of the 18th IEEE/ACIS International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD). Kanazawa, Japan, 153–158. https://doi.org/10.1109/SNPD.2017.8023884 doi:",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "53_Nareyek2007Game",
+   "title": "Game AI is dead. Long live game AI!",
+   "title_norm": "game ai is dead long live game ai",
+   "first_surname": "Nareyek",
+   "year": 2007,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Alexander Nareyek. 2007. Game AI is dead. Long live game AI! IEEE Intelligent Systems 22, 1 (2007), 9–11.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "14_newell1990unified",
+   "title": "Unified Theories of Cognition",
+   "title_norm": "unified theories of cognition",
+   "first_surname": "Newell",
+   "year": 1990,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Allen Newell. 1990. Unified Theories of Cognition. Harvard University Press, Cambridge, Massachusetts.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "openai_chatgpt",
+   "title": "Introducing ChatGPT",
+   "title_norm": "introducing chatgpt",
+   "first_surname": "OpenAI",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://openai.com/blog/chatgpt."
+   ],
+   "visible": "OpenAI. 2022. Introducing ChatGPT. https://openai.com/blog/chatgpt. Accessed on: 2023-04-03.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "orland2021metaverse",
+   "title": "So what is 'the metaverse', exactly?",
+   "title_norm": "so what is the metaverse exactly",
+   "first_surname": "Orl",
+   "year": 2021,
+   "arxiv": [
+    "2111.04169"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arstechnica.com/gaming/2021/11/so-what-is-the-metaverse-exactly/"
+   ],
+   "visible": "Kyle Orland. 2021. So what is 'the metaverse', exactly? Ars Technica (7 November 2021). arXiv:2111.04169 https://arstechnica.com/gaming/2021/11/so-what-is-the-metaverse-exactly/",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ouyang2022training",
+   "title": "Training language models to follow instructions with human feedback",
+   "title_norm": "training language models to follow instructions with human feedback",
+   "first_surname": "Ouyang",
+   "year": 2022,
+   "arxiv": [
+    "2203.02155"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Long Ouyang, Jeff Wu, Xu Jiang, Diogo Almeida, Carroll L. Wainwright, Pamela Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray, John Schulman, Jacob Hilton, Fraser Kelton, Luke Miller, Maddie Simens, Amanda Askell, Peter Welinder, Paul Christiano, Jan Leike, and Ryan Lowe. 2022. Training language models to follow instructions with human feedback. arXiv:2203.02155 [cs.CL]",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "9_park2022socialsimulacra",
+   "title": "Social Simulacra: Creating Populated Prototypes for Social Computing Systems",
+   "title_norm": "social simulacra creating populated prototypes for social computing systems",
+   "first_surname": "Park",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [
+    "10.1145/3526113.3545616"
+   ],
+   "urls": [
+    "https://doi.org/10.1145/3526113.3545616"
+   ],
+   "visible": "Joon Sung Park, Lindsay Popowski, Carrie J. Cai, Meredith Ringel Morris, Percy Liang, and Michael S. Bernstein. 2022. Social Simulacra: Creating Populated Prototypes for Social Computing Systems. In In the 35th Annual ACM Symposium on User Interface Software and Technology (UIST '22) (Bend, OR, USA) (UIST '22). Association for Computing Machinery, New York, NY, USA. 9781450393201 https://doi.org/10.1145/3526113.3545616 doi:",
+   "gt_cites": 10,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "55_Pew1998Modeling",
+   "title": "Modeling Human and Organizational Behavior: Applications to Military Simulations",
+   "title_norm": "modeling human and organizational behavior applications to military simulations",
+   "first_surname": "Pew",
+   "year": 1998,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Richard W. Pew and Ann S. Mavor (Eds.). 1998. Modeling Human and Organizational Behavior: Applications to Military Simulations. National Academy Press, Washington, D.C.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "46_Pillosu2009Coordinating",
+   "title": "Coordinating Agents with Behavior Trees: Synchronizing Multiple Agents in CryEngine 2",
+   "title_norm": "coordinating agents with behavior trees synchronizing multiple agents in cryengine 2",
+   "first_surname": "Pillosu",
+   "year": 2009,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://aiarchitect.wordpress.com/2009/10/19/coordinating-agents-with-behavior-trees-synchronizing-multiple-agents-in-cryengine-2/"
+   ],
+   "visible": "Roberto Pillosu. 2009. Coordinating Agents with Behavior Trees: Synchronizing Multiple Agents in CryEngine 2. https://aiarchitect.wordpress.com/2009/10/19/coordinating-agents-with-behavior-trees-synchronizing-multiple-agents-in-cryengine-2/",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "17_prolific2022",
+   "title": "Prolific: Quickly Find Research Participants You Can Trust",
+   "title_norm": "prolific quickly find research participants you can trust",
+   "first_surname": "Prolific",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://www.prolific.co/"
+   ],
+   "visible": "Prolific. 2022. Prolific: Quickly Find Research Participants You Can Trust. https://www.prolific.co/",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "reeves1996media",
+   "title": "The media equation: How people treat computers, television, and new media like real people and places",
+   "title_norm": "the media equation how people treat computers television and new media like real people and places",
+   "first_surname": "Reeves",
+   "year": 1996,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Byron Reeves and Clifford Nass. 1996. The media equation: How people treat computers, television, and new media like real people and places. Cambridge University Press.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "6_riedl2012interactive",
+   "title": "Interactive narrative: A novel application of artificial intelligence for computer games",
+   "title_norm": "interactive narrative a novel application of artificial intelligence for computer games",
+   "first_surname": "Riedl",
+   "year": 2012,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Mark O. Riedl. 2012. Interactive narrative: A novel application of artificial intelligence for computer games. In Proceedings of the Twenty-Sixth AAAI Conference on Artificial Intelligence (AAAI'12). 2160–2165.",
+   "gt_cites": 6,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "21_riedl2005objective",
+   "title": "An Objective Character Believability Evaluation Procedure for Multi-Agent Story Generation Systems",
+   "title_norm": "an objective character believability evaluation procedure for multi agent story generation systems",
+   "first_surname": "Riedl",
+   "year": 2005,
+   "arxiv": [],
+   "doi": [
+    "10.1007/11550617_5"
+   ],
+   "urls": [
+    "https://doi.org/10.1007/11550617_5"
+   ],
+   "visible": "Mark O. Riedl and R. Michael Young. 2005. An Objective Character Believability Evaluation Procedure for Multi-Agent Story Generation Systems. In Proceedings of the 5th International Working Conference on Intelligent Virtual Agents (IVA'05). Kos, Greece, 58–70. https://doi.org/10.1007/11550617_5 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "16_rolf2015fight",
+   "title": "The Fight for 15: The Right Wage for a Working America",
+   "title_norm": "the fight for 15 the right wage for a working america",
+   "first_surname": "Rolf",
+   "year": 2015,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "David Rolf. 2015. The Fight for 15: The Right Wage for a Working America. The New Press.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "rong2016codemend",
+   "title": "Codemend: Assisting interactive programming with bimodal embedding",
+   "title_norm": "codemend assisting interactive programming with bimodal embedding",
+   "first_surname": "Rong",
+   "year": 2016,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Xin Rong, Shiyan Yan, Stephen Oney, Mira Dontcheva, and Eytan Adar. 2016. Codemend: Assisting interactive programming with bimodal embedding. In Proceedings of the 29th Annual Symposium on User Interface Software and Technology. 247–258.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shneiderman2022human",
+   "title": "Human-centered AI",
+   "title_norm": "human centered ai",
+   "first_surname": "Shneiderman",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ben Shneiderman. 2022. Human-centered AI. Oxford University Press.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shneiderman1997direct",
+   "title": "Direct manipulation vs. interface agents",
+   "title_norm": "direct manipulation vs interface agents",
+   "first_surname": "Shneiderman",
+   "year": 1997,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ben Shneiderman and Pattie Maes. 1997. Direct manipulation vs. interface agents. interactions 4, 6 (1997), 42–61.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "30_NEURIPS2021_86e8f7ab",
+   "title": "Evaluation of Human-AI Teams for Learned and Rule-Based Agents in Hanabi",
+   "title_norm": "evaluation of human ai teams for learned and rule based agents in hanabi",
+   "first_surname": "Siu",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://proceedings.neurips.cc/paper_files/paper/2021/file/86e8f7ab32cfd12577bc2619bc635690-Paper.pdf"
+   ],
+   "visible": "Ho Chit Siu, Jaime Peña, Edenna Chen, Yutai Zhou, Victor Lopez, Kyle Palko, Kimberlee Chang, and Ross Allen. 2021. Evaluation of Human-AI Teams for Learned and Rule-Based Agents in Hanabi. In Advances in Neural Information Processing Systems, M. Ranzato, A. Beygelzimer, Y. Dauphin, P.S. Liang, and J. Wortman Vaughan (Eds.), Vol. 34. Curran Associates, Inc., 16183–16195. https://proceedings.neurips.cc/paper_files/paper/2021/file/86e8f7ab32cfd12577bc2619bc635690-Paper.pdf",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "64_Sorensen_2022",
+   "title": "An Information-theoretic Approach to Prompt Engineering Without Ground Truth Labels",
+   "title_norm": "an information theoretic approach to prompt engineering without ground truth labels",
+   "first_surname": "Sorensen",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [
+    "10.18653/v1/2022.acl-long.60"
+   ],
+   "urls": [
+    "https://doi.org/10.18653/v1/2022.acl-long.60"
+   ],
+   "visible": "Taylor Sorensen, Joshua Robinson, Christopher Rytting, Alexander Shaw, Kyle Rogers, Alexia Delorey, Mahmoud Khalil, Nancy Fulda, and David Wingate. 2022. An Information-theoretic Approach to Prompt Engineering Without Ground Truth Labels. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). Association for Computational Linguistics. https://doi.org/10.18653/v1/2022.acl-long.60 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "1_swartout2006toward",
+   "title": "Toward virtual humans",
+   "title_norm": "toward virtual humans",
+   "first_surname": "Swartout",
+   "year": 2006,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "William Swartout, Jonathan Gratch, Randall Hill, Eduard Hovy, Stacy Marsella, Jeff Rickel, and David Traum. 2006. Toward virtual humans. AI Magazine 27, 1 (2006).",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "10_tambe1995intelligent",
+   "title": "Intelligent agents for interactive simulation environments",
+   "title_norm": "intelligent agents for interactive simulation environments",
+   "first_surname": "Tambe",
+   "year": 1995,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Milind Tambe, W Lewis Johnson, Randolph M Jones, Frank Koss, John E Laird, Paul S Rosenbloom, and Karl Schwamb. 1995. Intelligent agents for interactive simulation environments. AI Magazine 16, 1 (1995), 15.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "18_thomas2006general",
+   "title": "A General Inductive Approach for Analyzing Qualitative Evaluation Data",
+   "title_norm": "a general inductive approach for analyzing qualitative evaluation data",
+   "first_surname": "Thomas",
+   "year": 2006,
+   "arxiv": [],
+   "doi": [
+    "10.1177/1098214005283748"
+   ],
+   "urls": [
+    "https://doi.org/10.1177/1098214005283748"
+   ],
+   "visible": "David R. Thomas. 2006. A General Inductive Approach for Analyzing Qualitative Evaluation Data. American Journal of Evaluation 27, 2 (2006), 237–246. https://doi.org/10.1177/1098214005283748 doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "42_Thomas1981Disney",
+   "title": "Disney Animation: The Illusion of Life",
+   "title_norm": "disney animation the illusion of life",
+   "first_surname": "Thomas",
+   "year": 1981,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Frank Thomas and Ollie Johnston. 1981. Disney Animation: The Illusion of Life. Abbeville Press, New York.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "32_Umarov2012Believable",
+   "title": "Believable and Effective AI Agents in Virtual Worlds: Current State and Future Perspectives",
+   "title_norm": "believable and effective ai agents in virtual worlds current state and future perspectives",
+   "first_surname": "Umarov",
+   "year": 2012,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ilshat Umarov, Mikhail Mozgovoy, and Patrick C. Rogers. 2012. Believable and Effective AI Agents in Virtual Worlds: Current State and Future Perspectives. International Journal of Gaming and Computer-Mediated Simulations 4, 2 (2012), 37–59.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Upton2006",
+   "title": "A Dictionary of Statistics",
+   "title_norm": "a dictionary of statistics",
+   "first_surname": "Upton",
+   "year": 2006,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Graham Upton and Ian Cook. 2006. A Dictionary of Statistics ( edition2 ed.). Oxford University Press, Oxford, United Kingdom.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "50_Vinyals2019Grandmaster",
+   "title": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
+   "title_norm": "grandmaster level in starcraft ii using multi agent reinforcement learning",
+   "first_surname": "Vinyals",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [
+    "10.1038/s41586-019-1724-z"
+   ],
+   "urls": [
+    "https://doi.org/10.1038/s41586-019-1724-z"
+   ],
+   "visible": "Oriol Vinyals, Igor Babuschkin, Wojciech M. Czarnecki, and et al. 2019. Grandmaster level in StarCraft II using multi-agent reinforcement learning. Nature 575 (2019), 350–354. https://doi.org/10.1038/s41586-019-1724-z doi:",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "70_wei2023chainofthought",
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "title_norm": "chain of thought prompting elicits reasoning in large language models",
+   "first_surname": "Wei",
+   "year": 2023,
+   "arxiv": [
+    "2201.11903"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, and Denny Zhou. 2023. Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. arXiv:2201.11903 [cs.CL]",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "weiser1991computer",
+   "title": "The computer for the 21st century",
+   "title_norm": "the computer for the 21st century",
+   "first_surname": "Weiser",
+   "year": 1991,
+   "arxiv": [],
+   "doi": [
+    "10.1038/scientificamerican0991-94"
+   ],
+   "urls": [
+    "https://doi.org/10.1038/scientificamerican0991-94"
+   ],
+   "visible": "Mark Weiser. 1991. The computer for the 21st century. Scientific American 265, 3 (1991), 94–104. 0036-8733 https://doi.org/10.1038/scientificamerican0991-94 doi:",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "weizenbaum1966eliza",
+   "title": "ELIZA—a computer program for the study of natural language communication between man and machine",
+   "title_norm": "eliza a computer program for the study of natural language communication between man and machine",
+   "first_surname": "Weizenbaum",
+   "year": 1966,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Joseph Weizenbaum. 1966. ELIZA—a computer program for the study of natural language communication between man and machine. Commun. ACM 9, 1 (1966), 36–45.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "winograd1971procedures",
+   "title": "Procedures as a Representation for Data in a Computer Program for Understanding Natural Language",
+   "title_norm": "procedures as a representation for data in a computer program for understanding natural language",
+   "first_surname": "Winograd",
+   "year": 1971,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Terry Winograd. 1971. Procedures as a Representation for Data in a Computer Program for Understanding Natural Language. (1971).",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wu2021recursively",
+   "title": "Recursively Summarizing Books with Human Feedback",
+   "title_norm": "recursively summarizing books with human feedback",
+   "first_surname": "Wu",
+   "year": 2021,
+   "arxiv": [
+    "2109.10862"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jeff Wu, Long Ouyang, Daniel M. Ziegler, Nisan Stiennon, Ryan Lowe, Jan Leike, and Paul Christiano. 2021. Recursively Summarizing Books with Human Feedback. arXiv:2109.10862 [cs.CL]",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "61_Wu2022PromptChainer",
+   "title": "PromptChainer: Chaining Large Language Model Prompts through Visual Programming",
+   "title_norm": "promptchainer chaining large language model prompts through visual programming",
+   "first_surname": "Wu",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Tongshuang Wu, Ellen Jiang, Aaron Donsbach, Jeff Gray, Alejandra Molina, Michael Terry, and Carrie J Cai. 2022a. PromptChainer: Chaining Large Language Model Prompts through Visual Programming. In CHI EA '22: Extended Abstracts of the 2022 CHI Conference on Human Factors in Computing Systems.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "62_Wu2021AIChains",
+   "title": "AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts",
+   "title_norm": "ai chains transparent and controllable human ai interaction by chaining large language model prompts",
+   "first_surname": "Wu",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Tongshuang Wu, Michael Terry, and Carrie J Cai. 2022b. AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts. In CHI '22: Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yang2020re",
+   "title": "Re-examining whether, why, and how human-AI interaction is uniquely difficult to design",
+   "title_norm": "re examining whether why and how human ai interaction is uniquely difficult to design",
+   "first_surname": "Yang",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Qian Yang, Aaron Steinfeld, Carolyn Rosé, and John Zimmerman. 2020. Re-examining whether, why, and how human-AI interaction is uniquely difficult to design. In Proceedings of the 2020 chi conference on human factors in computing systems. 1–13.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "25_yannakakis2012game",
+   "title": "Game AI revisited",
+   "title_norm": "game ai revisited",
+   "first_surname": "Yannakakis",
+   "year": 2012,
+   "arxiv": [],
+   "doi": [
+    "10.1145/2212908.2212950"
+   ],
+   "urls": [
+    "https://doi.org/10.1145/2212908.2212950"
+   ],
+   "visible": "Georgios N. Yannakakis. 2012. Game AI revisited. In Proceedings of the 9th Conference on Computing Frontiers. ACM, Cagliari, Italy, 285–292. https://doi.org/10.1145/2212908.2212950 doi:",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "5_zubek2002towards",
+   "title": "Towards implementation of social interaction",
+   "title_norm": "towards implementation of social interaction",
+   "first_surname": "Zubek",
+   "year": 2002,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://www.aaai.org/Papers/Symposia/Spring/2002/SS-02-01/SS02-01-003.pdf"
+   ],
+   "visible": "Robert Zubek. 2002. Towards implementation of social interaction. In AAAI Spring Symposium on Artificial Intelligence and Interactive Entertainment. AAAI Press. https://www.aaai.org/Papers/Symposia/Spring/2002/SS-02-01/SS02-01-003.pdf",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  }
+ ]
+}

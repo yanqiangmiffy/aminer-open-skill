@@ -1,0 +1,36 @@
+{
+ "gt": 40,
+ "extracted": 304,
+ "titled_gt": 40,
+ "seg_recall": 1.0,
+ "seg_precision": 0.1316,
+ "merged": 0,
+ "missed": 0,
+ "spurious": 264,
+ "year_acc": 0.975,
+ "arxiv": {
+  "tp": 26,
+  "fp": 0,
+  "fn": 1
+ },
+ "doi": {
+  "tp": 0,
+  "fp": 2,
+  "fn": 0
+ },
+ "cite_link_recall": 0.775,
+ "reported_uncited": 273,
+ "reported_dangling": 0,
+ "citation_style": "superscript",
+ "citing_sentences": 39,
+ "missed_titles": [],
+ "spurious_raw": [
+  "A ADDITIONAL RESULTS",
+  "A.1 GPT-3 EXPERIMENTS",
+  "HotpotQA (exact match) ALFWorld (success rate %)",
+  "We run additional GPT-3 (Brown et al., 2020) experiments to confirm ReAct prompting performance is g",
+  "A.2 REACT OBTAINS UP-TO-DATE KNOWLEDGE ON HOTPOTQA",
+  "A.3 HUMAN-IN-THE-LOOP BEHAVIOR CORRECTION ON ALFWORLD"
+ ],
+ "merged_examples": []
+}

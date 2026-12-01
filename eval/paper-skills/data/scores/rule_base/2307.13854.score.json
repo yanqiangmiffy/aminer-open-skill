@@ -1,0 +1,43 @@
+{
+ "gt": 51,
+ "extracted": 8,
+ "titled_gt": 51,
+ "seg_recall": 0.0,
+ "seg_precision": 0.0,
+ "merged": 0,
+ "missed": 51,
+ "spurious": 8,
+ "year_acc": 0.0,
+ "arxiv": {
+  "tp": 0,
+  "fp": 0,
+  "fn": 0
+ },
+ "doi": {
+  "tp": 0,
+  "fp": 0,
+  "fn": 0
+ },
+ "cite_link_recall": 0.0,
+ "reported_uncited": 0,
+ "reported_dangling": 0,
+ "citation_style": "unknown",
+ "citing_sentences": 0,
+ "missed_titles": [
+  "Vision-and-language navigation: Interpreting visually-grounded navigat",
+  "Palm 2 technical report",
+  "Benchmarking hierarchical script knowledge",
+  "Reinforcement learning for mapping instructions to actions",
+  "Openai gym",
+  "Evaluating large language models trained on code"
+ ],
+ "spurious_raw": [
+  "textbox ’Search’ focused: True required: False",
+  "link ’Find directions between two points’",
+  "heading ’Search Results’",
+  "button ’Close’ URL: http://openstreetmap.org OBJECTIVE: Show me the restaurants near ABC PREVIOUS AC",
+  "textbox ’Search’ focused: True required: False",
+  "link ’Find directions between two points’"
+ ],
+ "merged_examples": []
+}

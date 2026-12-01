@@ -1,0 +1,33 @@
+{
+ "gt": 109,
+ "extracted": 109,
+ "titled_gt": 109,
+ "seg_recall": 0.9908,
+ "seg_precision": 0.9908,
+ "merged": 0,
+ "missed": 1,
+ "spurious": 1,
+ "year_acc": 0.9907,
+ "arxiv": {
+  "tp": 14,
+  "fp": 0,
+  "fn": 0
+ },
+ "doi": {
+  "tp": 23,
+  "fp": 0,
+  "fn": 0
+ },
+ "cite_link_recall": 1.0,
+ "reported_uncited": 0,
+ "reported_dangling": 0,
+ "citation_style": "numeric",
+ "citing_sentences": 69,
+ "missed_titles": [
+  "TrueSkill : A Bayesian Skill Rating System"
+ ],
+ "spurious_raw": [
+  "Ralf Herbrich, Tom Minka, and Thore Graepel. 2006. TrueSkill™: A Bayesian Skill Rating System. In Ad"
+ ],
+ "merged_examples": []
+}

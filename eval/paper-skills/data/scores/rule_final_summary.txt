@@ -1,0 +1,26 @@
+paper         gt |   ext b/n |    segR b/n |    segP b/n |  citeLink b/n | falseUncited b/n | dangl b/n | style b -> n
+2210.03629    40 |  304/40   | 1.00 / 1.00 | 0.13 / 1.00 | 0.78 / 0.93 |    273 / 0      |   0 / 0   | superscript -> author-year
+2302.04761    56 |   56/56   | 1.00 / 1.00 | 1.00 / 1.00 | 0.96 / 1.00 |      2 / 0      |   0 / 0   | superscript -> author-year
+2303.11366    31 |   31/31   | 1.00 / 1.00 | 1.00 / 1.00 | 1.00 / 1.00 |      0 / 0      |   0 / 0   | numeric -> numeric
+2303.17580    37 |   37/37   | 1.00 / 1.00 | 1.00 / 1.00 | 1.00 / 1.00 |      0 / 0      |   1 / 0   | numeric -> numeric
+2303.17760   137 |  137/137  | 1.00 / 1.00 | 1.00 / 1.00 | 1.00 / 1.00 |      0 / 0      |   1 / 0   | numeric -> numeric
+2304.03442   109 |  109/109  | 0.99 / 0.99 | 0.99 / 0.99 | 1.00 / 1.00 |      0 / 0      |   1 / 0   | numeric -> numeric
+2305.10601    44 |   44/44   | 1.00 / 1.00 | 1.00 / 1.00 | 1.00 / 1.00 |      0 / 0      |   0 / 0   | numeric -> numeric
+2305.16291    92 |   92/92   | 0.99 / 1.00 | 0.96 / 0.97 | 1.00 / 1.00 |      0 / 0      |   1 / 0   | numeric -> numeric
+2307.07924    70 |   70/70   | 1.00 / 1.00 | 1.00 / 1.00 | 0.79 / 0.97 |     15 / 1      |   0 / 0   | author-year -> author-year
+2307.13854    51 |    8/51   | 0.00 / 1.00 | 0.00 / 1.00 | 0.00 / 1.00 |      0 / 0      |   0 / 0   | unknown -> author-year
+2307.16789    47 |   47/47   | 1.00 / 1.00 | 1.00 / 1.00 | 0.83 / 1.00 |      8 / 0      |   0 / 0   | author-year -> author-year
+2308.00352    77 |  138/77   | 0.97 / 1.00 | 0.54 / 1.00 | 0.75 / 1.00 |     82 / 0      |   0 / 0   | author-year -> author-year
+2308.08155    47 |   47/47   | 1.00 / 1.00 | 1.00 / 1.00 | 0.91 / 0.98 |      4 / 1      |   0 / 0   | superscript -> author-year
+2308.11432   185 |  185/185  | 1.00 / 1.00 | 1.00 / 1.00 | 0.96 / 0.97 |      7 / 0      |   0 / 0   | numeric -> numeric
+2402.01680    89 |    0/89   | 0.00 / 1.00 | 0.00 / 1.00 | 0.00 / 0.97 |      0 / 0      |   0 / 0   | unknown -> author-year
+2402.02716    65 |   65/65   | 1.00 / 1.00 | 1.00 / 1.00 | 0.03 / 1.00 |     63 / 0      |   0 / 0   | author-year -> author-year
+2404.13501   174 |  174/174  | 1.00 / 1.00 | 1.00 / 1.00 | 0.98 / 0.98 |      3 / 0      |   0 / 0   | numeric -> numeric
+2405.15793    71 |   71/71   | 0.99 / 1.00 | 0.99 / 1.00 | 1.00 / 1.00 |      0 / 0      |   1 / 0   | numeric -> numeric
+2501.00083    35 |   35/35   | 1.00 / 1.00 | 1.00 / 1.00 | 1.00 / 1.00 |      0 / 0      |   0 / 0   | numeric -> numeric
+BASE: entries correctly split 1309/1454 = 0.900 | extracted 1650 | spurious 340 | cite-linked 1179/1309 = 0.901 | false 'uncited' 457 | false dangling 5
+NEW : entries correctly split 1453/1454 = 0.999 | extracted 1457 | spurious 4 | cite-linked 1435/1453 = 0.988 | false 'uncited' 2 | false dangling 0
+base DOI {'tp': 26, 'fp': 9, 'fn': 0} P=0.743 | arXiv {'tp': 528, 'fp': 0, 'fn': 77} P=1.000 R=0.873 | year acc 0.9946
+final DOI {'tp': 47, 'fp': 1, 'fn': 0} P=0.979 | arXiv {'tp': 665, 'fp': 0, 'fn': 0} P=1.000 R=1.000 | year acc 0.9972
+{'n': 1311, 'exact': 0.685, 'within1': 0.912, 'over': 0.035, 'under': 0.28, 'sum_skill': 1983, 'sum_gt': 2435}
+{'n': 1453, 'exact': 0.801, 'within1': 0.95, 'over': 0.003, 'under': 0.195, 'sum_skill': 2306, 'sum_gt': 2708}

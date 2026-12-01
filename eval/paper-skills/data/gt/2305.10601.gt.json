@@ -1,0 +1,609 @@
+{
+ "id": "2305.10601",
+ "n": 44,
+ "nocite_all": false,
+ "entries": [
+  {
+   "key": "brown2020language",
+   "title": "Language models are few-shot learners",
+   "title_norm": "language models are few shot learners",
+   "first_surname": "Brown",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "T. Brown, B. Mann, N. Ryder, M. Subbiah, J. D. Kaplan, P. Dhariwal, A. Neelakantan, P. Shyam, G. Sastry, A. Askell, et al. Language models are few-shot learners. Advances in neural information processing systems, 33: 1877–1901, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Browne2012ASO",
+   "title": "A survey of monte carlo tree search methods",
+   "title_norm": "a survey of monte carlo tree search methods",
+   "first_surname": "Browne",
+   "year": 2012,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "C. Browne, E. J. Powley, D. Whitehouse, S. M. M. Lucas, P. I. Cowling, P. Rohlfshagen, S. Tavener, D. P. Liebana, S. Samothrakis, and S. Colton. A survey of monte carlo tree search methods. IEEE Transactions on Computational Intelligence and AI in Games, 4: 1–43, 2012.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "campbell2002deep",
+   "title": "Deep blue",
+   "title_norm": "deep blue",
+   "first_surname": "Campbell",
+   "year": 2002,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "M. Campbell, A. J. Hoane Jr, and F.-h. Hsu. Deep blue. Artificial intelligence, 134 (1-2): 57–83, 2002.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2023teaching",
+   "title": "Teaching large language models to self-debug",
+   "title_norm": "teaching large language models to self debug",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "X. Chen, M. Lin, N. Schärli, and D. Zhou. Teaching large language models to self-debug, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chowdhery2022palm",
+   "title": "Palm: Scaling language modeling with pathways",
+   "title_norm": "palm scaling language modeling with pathways",
+   "first_surname": "Chowdhery",
+   "year": 2022,
+   "arxiv": [
+    "2204.02311"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "A. Chowdhery, S. Narang, J. Devlin, M. Bosma, G. Mishra, A. Roberts, P. Barham, H. W. Chung, C. Sutton, S. Gehrmann, et al. Palm: Scaling language modeling with pathways. arXiv preprint arXiv:2204.02311, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "creswell2022faithful",
+   "title": "Faithful reasoning using large language models",
+   "title_norm": "faithful reasoning using large language models",
+   "first_surname": "Creswell",
+   "year": 2022,
+   "arxiv": [
+    "2208.14271"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "A. Creswell and M. Shanahan. Faithful reasoning using large language models. arXiv preprint arXiv:2208.14271, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "daw2005uncertainty",
+   "title": "Uncertainty-based competition between prefrontal and dorsolateral striatal systems for behavioral control",
+   "title_norm": "uncertainty based competition between prefrontal and dorsolateral striatal systems for behavioral control",
+   "first_surname": "Daw",
+   "year": 2005,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "N. D. Daw, Y. Niv, and P. Dayan. Uncertainty-based competition between prefrontal and dorsolateral striatal systems for behavioral control. Nature neuroscience, 8 (12): 1704–1711, 2005.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gao2023pal",
+   "title": "Pal: Program-aided language models",
+   "title_norm": "pal program aided language models",
+   "first_surname": "Gao",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "L. Gao, A. Madaan, S. Zhou, U. Alon, P. Liu, Y. Yang, J. Callan, and G. Neubig. Pal: Program-aided language models, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hao2023reasoning",
+   "title": "Reasoning with language model is planning with world model",
+   "title_norm": "reasoning with language model is planning with world model",
+   "first_surname": "Hao",
+   "year": 2023,
+   "arxiv": [
+    "2305.14992"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "S. Hao, Y. Gu, H. Ma, J. J. Hong, Z. Wang, D. Z. Wang, and Z. Hu. Reasoning with language model is planning with world model. arXiv preprint arXiv:2305.14992, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "a-star",
+   "title": "A formal basis for the heuristic determination of minimum cost paths",
+   "title_norm": "a formal basis for the heuristic determination of minimum cost paths",
+   "first_surname": "Hart",
+   "year": 1968,
+   "arxiv": [],
+   "doi": [
+    "10.1109/TSSC.1968.300136"
+   ],
+   "urls": [],
+   "visible": "P. E. Hart, N. J. Nilsson, and B. Raphael. A formal basis for the heuristic determination of minimum cost paths. IEEE Transactions on Systems Science and Cybernetics, 4 (2): 100–107, 1968a. doi:10.1109/TSSC.1968.300136.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hart1968formal",
+   "title": "A formal basis for the heuristic determination of minimum cost paths",
+   "title_norm": "a formal basis for the heuristic determination of minimum cost paths",
+   "first_surname": "Hart",
+   "year": 1968,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "P. E. Hart, N. J. Nilsson, and B. Raphael. A formal basis for the heuristic determination of minimum cost paths. IEEE transactions on Systems Science and Cybernetics, 4 (2): 100–107, 1968b.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2022language",
+   "title": "Language models as zero-shot planners: Extracting actionable knowledge for embodied agents",
+   "title_norm": "language models as zero shot planners extracting actionable knowledge for embodied agents",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "W. Huang, P. Abbeel, D. Pathak, and I. Mordatch. Language models as zero-shot planners: Extracting actionable knowledge for embodied agents, 2022a.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "inner2022huang",
+   "title": "Inner monologue: Embodied reasoning through planning with language models",
+   "title_norm": "inner monologue embodied reasoning through planning with language models",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [
+    "2207.05608"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "W. Huang, F. Xia, T. Xiao, H. Chan, J. Liang, P. Florence, A. Zeng, J. Tompson, I. Mordatch, Y. Chebotar, et al. Inner monologue: Embodied reasoning through planning with language models. arXiv preprint arXiv:2207.05608, 2022b.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "jung2022maieutic",
+   "title": "Maieutic prompting: Logically consistent reasoning with recursive explanations",
+   "title_norm": "maieutic prompting logically consistent reasoning with recursive explanations",
+   "first_surname": "Jung",
+   "year": 2022,
+   "arxiv": [
+    "2205.11822"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "J. Jung, L. Qin, S. Welleck, F. Brahman, C. Bhagavatula, R. L. Bras, and Y. Choi. Maieutic prompting: Logically consistent reasoning with recursive explanations. arXiv preprint arXiv:2205.11822, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kahneman2011thinking",
+   "title": "Thinking, fast and slow",
+   "title_norm": "thinking fast and slow",
+   "first_surname": "Kahneman",
+   "year": 2011,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "D. Kahneman. Thinking, fast and slow. Macmillan, 2011.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kahneman2002representativeness",
+   "title": "Representativeness revisited: Attribute substitution in intuitive judgment",
+   "title_norm": "representativeness revisited attribute substitution in intuitive judgment",
+   "first_surname": "Kahneman",
+   "year": 2002,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "D. Kahneman, S. Frederick, et al. Representativeness revisited: Attribute substitution in intuitive judgment. Heuristics and biases: The psychology of intuitive judgment, 49 (49-81): 74, 2002.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kim2023language",
+   "title": "Language models can solve computer tasks",
+   "title_norm": "language models can solve computer tasks",
+   "first_surname": "Kim",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "G. Kim, P. Baldi, and S. McAleer. Language models can solve computer tasks, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu2023llmp",
+   "title": "Llm+p: Empowering large language models with optimal planning proficiency",
+   "title_norm": "llm p empowering large language models with optimal planning proficiency",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "B. Liu, Y. Jiang, X. Zhang, Q. Liu, S. Zhang, J. Biswas, and P. Stone. Llm+p: Empowering large language models with optimal planning proficiency, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Lu2021NeuroLogicAD",
+   "title": "Neurologic a*esque decoding: Constrained text generation with lookahead heuristics",
+   "title_norm": "neurologic a esque decoding constrained text generation with lookahead heuristics",
+   "first_surname": "Lu",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "X. Lu, S. Welleck, P. West, L. Jiang, J. Kasai, D. Khashabi, R. L. Bras, L. Qin, Y. Yu, R. Zellers, N. A. Smith, and Y. Choi. Neurologic a*esque decoding: Constrained text generation with lookahead heuristics. In North American Chapter of the Association for Computational Linguistics, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "madaan2023selfrefine",
+   "title": "Self-refine: Iterative refinement with self-feedback",
+   "title_norm": "self refine iterative refinement with self feedback",
+   "first_surname": "Madaan",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "A. Madaan, N. Tandon, P. Gupta, S. Hallinan, L. Gao, S. Wiegreffe, U. Alon, N. Dziri, S. Prabhumoye, Y. Yang, S. Welleck, B. P. Majumder, S. Gupta, A. Yazdanbakhsh, and P. Clark. Self-refine: Iterative refinement with self-feedback, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "newell1959report",
+   "title": "Report on a general problem solving program",
+   "title_norm": "report on a general problem solving program",
+   "first_surname": "Newell",
+   "year": 1959,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "A. Newell, J. C. Shaw, and H. A. Simon. Report on a general problem solving program. In IFIP congress, volume 256, page 64. Pittsburgh, PA, 1959.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "newell1972human",
+   "title": "Human problem solving",
+   "title_norm": "human problem solving",
+   "first_surname": "Newell",
+   "year": 1972,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "A. Newell, H. A. Simon, et al. Human problem solving. Prentice-Hall, 1972.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "OpenAI2023GPT4TR",
+   "title": "Gpt-4 technical report",
+   "title_norm": "gpt 4 technical report",
+   "first_surname": "OpenAI",
+   "year": 2023,
+   "arxiv": [
+    "2303.08774"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "OpenAI. Gpt-4 technical report. ArXiv, abs/2303.08774, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "paul2023refiner",
+   "title": "Refiner: Reasoning feedback on intermediate representations",
+   "title_norm": "refiner reasoning feedback on intermediate representations",
+   "first_surname": "Paul",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "D. Paul, M. Ismayilzada, M. Peyrard, B. Borges, A. Bosselut, R. West, and B. Faltings. Refiner: Reasoning feedback on intermediate representations, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Radford2018ImprovingLU",
+   "title": "Improving language understanding by generative pre-training",
+   "title_norm": "improving language understanding by generative pre training",
+   "first_surname": "Radford",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "A. Radford, K. Narasimhan, T. Salimans, I. Sutskever, et al. Improving language understanding by generative pre-training. OpenAI blog, 2018.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Radford2019LanguageMA",
+   "title": "Language models are unsupervised multitask learners",
+   "title_norm": "language models are unsupervised multitask learners",
+   "first_surname": "Radford",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "A. Radford, J. Wu, R. Child, D. Luan, D. Amodei, I. Sutskever, et al. Language models are unsupervised multitask learners. OpenAI blog, 1 (8): 9, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "schlag2023large",
+   "title": "Large language model programs",
+   "title_norm": "large language model programs",
+   "first_surname": "Schlag",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "I. Schlag, S. Sukhbaatar, A. Celikyilmaz, W. tau Yih, J. Weston, J. Schmidhuber, and X. Li. Large language model programs, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shinn2023reflexion",
+   "title": "Reflexion: an autonomous agent with dynamic memory and self-reflection",
+   "title_norm": "reflexion an autonomous agent with dynamic memory and self reflection",
+   "first_surname": "Shinn",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "N. Shinn, B. Labash, and A. Gopinath. Reflexion: an autonomous agent with dynamic memory and self-reflection, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "silver2017mastering",
+   "title": "Mastering the game of go without human knowledge",
+   "title_norm": "mastering the game of go without human knowledge",
+   "first_surname": "Silver",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "D. Silver, J. Schrittwieser, K. Simonyan, I. Antonoglou, A. Huang, A. Guez, T. Hubert, L. Baker, M. Lai, A. Bolton, et al. Mastering the game of go without human knowledge. nature, 550 (7676): 354–359, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "sloman1996empirical",
+   "title": "The empirical case for two systems of reasoning",
+   "title_norm": "the empirical case for two systems of reasoning",
+   "first_surname": "Sloman",
+   "year": 1996,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "S. A. Sloman. The empirical case for two systems of reasoning. Psychological bulletin, 119 (1): 3, 1996.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "stanovich1999rational",
+   "title": "Who is rational? Studies of individual differences in reasoning",
+   "title_norm": "who is rational studies of individual differences in reasoning",
+   "first_surname": "Stanovich",
+   "year": 1999,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "K. E. Stanovich. Who is rational? Studies of individual differences in reasoning. Psychology Press, 1999.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "touvron2023llama",
+   "title": "Llama: Open and efficient foundation language models",
+   "title_norm": "llama open and efficient foundation language models",
+   "first_surname": "Touvron",
+   "year": 2023,
+   "arxiv": [
+    "2302.13971"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "H. Touvron, T. Lavril, G. Izacard, X. Martinet, M.-A. Lachaux, T. Lacroix, B. Rozière, N. Goyal, E. Hambro, F. Azhar, et al. Llama: Open and efficient foundation language models. arXiv preprint arXiv:2302.13971, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "verma2022chai",
+   "title": "Chai: A chatbot ai for task-oriented dialogue with offline reinforcement learning",
+   "title_norm": "chai a chatbot ai for task oriented dialogue with offline reinforcement learning",
+   "first_surname": "Verma",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "S. Verma, J. Fu, S. Yang, and S. Levine. Chai: A chatbot ai for task-oriented dialogue with offline reinforcement learning. In Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pages 4471–4491, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wallace2022automated",
+   "title": "Automated crossword solving",
+   "title_norm": "automated crossword solving",
+   "first_surname": "Wallace",
+   "year": 2022,
+   "arxiv": [
+    "2205.09665"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "E. Wallace, N. Tomlin, A. Xu, K. Yang, E. Pathak, M. Ginsberg, and D. Klein. Automated crossword solving. arXiv preprint arXiv:2205.09665, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023planandsolve",
+   "title": "Plan-and-solve prompting: Improving zero-shot chain-of-thought reasoning by large language models",
+   "title_norm": "plan and solve prompting improving zero shot chain of thought reasoning by large language models",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "L. Wang, W. Xu, Y. Lan, Z. Hu, Y. Lan, R. K.-W. Lee, and E.-P. Lim. Plan-and-solve prompting: Improving zero-shot chain-of-thought reasoning by large language models, 2023a.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2022self",
+   "title": "Self-consistency improves chain of thought reasoning in language models",
+   "title_norm": "self consistency improves chain of thought reasoning in language models",
+   "first_surname": "Wang",
+   "year": 2022,
+   "arxiv": [
+    "2203.11171"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "X. Wang, J. Wei, D. Schuurmans, Q. Le, E. Chi, and D. Zhou. Self-consistency improves chain of thought reasoning in language models. arXiv preprint arXiv:2203.11171, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023describe",
+   "title": "Describe, explain, plan and select: Interactive planning with large language models enables open-world multi-task agents",
+   "title_norm": "describe explain plan and select interactive planning with large language models enables open world multi task agents",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Z. Wang, S. Cai, A. Liu, X. Ma, and Y. Liang. Describe, explain, plan and select: Interactive planning with large language models enables open-world multi-task agents, 2023b.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei2022chain",
+   "title": "Chain of thought prompting elicits reasoning in large language models",
+   "title_norm": "chain of thought prompting elicits reasoning in large language models",
+   "first_surname": "Wei",
+   "year": 2022,
+   "arxiv": [
+    "2201.11903"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "J. Wei, X. Wang, D. Schuurmans, M. Bosma, E. Chi, Q. Le, and D. Zhou. Chain of thought prompting elicits reasoning in large language models. arXiv preprint arXiv:2201.11903, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "xie2023decomposition",
+   "title": "Decomposition enhances reasoning via self-evaluation guided decoding",
+   "title_norm": "decomposition enhances reasoning via self evaluation guided decoding",
+   "first_surname": "Xie",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Y. Xie, K. Kawaguchi, Y. Zhao, X. Zhao, M.-Y. Kan, J. He, and Q. Xie. Decomposition enhances reasoning via self-evaluation guided decoding, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yang2023foundation",
+   "title": "Foundation models for decision making: Problems, methods, and opportunities",
+   "title_norm": "foundation models for decision making problems methods and opportunities",
+   "first_surname": "Yang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "S. Yang, O. Nachum, Y. Du, J. Wei, P. Abbeel, and D. Schuurmans. Foundation models for decision making: Problems, methods, and opportunities, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2022react",
+   "title": "ReAct: Synergizing reasoning and acting in language models",
+   "title_norm": "react synergizing reasoning and acting in language models",
+   "first_surname": "Yao",
+   "year": 2022,
+   "arxiv": [
+    "2210.03629"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "S. Yao, J. Zhao, D. Yu, N. Du, I. Shafran, K. Narasimhan, and Y. Cao. ReAct: Synergizing reasoning and acting in language models. arXiv preprint arXiv:2210.03629, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhang2023planning",
+   "title": "Planning with large language models for code generation",
+   "title_norm": "planning with large language models for code generation",
+   "first_surname": "Zhang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://openreview.net/forum?id=Lr8cOOtYbfL."
+   ],
+   "visible": "S. Zhang, Z. Chen, Y. Shen, M. Ding, J. B. Tenenbaum, and C. Gan. Planning with large language models for code generation. In The Eleventh International Conference on Learning Representations, 2023. URL https://openreview.net/forum?id=Lr8cOOtYbfL.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhou2022least",
+   "title": "Least-to-most prompting enables complex reasoning in large language models",
+   "title_norm": "least to most prompting enables complex reasoning in large language models",
+   "first_surname": "Zhou",
+   "year": 2022,
+   "arxiv": [
+    "2205.10625"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "D. Zhou, N. Schärli, L. Hou, J. Wei, N. Scales, X. Wang, D. Schuurmans, C. Cui, O. Bousquet, Q. Le, et al. Least-to-most prompting enables complex reasoning in large language models. arXiv preprint arXiv:2205.10625, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhu2022solving",
+   "title": "Solving math word problem via cooperative reasoning induced language models",
+   "title_norm": "solving math word problem via cooperative reasoning induced language models",
+   "first_surname": "Zhu",
+   "year": 2022,
+   "arxiv": [
+    "2210.16257"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "X. Zhu, J. Wang, L. Zhang, Y. Zhang, R. Gan, J. Zhang, and Y. Yang. Solving math word problem via cooperative reasoning induced language models. arXiv preprint arXiv:2210.16257, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  }
+ ]
+}

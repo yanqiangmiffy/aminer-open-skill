@@ -1,0 +1,33 @@
+{
+ "gt": 71,
+ "extracted": 71,
+ "titled_gt": 71,
+ "seg_recall": 0.9859,
+ "seg_precision": 0.9859,
+ "merged": 0,
+ "missed": 1,
+ "spurious": 1,
+ "year_acc": 1.0,
+ "arxiv": {
+  "tp": 6,
+  "fp": 0,
+  "fn": 0
+ },
+ "doi": {
+  "tp": 0,
+  "fp": 3,
+  "fn": 0
+ },
+ "cite_link_recall": 1.0,
+ "reported_uncited": 0,
+ "reported_dangling": 1,
+ "citation_style": "numeric",
+ "citing_sentences": 42,
+ "missed_titles": [
+  "Gpt-4 technical report"
+ ],
+ "spurious_raw": [
+  "OpenAI, J. Achiam, S. Adler, S. Agarwal, L. Ahmad, I. Akkaya, F. L. Aleman, D. Almeida, J. Altenschm"
+ ],
+ "merged_examples": []
+}

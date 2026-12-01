@@ -1,0 +1,802 @@
+{
+ "id": "2307.13854",
+ "n": 51,
+ "nocite_all": false,
+ "entries": [
+  {
+   "key": "anderson_vision-and-language_2018",
+   "title": "Vision-and-language navigation: Interpreting visually-grounded navigation instructions in real environments",
+   "title_norm": "vision and language navigation interpreting visually grounded navigation instructions in real environments",
+   "first_surname": "Anderson",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [
+    "10.1109/CVPR.2018.00387"
+   ],
+   "urls": [
+    "http://openaccess.thecvf.com/content_cvpr_2018/html/Anderson_Vision-and-Language_Navigation_Interpreting_CVPR_2018_paper.html."
+   ],
+   "visible": "Peter Anderson, Qi Wu, Damien Teney, Jake Bruce, Mark Johnson, Niko Sünderhauf, Ian D. Reid, Stephen Gould, and Anton van den Hengel. Vision-and-language navigation: Interpreting visually-grounded navigation instructions in real environments. In 2018 IEEE Conference on Computer Vision and Pattern Recognition, CVPR 2018, Salt Lake City, UT, USA, June 18-22, 2018, pp.\\ 3674–3683. IEEE Computer Society, 2018. doi:10.1109/CVPR.2018.00387. URL http://openaccess.thecvf.com/content_cvpr_2018/html/Anderson_Vision-and-Language_Navigation_Interpreting_CVPR_2018_paper.html.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "anil2023palm",
+   "title": "Palm 2 technical report",
+   "title_norm": "palm 2 technical report",
+   "first_surname": "Anil",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Rohan Anil, Andrew M. Dai, Orhan Firat, Melvin Johnson, Dmitry Lepikhin, Alexandre Passos, Siamak Shakeri, Emanuel Taropa, Paige Bailey, Zhifeng Chen, Eric Chu, Jonathan H. Clark, Laurent El Shafey, Yanping Huang, Kathy Meier-Hellstern, Gaurav Mishra, Erica Moreira, Mark Omernick, Kevin Robinson, Sebastian Ruder, Yi Tay, Kefan Xiao, Yuanzhong Xu, Yujing Zhang, Gustavo Hernandez Abrego, Junwhan Ahn, Jacob Austin, Paul Barham, Jan Botha, James Bradbury, Siddhartha Brahma, Kevin Brooks, Michele Catasta, Yong Cheng, Colin Cherry, Christopher A. Choquette-Choo, Aakanksha Chowdhery, Clément Crepy, Shachi Dave, Mostafa Dehghani, Sunipa Dev, Jacob Devlin, Mark Díaz, Nan Du, Ethan Dyer, Vlad Feinberg, Fangxiaoyu Feng, Vlad Fienber, Markus Freitag, Xavier Garcia, Sebastian Gehrmann, Lucas Gonzalez, Guy Gur-Ari, Steven Hand, Hadi Hashemi, Le Hou, Joshua Howland, Andrea Hu, Jeffrey Hui, Jeremy Hurwitz, Michael Isard, Abe Ittycheriah, Matthew Jagielski, Wenhao Jia, Kathleen Kenealy, Maxim Krikun, Sneha Kudugunta, Chang Lan, Katherine Lee, Benjamin Lee, Eric Li, Music Li, Wei Li, YaGuang Li, Jian Li, Hyeontaek Lim, Hanzhao Lin, Zhongtao Liu, Frederick Liu, Marcello Maggioni, Aroma Mahendru, Joshua Maynez, Vedant Misra, Maysam Moussalem, Zachary Nado, John Nham, Eric Ni, Andrew Nystrom, Alicia Parrish, Marie Pellat, Martin Polacek, Alex Polozov, Reiner Pope, Siyuan Qiao, Emily Reif, Bryan Richter, Parker Riley, Alex Castro Ros, Aurko Roy, Brennan Saeta, Rajkumar Samuel, Renee Shelby, Ambros",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bisk-etal-2019-benchmarking",
+   "title": "Benchmarking hierarchical script knowledge",
+   "title_norm": "benchmarking hierarchical script knowledge",
+   "first_surname": "Bisk",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [
+    "10.18653/v1/N19-1412"
+   ],
+   "urls": [
+    "https://aclanthology.org/N19-1412."
+   ],
+   "visible": "Yonatan Bisk, Jan Buys, Karl Pichotta, and Yejin Choi. Benchmarking hierarchical script knowledge. In Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers), pp. 4077–4085, Minneapolis, Minnesota, 2019. Association for Computational Linguistics. doi:10.18653/v1/N19-1412. URL https://aclanthology.org/N19-1412.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "branavan2009reinforcement",
+   "title": "Reinforcement learning for mapping instructions to actions",
+   "title_norm": "reinforcement learning for mapping instructions to actions",
+   "first_surname": "Branavan",
+   "year": 2009,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://aclanthology.org/P09-1010."
+   ],
+   "visible": "S.R.K. Branavan, Harr Chen, Luke Zettlemoyer, and Regina Barzilay. Reinforcement learning for mapping instructions to actions. In Proceedings of the Joint Conference of the 47th Annual Meeting of the ACL and the 4th International Joint Conference on Natural Language Processing of the AFNLP, pp. 82–90, Suntec, Singapore, 2009. Association for Computational Linguistics. URL https://aclanthology.org/P09-1010.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "1606.01540",
+   "title": "Openai gym",
+   "title_norm": "openai gym",
+   "first_surname": "Brockman",
+   "year": 2016,
+   "arxiv": [
+    "1606.01540"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/1606.01540."
+   ],
+   "visible": "Greg Brockman, Vicki Cheung, Ludwig Pettersson, Jonas Schneider, John Schulman, Jie Tang, and Wojciech Zaremba. Openai gym, 2016. URL https://arxiv.org/abs/1606.01540.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2021evaluating",
+   "title": "Evaluating large language models trained on code",
+   "title_norm": "evaluating large language models trained on code",
+   "first_surname": "Chen",
+   "year": 2021,
+   "arxiv": [
+    "2107.03374"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2107.03374."
+   ],
+   "visible": "Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Ponde, Jared Kaplan, Harri Edwards, Yura Burda, Nicholas Joseph, Greg Brockman, et al. Evaluating large language models trained on code. ArXiv preprint, abs/2107.03374, 2021. URL https://arxiv.org/abs/2107.03374.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "deng2023mind2web",
+   "title": "Mind2web: Towards a generalist agent for the web",
+   "title_norm": "mind2web towards a generalist agent for the web",
+   "first_surname": "Deng",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Xiang Deng, Yu Gu, Boyuan Zheng, Shijie Chen, Samuel Stevens, Boshi Wang, Huan Sun, and Yu Su. Mind2web: Towards a generalist agent for the web, 2023.",
+   "gt_cites": 8,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "fan2022minedojo",
+   "title": "Minedojo: Building open-ended embodied agents with internet-scale knowledge",
+   "title_norm": "minedojo building open ended embodied agents with internet scale knowledge",
+   "first_surname": "Fan",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://openreview.net/forum?id=rc8o_j8I8PX."
+   ],
+   "visible": "Linxi Fan, Guanzhi Wang, Yunfan Jiang, Ajay Mandlekar, Yuncong Yang, Haoyi Zhu, Andrew Tang, De-An Huang, Yuke Zhu, and Anima Anandkumar. Minedojo: Building open-ended embodied agents with internet-scale knowledge. In Thirty-sixth Conference on Neural Information Processing Systems Datasets and Benchmarks Track, 2022. URL https://openreview.net/forum?id=rc8o_j8I8PX.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gao2023pal",
+   "title": "Pal: Program-aided language models",
+   "title_norm": "pal program aided language models",
+   "first_surname": "Gao",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Luyu Gao, Aman Madaan, Shuyan Zhou, Uri Alon, Pengfei Liu, Yiming Yang, Jamie Callan, and Graham Neubig. Pal: Program-aided language models. In International Conference on Machine Learning, pp.\\ 10764–10799. PMLR, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gordon2018iqa",
+   "title": "IQA: visual question answering in interactive environments",
+   "title_norm": "iqa visual question answering in interactive environments",
+   "first_surname": "Gordon",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [
+    "10.1109/CVPR.2018.00430"
+   ],
+   "urls": [
+    "http://openaccess.thecvf.com/content_cvpr_2018/html/Gordon_IQA_Visual_Question_CVPR_2018_paper.html."
+   ],
+   "visible": "Daniel Gordon, Aniruddha Kembhavi, Mohammad Rastegari, Joseph Redmon, Dieter Fox, and Ali Farhadi. IQA: visual question answering in interactive environments. In 2018 IEEE Conference on Computer Vision and Pattern Recognition, CVPR 2018, Salt Lake City, UT, USA, June 18-22, 2018, pp.\\ 4089–4098. IEEE Computer Society, 2018. doi:10.1109/CVPR.2018.00430. URL http://openaccess.thecvf.com/content_cvpr_2018/html/Gordon_IQA_Visual_Question_CVPR_2018_paper.html.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gur2023real",
+   "title": "A real-world webagent with planning, long context understanding, and program synthesis",
+   "title_norm": "a real world webagent with planning long context understanding and program synthesis",
+   "first_surname": "Gur",
+   "year": 2023,
+   "arxiv": [
+    "2307.12856"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Izzeddin Gur, Hiroki Furuta, Austin Huang, Mustafa Safdari, Yutaka Matsuo, Douglas Eck, and Aleksandra Faust. A real-world webagent with planning, long context understanding, and program synthesis. arXiv preprint arXiv:2307.12856, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2022language",
+   "title": "Language models as zero-shot planners: Extracting actionable knowledge for embodied agents",
+   "title_norm": "language models as zero shot planners extracting actionable knowledge for embodied agents",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://proceedings.mlr.press/v162/huang22a.html."
+   ],
+   "visible": "Wenlong Huang, Pieter Abbeel, Deepak Pathak, and Igor Mordatch. Language models as zero-shot planners: Extracting actionable knowledge for embodied agents. In Kamalika Chaudhuri, Stefanie Jegelka, Le Song, Csaba Szepesvári, Gang Niu, and Sivan Sabato (eds.), International Conference on Machine Learning, ICML 2022, 17-23 July 2022, Baltimore, Maryland, USA, volume 162 of Proceedings of Machine Learning Research, pp. 9118–9147. PMLR, 2022. URL https://proceedings.mlr.press/v162/huang22a.html.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "jernite_craftassist_2019",
+   "title": "CraftAssist Instruction Parsing: Semantic Parsing for a Minecraft Assistant",
+   "title_norm": "craftassist instruction parsing semantic parsing for a minecraft assistant",
+   "first_surname": "Jernite",
+   "year": 2019,
+   "arxiv": [
+    "1905.01978"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/1905.01978."
+   ],
+   "visible": "Yacine Jernite, Kavya Srinet, Jonathan Gray, and Arthur Szlam. CraftAssist Instruction Parsing: Semantic Parsing for a Minecraft Assistant. ArXiv preprint, abs/1905.01978, 2019. URL https://arxiv.org/abs/1905.01978.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kim2023language",
+   "title": "Language models can solve computer tasks",
+   "title_norm": "language models can solve computer tasks",
+   "first_surname": "Kim",
+   "year": 2023,
+   "arxiv": [
+    "2303.17491"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2303.17491."
+   ],
+   "visible": "Geunwoo Kim, Pierre Baldi, and Stephen McAleer. Language models can solve computer tasks. ArXiv preprint, abs/2303.17491, 2023. URL https://arxiv.org/abs/2303.17491.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ai2thor",
+   "title": "AI2-THOR: An Interactive 3D Environment for Visual AI",
+   "title_norm": "ai2 thor an interactive 3d environment for visual ai",
+   "first_surname": "Kolve",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Eric Kolve, Roozbeh Mottaghi, Winson Han, Eli VanderBilt, Luca Weihs, Alvaro Herrasti, Daniel Gordon, Yuke Zhu, Abhinav Gupta, and Ali Farhadi. AI2-THOR: An Interactive 3D Environment for Visual AI. arXiv, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kuttler_nethack_2020",
+   "title": "The nethack learning environment",
+   "title_norm": "the nethack learning environment",
+   "first_surname": "Küttler",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://proceedings.neurips.cc/paper/2020/hash/569ff987c643b4bedf504efda8f786c2-Abstract.html."
+   ],
+   "visible": "Heinrich Küttler, Nantas Nardelli, Alexander H. Miller, Roberta Raileanu, Marco Selvatici, Edward Grefenstette, and Tim Rocktäschel. The nethack learning environment. In Hugo Larochelle, Marc'Aurelio Ranzato, Raia Hadsell, Maria-Florina Balcan, and Hsuan-Tien Lin (eds.), Advances in Neural Information Processing Systems 33: Annual Conference on Neural Information Processing Systems 2020, NeurIPS 2020, December 6-12, 2020, virtual, 2020. URL https://proceedings.neurips.cc/paper/2020/hash/569ff987c643b4bedf504efda8f786c2-Abstract.html.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kwiatkowski2019natural",
+   "title": "Natural questions: A benchmark for question answering research",
+   "title_norm": "natural questions a benchmark for question answering research",
+   "first_surname": "Kwiatkowski",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [
+    "10.1162/tacl_a_00276"
+   ],
+   "urls": [
+    "https://aclanthology.org/Q19-1026."
+   ],
+   "visible": "Tom Kwiatkowski, Jennimaria Palomaki, Olivia Redfield, Michael Collins, Ankur Parikh, Chris Alberti, Danielle Epstein, Illia Polosukhin, Jacob Devlin, Kenton Lee, Kristina Toutanova, Llion Jones, Matthew Kelcey, Ming-Wei Chang, Andrew M. Dai, Jakob Uszkoreit, Quoc Le, and Slav Petrov. Natural questions: A benchmark for question answering research. Transactions of the Association for Computational Linguistics, 7: 452–466, 2019. doi:10.1162/tacl_a_00276. URL https://aclanthology.org/Q19-1026.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lecun2022path",
+   "title": "A path towards autonomous machine intelligence version 0.9. 2, 2022-06-27",
+   "title_norm": "a path towards autonomous machine intelligence version 0 9 2 2022 06 27",
+   "first_surname": "LeCun",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yann LeCun. A path towards autonomous machine intelligence version 0.9. 2, 2022-06-27. Open Review, 62, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lee2023pix2struct",
+   "title": "Pix2struct: Screenshot parsing as pretraining for visual language understanding",
+   "title_norm": "pix2struct screenshot parsing as pretraining for visual language understanding",
+   "first_surname": "Lee",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Kenton Lee, Mandar Joshi, Iulia Raluca Turc, Hexiang Hu, Fangyu Liu, Julian Martin Eisenschlos, Urvashi Khandelwal, Peter Shaw, Ming-Wei Chang, and Kristina Toutanova. Pix2struct: Screenshot parsing as pretraining for visual language understanding. In International Conference on Machine Learning, pp.\\ 18893–18912. PMLR, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2023take",
+   "title": "Take a break in the middle: Investigating subgoals towards hierarchical script generation",
+   "title_norm": "take a break in the middle investigating subgoals towards hierarchical script generation",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2305.10907"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2305.10907."
+   ],
+   "visible": "Xinze Li, Yixin Cao, Muhao Chen, and Aixin Sun. Take a break in the middle: Investigating subgoals towards hierarchical script generation. ArXiv preprint, abs/2305.10907, 2023. URL https://arxiv.org/abs/2305.10907.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2020mapping",
+   "title": "Mapping natural language instructions to mobile UI action sequences",
+   "title_norm": "mapping natural language instructions to mobile ui action sequences",
+   "first_surname": "Li",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [
+    "10.18653/v1/2020.acl-main.729"
+   ],
+   "urls": [
+    "https://aclanthology.org/2020.acl-main.729."
+   ],
+   "visible": "Yang Li, Jiacong He, Xin Zhou, Yuan Zhang, and Jason Baldridge. Mapping natural language instructions to mobile UI action sequences. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pp. 8198–8210, Online, 2020. Association for Computational Linguistics. doi:10.18653/v1/2020.acl-main.729. URL https://aclanthology.org/2020.acl-main.729.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liang2023code",
+   "title": "Code as policies: Language model programs for embodied control",
+   "title_norm": "code as policies language model programs for embodied control",
+   "first_surname": "Liang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jacky Liang, Wenlong Huang, Fei Xia, Peng Xu, Karol Hausman, Brian Ichter, Pete Florence, and Andy Zeng. Code as policies: Language model programs for embodied control. In 2023 IEEE International Conference on Robotics and Automation (ICRA), pp. 9493–9500. IEEE, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu2018reinforcement",
+   "title": "Reinforcement learning on web interfaces using workflow-guided exploration",
+   "title_norm": "reinforcement learning on web interfaces using workflow guided exploration",
+   "first_surname": "Liu",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://openreview.net/forum?id=ryTp3f-0-."
+   ],
+   "visible": "Evan Zheran Liu, Kelvin Guu, Panupong Pasupat, Tianlin Shi, and Percy Liang. Reinforcement learning on web interfaces using workflow-guided exploration. In 6th International Conference on Learning Representations, ICLR 2018, Vancouver, BC, Canada, April 30 - May 3, 2018, Conference Track Proceedings. OpenReview.net, 2018. URL https://openreview.net/forum?id=ryTp3f-0-.",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "long2023large",
+   "title": "Large language model guided tree-of-thought",
+   "title_norm": "large language model guided tree of thought",
+   "first_surname": "Long",
+   "year": 2023,
+   "arxiv": [
+    "2305.08291"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2305.08291."
+   ],
+   "visible": "Jieyi Long. Large language model guided tree-of-thought. ArXiv preprint, abs/2305.08291, 2023. URL https://arxiv.org/abs/2305.08291.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "madaan2022language",
+   "title": "Language models of code are few-shot commonsense learners",
+   "title_norm": "language models of code are few shot commonsense learners",
+   "first_surname": "Madaan",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://aclanthology.org/2022.emnlp-main.90."
+   ],
+   "visible": "Aman Madaan, Shuyan Zhou, Uri Alon, Yiming Yang, and Graham Neubig. Language models of code are few-shot commonsense learners. In Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing, pp. 1384–1403, Abu Dhabi, United Arab Emirates, 2022. Association for Computational Linguistics. URL https://aclanthology.org/2022.emnlp-main.90.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "misra2016tell",
+   "title": "Tell me dave: Context-sensitive grounding of natural language to manipulation instructions",
+   "title_norm": "tell me dave context sensitive grounding of natural language to manipulation instructions",
+   "first_surname": "Misra",
+   "year": 2016,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Dipendra K Misra, Jaeyong Sung, Kevin Lee, and Ashutosh Saxena. Tell me dave: Context-sensitive grounding of natural language to manipulation instructions. The International Journal of Robotics Research, 35 (1-3): 281–300, 2016.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "nakano2021webgpt",
+   "title": "Webgpt: Browser-assisted question-answering with human feedback",
+   "title_norm": "webgpt browser assisted question answering with human feedback",
+   "first_surname": "Nakano",
+   "year": 2021,
+   "arxiv": [
+    "2112.09332"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Reiichiro Nakano, Jacob Hilton, Suchir Balaji, Jeff Wu, Long Ouyang, Christina Kim, Christopher Hesse, Shantanu Jain, Vineet Kosaraju, William Saunders, et al. Webgpt: Browser-assisted question-answering with human feedback. arXiv preprint arXiv:2112.09332, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chatgpt",
+   "title": "Chatgpt: Optimizing language models for dialogue",
+   "title_norm": "chatgpt optimizing language models for dialogue",
+   "first_surname": "OpenAI",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "OpenAI. Chatgpt: Optimizing language models for dialogue. 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "openai2023gpt",
+   "title": "Gpt-4 technical report",
+   "title_norm": "gpt 4 technical report",
+   "first_surname": "OpenAI",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "OpenAI. Gpt-4 technical report. arXiv, pp. 2303–08774, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ouyang2022training",
+   "title": "Training language models to follow instructions with human feedback",
+   "title_norm": "training language models to follow instructions with human feedback",
+   "first_surname": "Ouyang",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Long Ouyang, Jeffrey Wu, Xu Jiang, Diogo Almeida, Carroll Wainwright, Pamela Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray, et al. Training language models to follow instructions with human feedback. Advances in Neural Information Processing Systems, 35: 27730–27744, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "puig_virtualhome:_2018",
+   "title": "Virtualhome: Simulating household activities via programs",
+   "title_norm": "virtualhome simulating household activities via programs",
+   "first_surname": "Puig",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [
+    "10.1109/CVPR.2018.00886"
+   ],
+   "urls": [
+    "http://openaccess.thecvf.com/content_cvpr_2018/html/Puig_VirtualHome_Simulating_Household_CVPR_2018_paper.html."
+   ],
+   "visible": "Xavier Puig, Kevin Ra, Marko Boben, Jiaman Li, Tingwu Wang, Sanja Fidler, and Antonio Torralba. Virtualhome: Simulating household activities via programs. In 2018 IEEE Conference on Computer Vision and Pattern Recognition, CVPR 2018, Salt Lake City, UT, USA, June 18-22, 2018, pp.\\ 8494–8502. IEEE Computer Society, 2018. doi:10.1109/CVPR.2018.00886. URL http://openaccess.thecvf.com/content_cvpr_2018/html/Puig_VirtualHome_Simulating_Household_CVPR_2018_paper.html.",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "rajpurkar2016squad",
+   "title": "SQuAD: 100,000+ questions for machine comprehension of text",
+   "title_norm": "squad 100 000 questions for machine comprehension of text",
+   "first_surname": "Rajpurkar",
+   "year": 2016,
+   "arxiv": [],
+   "doi": [
+    "10.18653/v1/D16-1264"
+   ],
+   "urls": [
+    "https://aclanthology.org/D16-1264."
+   ],
+   "visible": "Pranav Rajpurkar, Jian Zhang, Konstantin Lopyrev, and Percy Liang. SQuAD: 100,000+ questions for machine comprehension of text. In Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing, pp. 2383–2392, Austin, Texas, 2016. Association for Computational Linguistics. doi:10.18653/v1/D16-1264. URL https://aclanthology.org/D16-1264.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "rajpurkar2018know",
+   "title": "Know what you don't know: Unanswerable questions for SQuAD",
+   "title_norm": "know what you don t know unanswerable questions for squad",
+   "first_surname": "Rajpurkar",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [
+    "10.18653/v1/P18-2124"
+   ],
+   "urls": [
+    "https://aclanthology.org/P18-2124."
+   ],
+   "visible": "Pranav Rajpurkar, Robin Jia, and Percy Liang. Know what you don't know: Unanswerable questions for SQuAD. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), pp. 784–789, Melbourne, Australia, 2018. Association for Computational Linguistics. doi:10.18653/v1/P18-2124. URL https://aclanthology.org/P18-2124.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shaw2023pixels",
+   "title": "From pixels to ui actions: Learning to follow instructions via graphical user interfaces",
+   "title_norm": "from pixels to ui actions learning to follow instructions via graphical user interfaces",
+   "first_surname": "Shaw",
+   "year": 2023,
+   "arxiv": [
+    "2306.00245"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Peter Shaw, Mandar Joshi, James Cohan, Jonathan Berant, Panupong Pasupat, Hexiang Hu, Urvashi Khandelwal, Kenton Lee, and Kristina Toutanova. From pixels to ui actions: Learning to follow instructions via graphical user interfaces. arXiv preprint arXiv:2306.00245, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shi2017world",
+   "title": "World of bits: An open-domain platform for web-based agents",
+   "title_norm": "world of bits an open domain platform for web based agents",
+   "first_surname": "Shi",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "http://proceedings.mlr.press/v70/shi17a.html."
+   ],
+   "visible": "Tianlin Shi, Andrej Karpathy, Linxi Fan, Jonathan Hernandez, and Percy Liang. World of bits: An open-domain platform for web-based agents. In Doina Precup and Yee Whye Teh (eds.), Proceedings of the 34th International Conference on Machine Learning, ICML 2017, Sydney, NSW, Australia, 6-11 August 2017, volume 70 of Proceedings of Machine Learning Research, pp. 3135–3144. PMLR, 2017. URL http://proceedings.mlr.press/v70/shi17a.html.",
+   "gt_cites": 8,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shinn2023reflexion",
+   "title": "Reflexion: an autonomous agent with dynamic memory and self-reflection",
+   "title_norm": "reflexion an autonomous agent with dynamic memory and self reflection",
+   "first_surname": "Shinn",
+   "year": 2023,
+   "arxiv": [
+    "2303.11366"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2303.11366."
+   ],
+   "visible": "Noah Shinn, Beck Labash, and Ashwin Gopinath. Reflexion: an autonomous agent with dynamic memory and self-reflection. ArXiv preprint, abs/2303.11366, 2023. URL https://arxiv.org/abs/2303.11366.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shridhar_alfred:_2019",
+   "title": "ALFRED: A benchmark for interpreting grounded instructions for everyday tasks",
+   "title_norm": "alfred a benchmark for interpreting grounded instructions for everyday tasks",
+   "first_surname": "Shridhar",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [
+    "10.1109/CVPR42600.2020.01075"
+   ],
+   "urls": [
+    "https://doi.org/10.1109/CVPR42600.2020.01075."
+   ],
+   "visible": "Mohit Shridhar, Jesse Thomason, Daniel Gordon, Yonatan Bisk, Winson Han, Roozbeh Mottaghi, Luke Zettlemoyer, and Dieter Fox. ALFRED: A benchmark for interpreting grounded instructions for everyday tasks. In 2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR 2020, Seattle, WA, USA, June 13-19, 2020, pp.\\ 10737–10746. IEEE, 2020. doi:10.1109/CVPR42600.2020.01075. URL https://doi.org/10.1109/CVPR42600.2020.01075.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shridhar_alfworld_2020",
+   "title": "Alfworld: Aligning text and embodied environments for interactive learning",
+   "title_norm": "alfworld aligning text and embodied environments for interactive learning",
+   "first_surname": "Shridhar",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://openreview.net/forum?id=0IOX0YcCdTn."
+   ],
+   "visible": "Mohit Shridhar, Xingdi Yuan, Marc-Alexandre Côté, Yonatan Bisk, Adam Trischler, and Matthew J. Hausknecht. Alfworld: Aligning text and embodied environments for interactive learning. In 9th International Conference on Learning Representations, ICLR 2021, Virtual Event, Austria, May 3-7, 2021. OpenReview.net, 2021. URL https://openreview.net/forum?id=0IOX0YcCdTn.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "sridhar2023hierarchical",
+   "title": "Hierarchical prompting assists large language model on web navigation",
+   "title_norm": "hierarchical prompting assists large language model on web navigation",
+   "first_surname": "Sridhar",
+   "year": 2023,
+   "arxiv": [
+    "2305.14257"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Abishek Sridhar, Robert Lo, Frank F Xu, Hao Zhu, and Shuyan Zhou. Hierarchical prompting assists large language model on web navigation. arXiv preprint arXiv:2305.14257, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "toyama2021androidenv",
+   "title": "Androidenv: A reinforcement learning platform for android",
+   "title_norm": "androidenv a reinforcement learning platform for android",
+   "first_surname": "Toyama",
+   "year": 2021,
+   "arxiv": [
+    "2105.13231"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2105.13231."
+   ],
+   "visible": "Daniel Toyama, Philippe Hamel, Anita Gergely, Gheorghe Comanici, Amelia Glaese, Zafarali Ahmed, Tyler Jackson, Shibl Mourad, and Doina Precup. Androidenv: A reinforcement learning platform for android. ArXiv preprint, abs/2105.13231, 2021. URL https://arxiv.org/abs/2105.13231.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023voyager",
+   "title": "Voyager: An open-ended embodied agent with large language models",
+   "title_norm": "voyager an open ended embodied agent with large language models",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2305.16291"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2305.16291."
+   ],
+   "visible": "Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi Fan, and Anima Anandkumar. Voyager: An open-ended embodied agent with large language models. ArXiv preprint, abs/2305.16291, 2023. URL https://arxiv.org/abs/2305.16291.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2022execution",
+   "title": "Execution-based evaluation for open-domain code generation",
+   "title_norm": "execution based evaluation for open domain code generation",
+   "first_surname": "Wang",
+   "year": 2022,
+   "arxiv": [
+    "2212.10481"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2212.10481."
+   ],
+   "visible": "Zhiruo Wang, Shuyan Zhou, Daniel Fried, and Graham Neubig. Execution-based evaluation for open-domain code generation. ArXiv preprint, abs/2212.10481, 2022. URL https://arxiv.org/abs/2212.10481.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei2022chain",
+   "title": "Chain-of-thought prompting elicits reasoning in large language models",
+   "title_norm": "chain of thought prompting elicits reasoning in large language models",
+   "first_surname": "Wei",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Fei Xia, Ed Chi, Quoc V Le, Denny Zhou, et al. Chain-of-thought prompting elicits reasoning in large language models. Advances in Neural Information Processing Systems, 35: 24824–24837, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "xu2021grounding",
+   "title": "Grounding open-domain instructions to automate web support tasks",
+   "title_norm": "grounding open domain instructions to automate web support tasks",
+   "first_surname": "Xu",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [
+    "10.18653/v1/2021.naacl-main.80"
+   ],
+   "urls": [
+    "https://aclanthology.org/2021.naacl-main.80."
+   ],
+   "visible": "Nancy Xu, Sam Masling, Michael Du, Giovanni Campagna, Larry Heck, James Landay, and Monica Lam. Grounding open-domain instructions to automate web support tasks. In Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pp. 1022–1032, Online, 2021. Association for Computational Linguistics. doi:10.18653/v1/2021.naacl-main.80. URL https://aclanthology.org/2021.naacl-main.80.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yang2018hotpotqa",
+   "title": "HotpotQA: A dataset for diverse, explainable multi-hop question answering",
+   "title_norm": "hotpotqa a dataset for diverse explainable multi hop question answering",
+   "first_surname": "Yang",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [
+    "10.18653/v1/D18-1259"
+   ],
+   "urls": [
+    "https://aclanthology.org/D18-1259."
+   ],
+   "visible": "Zhilin Yang, Peng Qi, Saizheng Zhang, Yoshua Bengio, William Cohen, Ruslan Salakhutdinov, and Christopher D. Manning. HotpotQA: A dataset for diverse, explainable multi-hop question answering. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, pp. 2369–2380, Brussels, Belgium, 2018. Association for Computational Linguistics. doi:10.18653/v1/D18-1259. URL https://aclanthology.org/D18-1259.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2022webshop",
+   "title": "Webshop: Towards scalable real-world web interaction with grounded language agents",
+   "title_norm": "webshop towards scalable real world web interaction with grounded language agents",
+   "first_surname": "Yao",
+   "year": 2022,
+   "arxiv": [
+    "2207.01206"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2207.01206."
+   ],
+   "visible": "Shunyu Yao, Howard Chen, John Yang, and Karthik Narasimhan. Webshop: Towards scalable real-world web interaction with grounded language agents. volume abs/2207.01206, 2022a. URL https://arxiv.org/abs/2207.01206.",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2022react",
+   "title": "React: Synergizing reasoning and acting in language models",
+   "title_norm": "react synergizing reasoning and acting in language models",
+   "first_surname": "Yao",
+   "year": 2022,
+   "arxiv": [
+    "2210.03629"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2210.03629."
+   ],
+   "visible": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao. React: Synergizing reasoning and acting in language models. ArXiv preprint, abs/2210.03629, 2022b. URL https://arxiv.org/abs/2210.03629.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2023tree",
+   "title": "Tree of thoughts: Deliberate problem solving with large language models",
+   "title_norm": "tree of thoughts deliberate problem solving with large language models",
+   "first_surname": "Yao",
+   "year": 2023,
+   "arxiv": [
+    "2305.10601"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2305.10601."
+   ],
+   "visible": "Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Thomas L Griffiths, Yuan Cao, and Karthik Narasimhan. Tree of thoughts: Deliberate problem solving with large language models. ArXiv preprint, abs/2305.10601, 2023. URL https://arxiv.org/abs/2305.10601.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhong1709seq2sql",
+   "title": "Seq2sql: Generating structured queries from natural language using reinforcement learning. arxiv",
+   "title_norm": "seq2sql generating structured queries from natural language using reinforcement learning arxiv",
+   "first_surname": "Zhong",
+   "year": 2017,
+   "arxiv": [
+    "1709.00103"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/1709.00103."
+   ],
+   "visible": "Victor Zhong, Caiming Xiong, and Richard Socher. Seq2sql: Generating structured queries from natural language using reinforcement learning. arxiv 2017. ArXiv preprint, abs/1709.00103, 2017. URL https://arxiv.org/abs/1709.00103.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhou2021hierarchical",
+   "title": "Hierarchical control of situated agents through natural language",
+   "title_norm": "hierarchical control of situated agents through natural language",
+   "first_surname": "Zhou",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [
+    "10.18653/v1/2022.suki-1.8"
+   ],
+   "urls": [
+    "https://aclanthology.org/2022.suki-1.8."
+   ],
+   "visible": "Shuyan Zhou, Pengcheng Yin, and Graham Neubig. Hierarchical control of situated agents through natural language. In Proceedings of the Workshop on Structured and Unstructured Knowledge Integration (SUKI), pp. 67–84, Seattle, USA, 2022a. Association for Computational Linguistics. doi:10.18653/v1/2022.suki-1.8. URL https://aclanthology.org/2022.suki-1.8.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhou2022show",
+   "title": "Show me more details: Discovering hierarchies of procedures from semi-structured web data",
+   "title_norm": "show me more details discovering hierarchies of procedures from semi structured web data",
+   "first_surname": "Zhou",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [
+    "10.18653/v1/2022.acl-long.214"
+   ],
+   "urls": [
+    "https://aclanthology.org/2022.acl-long.214."
+   ],
+   "visible": "Shuyan Zhou, Li Zhang, Yue Yang, Qing Lyu, Pengcheng Yin, Chris Callison-Burch, and Graham Neubig. Show me more details: Discovering hierarchies of procedures from semi-structured web data. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pp. 2998–3012, Dublin, Ireland, 2022b. Association for Computational Linguistics. doi:10.18653/v1/2022.acl-long.214. URL https://aclanthology.org/2022.acl-long.214.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  }
+ ]
+}

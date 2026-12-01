@@ -1,0 +1,36 @@
+{
+ "gt": 89,
+ "extracted": 0,
+ "titled_gt": 89,
+ "seg_recall": 0.0,
+ "seg_precision": 0.0,
+ "merged": 0,
+ "missed": 89,
+ "spurious": 0,
+ "year_acc": 0.0,
+ "arxiv": {
+  "tp": 0,
+  "fp": 0,
+  "fn": 0
+ },
+ "doi": {
+  "tp": 0,
+  "fp": 0,
+  "fn": 0
+ },
+ "cite_link_recall": 0.0,
+ "reported_uncited": 0,
+ "reported_dangling": 0,
+ "citation_style": "unknown",
+ "citing_sentences": 0,
+ "missed_titles": [
+  "Evaluating multi-agent coordination abilities in large language models",
+  "Using large language models to simulate multiple humans and replicate ",
+  "Playing repeated games with large language models",
+  "Rethinking the buyer s inspection paradox in information markets with ",
+  "Chateval: Towards better llm-based evaluators through multi-agent deba",
+  "Autoagents: A framework for automatic agent generation"
+ ],
+ "spurious_raw": [],
+ "merged_examples": []
+}

@@ -1,0 +1,1888 @@
+{
+ "id": "2303.17760",
+ "n": 137,
+ "nocite_all": false,
+ "entries": [
+  {
+   "key": "abramson2020imitating",
+   "title": "Imitating interactive intelligence",
+   "title_norm": "imitating interactive intelligence",
+   "first_surname": "Abramson",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Josh Abramson, Arun Ahuja, Iain Barr, Arthur Brussee, Federico Carnevale, Mary Cassin, Rachita Chhaparia, Stephen Clark, Bogdan Damoc, Andrew Dudzik, Petko Georgiev, Aurelia Guy, Tim Harley, Felix Hill, Alden Hung, Zachary Kenton, Jessica Landon, Timothy Lillicrap, Kory Mathewson, Soňa Mokrá, Alistair Muldal, Adam Santoro, Nikolay Savinov, Vikrant Varma, Greg Wayne, Duncan Williams, Nathaniel Wong, Chen Yan, and Rui Zhu. Imitating interactive intelligence, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ahn2022do",
+   "title": "Do as i can, not as i say: Grounding language in robotic affordances",
+   "title_norm": "do as i can not as i say grounding language in robotic affordances",
+   "first_surname": "Ahn",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Michael Ahn, Anthony Brohan, Noah Brown, Yevgen Chebotar, Omar Cortes, Byron David, Chelsea Finn, Chuyuan Fu, Keerthana Gopalakrishnan, Karol Hausman, Alex Herzog, Daniel Ho, Jasmine Hsu, Julian Ibarz, Brian Ichter, Alex Irpan, Eric Jang, Rosario Jauregui Ruano, Kyle Jeffrey, Sally Jesmonth, Nikhil J Joshi, Ryan Julian, Dmitry Kalashnikov, Yuheng Kuang, Kuang-Huei Lee, Sergey Levine, Yao Lu, Linda Luu, Carolina Parada, Peter Pastor, Jornell Quiambao, Kanishka Rao, Jarek Rettinghouse, Diego Reyes, Pierre Sermanet, Nicolas Sievers, Clayton Tan, Alexander Toshev, Vincent Vanhoucke, Fei Xia, Ted Xiao, Peng Xu, Sichun Xu, Mengyuan Yan, and Andy Zeng. Do as i can, not as i say: Grounding language in robotic affordances, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "andreas2022language",
+   "title": "Language models as agent models",
+   "title_norm": "language models as agent models",
+   "first_surname": "Andreas.",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jacob Andreas. Language models as agent models, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "andreas2015alignment",
+   "title": "Alignment-based compositional semantics for instruction following",
+   "title_norm": "alignment based compositional semantics for instruction following",
+   "first_surname": "Andreas",
+   "year": 2015,
+   "arxiv": [
+    "1508.06491"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jacob Andreas and Dan Klein. Alignment-based compositional semantics for instruction following. arXiv preprint arXiv:1508.06491, 2015.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "claude",
+   "title": "Introducing claude",
+   "title_norm": "introducing claude",
+   "first_surname": "Anthropic.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Anthropic. Introducing claude. Anthropic Blog, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "asimov1940robot",
+   "title": "I. Robot",
+   "title_norm": "i robot",
+   "first_surname": "Asimov.",
+   "year": null,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Isaac Asimov. I. Robot. Narkaling Productions., 1940.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ba2014deep",
+   "title": "Do deep nets really need to be deep?",
+   "title_norm": "do deep nets really need to be deep",
+   "first_surname": "Ba",
+   "year": 2014,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jimmy Ba and Rich Caruana. Do deep nets really need to be deep? Advances in neural information processing systems, 27, 2014.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bae2020",
+   "title": "Building a role specified open-domain dialogue system leveraging large-scale language models",
+   "title_norm": "building a role specified open domain dialogue system leveraging large scale language models",
+   "first_surname": "Bae",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Sanghwan Bae, Donghyun Kwak, Sungdong Kim, Donghoon Ham, Soyoung Kang, Sang-Woo Lee, and Woomyoung Park. Building a role specified open-domain dialogue system leveraging large-scale language models. In Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pages 2128–2150, Seattle, United States, July 2022. Association for Computational Linguistics.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bai2022training",
+   "title": "Training a helpful and harmless assistant with reinforcement learning from human feedback",
+   "title_norm": "training a helpful and harmless assistant with reinforcement learning from human feedback",
+   "first_surname": "Bai",
+   "year": 2022,
+   "arxiv": [
+    "2204.05862"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yuntao Bai, Andy Jones, Kamal Ndousse, Amanda Askell, Anna Chen, Nova DasSarma, Dawn Drain, Stanislav Fort, Deep Ganguli, Tom Henighan, et al. Training a helpful and harmless assistant with reinforcement learning from human feedback. arXiv preprint arXiv:2204.05862, 2022.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bai2022constitutional",
+   "title": "Constitutional ai: Harmlessness from ai feedback",
+   "title_norm": "constitutional ai harmlessness from ai feedback",
+   "first_surname": "Bai",
+   "year": 2022,
+   "arxiv": [
+    "2212.08073"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yuntao Bai, Saurav Kadavath, Sandipan Kundu, Amanda Askell, Jackson Kernion, Andy Jones, Anna Chen, Anna Goldie, Azalia Mirhoseini, Cameron McKinnon, et al. Constitutional ai: Harmlessness from ai feedback. arXiv preprint arXiv:2212.08073, 2022.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bard2020hanabi",
+   "title": "The hanabi challenge: A new frontier for ai research",
+   "title_norm": "the hanabi challenge a new frontier for ai research",
+   "first_surname": "Bard",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Nolan Bard, Jakob N Foerster, Sarath Chandar, Neil Burch, Marc Lanctot, H Francis Song, Emilio Parisotto, Vincent Dumoulin, Subhodeep Moitra, Edward Hughes, et al. The hanabi challenge: A new frontier for ai research. Artificial Intelligence, 280:103216, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "brown2020language",
+   "title": "Language models are few-shot learners",
+   "title_norm": "language models are few shot learners",
+   "first_surname": "Brown",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, et al. Language models are few-shot learners. Advances in neural information processing systems, 33:1877–1901, 2020.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bubeck2023sparks",
+   "title": "Sparks of artificial general intelligence: Early experiments with gpt-4",
+   "title_norm": "sparks of artificial general intelligence early experiments with gpt 4",
+   "first_surname": "Bubeck",
+   "year": 2023,
+   "arxiv": [
+    "2303.12712"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Sébastien Bubeck, Varun Chandrasekaran, Ronen Eldan, Johannes Gehrke, Eric Horvitz, Ece Kamar, Peter Lee, Yin Tat Lee, Yuanzhi Li, Scott Lundberg, et al. Sparks of artificial general intelligence: Early experiments with gpt-4. arXiv preprint arXiv:2303.12712, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "carlini2020extracting",
+   "title": "Extracting training data from large language models. arxiv",
+   "title_norm": "extracting training data from large language models arxiv",
+   "first_surname": "Carlini",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "N Carlini, F Tramer, E Wallace, M Jagielski, A Herbert-Voss, K Lee, A Roberts, T Brown, D Song, Ú Erlingsson, et al. Extracting training data from large language models. arxiv. Preprint posted online December, 14, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "carlini2023extracting",
+   "title": "Extracting training data from diffusion models",
+   "title_norm": "extracting training data from diffusion models",
+   "first_surname": "Carlini",
+   "year": 2023,
+   "arxiv": [
+    "2301.13188"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Nicholas Carlini, Jamie Hayes, Milad Nasr, Matthew Jagielski, Vikash Sehwag, Florian Tramèr, Borja Balle, Daphne Ippolito, and Eric Wallace. Extracting training data from diffusion models. arXiv preprint arXiv:2301.13188, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "langchain",
+   "title": "Langchain",
+   "title_norm": "langchain",
+   "first_surname": "Chase.",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Harrison Chase. Langchain. 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2021cross",
+   "title": "Cross-layer distillation with semantic calibration",
+   "title_norm": "cross layer distillation with semantic calibration",
+   "first_surname": "Chen",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Defang Chen, Jian-Ping Mei, Yuan Zhang, Can Wang, Zhe Wang, Yan Feng, and Chun Chen. Cross-layer distillation with semantic calibration. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 35, pages 7028–7036, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2021evaluating",
+   "title": "Evaluating large language models trained on code",
+   "title_norm": "evaluating large language models trained on code",
+   "first_surname": "Chen",
+   "year": 2021,
+   "arxiv": [
+    "2107.03374"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Ponde de Oliveira Pinto, Jared Kaplan, Harri Edwards, Yuri Burda, Nicholas Joseph, Greg Brockman, et al. Evaluating large language models trained on code. arXiv preprint arXiv:2107.03374, 2021.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2023places",
+   "title": "Places: Prompting language models for social conversation synthesis",
+   "title_norm": "places prompting language models for social conversation synthesis",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [
+    "2302.03269"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Maximillian Chen, Alexandros Papangelis, Chenyang Tao, Seokhwan Kim, Andy Rosenbaum, Yang Liu, Zhou Yu, and Dilek Hakkani-Tur. Places: Prompting language models for social conversation synthesis. arXiv preprint arXiv:2302.03269, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2022weakly",
+   "title": "Weakly supervised data augmentation through prompting for dialogue understanding",
+   "title_norm": "weakly supervised data augmentation through prompting for dialogue understanding",
+   "first_surname": "Chen",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Maximillian Chen, Alexandros Papangelis, Chenyang Tao, Andy Rosenbaum, Seokhwan Kim, Yang Liu, Zhou Yu, and Dilek Hakkani-Tur. Weakly supervised data augmentation through prompting for dialogue understanding. NeurIPS 2022 Workshop on Synthetic Data for Empowering ML Research, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "vicuna",
+   "title": "Vicuna: An open-source chatbot impressing gpt-4 with 90%* chatgpt quality, March",
+   "title_norm": "vicuna an open source chatbot impressing gpt 4 with 90 chatgpt quality march",
+   "first_surname": "Chiang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Wei-Lin Chiang, Zhuohan Li, Zi Lin, Ying Sheng, Zhanghao Wu, Hao Zhang, Lianmin Zheng, Siyuan Zhuang, Yonghao Zhuang, Joseph E. Gonzalez, Ion Stoica, and Eric P. Xing. Vicuna: An open-source chatbot impressing gpt-4 with 90%* chatgpt quality, March 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chowdhery2022palm",
+   "title": "Palm: Scaling language modeling with pathways",
+   "title_norm": "palm scaling language modeling with pathways",
+   "first_surname": "Chowdhery",
+   "year": 2022,
+   "arxiv": [
+    "2204.02311"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Aakanksha Chowdhery, Sharan Narang, Jacob Devlin, Maarten Bosma, Gaurav Mishra, Adam Roberts, Paul Barham, Hyung Won Chung, Charles Sutton, Sebastian Gehrmann, et al. Palm: Scaling language modeling with pathways. arXiv preprint arXiv:2204.02311, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "christiano2017deep",
+   "title": "Deep reinforcement learning from human preferences",
+   "title_norm": "deep reinforcement learning from human preferences",
+   "first_surname": "Christiano",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Paul F Christiano, Jan Leike, Tom Brown, Miljan Martic, Shane Legg, and Dario Amodei. Deep reinforcement learning from human preferences. Advances in neural information processing systems, 30, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Claus1998TheDO",
+   "title": "The dynamics of reinforcement learning in cooperative multiagent systems",
+   "title_norm": "the dynamics of reinforcement learning in cooperative multiagent systems",
+   "first_surname": "Claus",
+   "year": 1998,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Caroline Claus and Craig Boutilier. The dynamics of reinforcement learning in cooperative multiagent systems. In AAAI/IAAI, 1998.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "creswell2022selection",
+   "title": "Selection-inference: Exploiting large language models for interpretable logical reasoning",
+   "title_norm": "selection inference exploiting large language models for interpretable logical reasoning",
+   "first_surname": "Creswell",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Antonia Creswell, Murray Shanahan, and Irina Higgins. Selection-inference: Exploiting large language models for interpretable logical reasoning, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dafoe2021cooperative",
+   "title": "Cooperative ai: machines must learn to find common ground",
+   "title_norm": "cooperative ai machines must learn to find common ground",
+   "first_surname": "Dafoe",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Allan Dafoe, Yoram Bachrach, Gillian Hadfield, Eric Horvitz, Kate Larson, and Thore Graepel. Cooperative ai: machines must learn to find common ground. Nature, 593(7857):33–36, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dafoe2020open",
+   "title": "Open problems in cooperative ai",
+   "title_norm": "open problems in cooperative ai",
+   "first_surname": "Dafoe",
+   "year": 2020,
+   "arxiv": [
+    "2012.08630"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Allan Dafoe, Edward Hughes, Yoram Bachrach, Tantum Collins, Kevin R McKee, Joel Z Leibo, Kate Larson, and Thore Graepel. Open problems in cooperative ai. arXiv preprint arXiv:2012.08630, 2020.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "du2021learning",
+   "title": "Learning correlated communication topology in multi-agent reinforcement learning",
+   "title_norm": "learning correlated communication topology in multi agent reinforcement learning",
+   "first_surname": "Du",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yali Du, Bo Liu, Vincent Moens, Ziqi Liu, Zhicheng Ren, Jun Wang, Xu Chen, and Haifeng Zhang. Learning correlated communication topology in multi-agent reinforcement learning. In Proceedings of the 20th International Conference on Autonomous Agents and MultiAgent Systems, pages 456–464, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "finin1994kqml",
+   "title": "Kqml as an agent communication language",
+   "title_norm": "kqml as an agent communication language",
+   "first_surname": "Finin",
+   "year": 1994,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Tim Finin, Richard Fritzson, Don McKay, and Robin McEntire. Kqml as an agent communication language. In Proceedings of the third international conference on Information and knowledge management, pages 456–463, 1994.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "foerster2016learning",
+   "title": "Learning to communicate with deep multi-agent reinforcement learning",
+   "title_norm": "learning to communicate with deep multi agent reinforcement learning",
+   "first_surname": "Foerster",
+   "year": 2016,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jakob Foerster, Ioannis Alexandros Assael, Nando De Freitas, and Shimon Whiteson. Learning to communicate with deep multi-agent reinforcement learning. Advances in neural information processing systems, 29, 2016.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "fu2022complexity",
+   "title": "Complexity-based prompting for multi-step reasoning",
+   "title_norm": "complexity based prompting for multi step reasoning",
+   "first_surname": "Fu",
+   "year": 2022,
+   "arxiv": [
+    "2210.00720"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yao Fu, Hao Peng, Ashish Sabharwal, Peter Clark, and Tushar Khot. Complexity-based prompting for multi-step reasoning. arXiv preprint arXiv:2210.00720, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Gabriel2020ArtificialIV",
+   "title": "Artificial intelligence, values, and alignment",
+   "title_norm": "artificial intelligence values and alignment",
+   "first_surname": "Gabriel.",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Iason Gabriel. Artificial intelligence, values, and alignment. Minds and Machines, 30:411 – 437, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gao2018neural",
+   "title": "Neural approaches to conversational ai",
+   "title_norm": "neural approaches to conversational ai",
+   "first_surname": "Gao",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jianfeng Gao, Michel Galley, and Lihong Li. Neural approaches to conversational ai. In The 41st International ACM SIGIR Conference on Research & Development in Information Retrieval, pages 1371–1374, 2018.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "eval-harness",
+   "title": "A framework for few-shot language model evaluation, September",
+   "title_norm": "a framework for few shot language model evaluation september",
+   "first_surname": "Gao",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Leo Gao, Jonathan Tow, Stella Biderman, Sid Black, Anthony DiPofi, Charles Foster, Laurence Golding, Jeffrey Hsu, Kyle McDonell, Niklas Muennighoff, Jason Phang, Laria Reynolds, Eric Tang, Anish Thite, Ben Wang, Kevin Wang, and Andy Zou. A framework for few-shot language model evaluation, September 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "amelia2022improving",
+   "title": "Improving alignment of dialogue agents via targeted human judgements",
+   "title_norm": "improving alignment of dialogue agents via targeted human judgements",
+   "first_surname": "Glaese",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Amelia Glaese, Nat McAleese, Maja Trebacz, John Aslanides, Vlad Firoiu, Timo Ewalds, Maribeth Rauh, Laura Weidinger, Martin Chadwick, Phoebe Thacker, Lucy Campbell-Gillingham, Jonathan Uesato, Po-Sen Huang, Ramona Comanescu, Fan Yang, Abigail See, Sumanth Dathathri, Rory Greig, Charlie Chen, Doug Fritz, Jaume Sanchez Elias, Richard Green, Soňa Mokrá, Nicholas Fernando, Boxi Wu, Rachel Foley, Susannah Young, Iason Gabriel, William Isaac, John Mellor, Demis Hassabis, Koray Kavukcuoglu, Lisa Anne Hendricks, and Geoffrey Irving. Improving alignment of dialogue agents via targeted human judgements, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "glaese2022improving",
+   "title": "Improving alignment of dialogue agents via targeted human judgements",
+   "title_norm": "improving alignment of dialogue agents via targeted human judgements",
+   "first_surname": "Glaese",
+   "year": 2022,
+   "arxiv": [
+    "2209.14375"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Amelia Glaese, Nat McAleese, Maja Trębacz, John Aslanides, Vlad Firoiu, Timo Ewalds, Maribeth Rauh, Laura Weidinger, Martin Chadwick, Phoebe Thacker, et al. Improving alignment of dialogue agents via targeted human judgements. arXiv preprint arXiv:2209.14375, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "goldstein2023generative",
+   "title": "Generative language models and automated influence operations: Emerging threats and potential mitigations",
+   "title_norm": "generative language models and automated influence operations emerging threats and potential mitigations",
+   "first_surname": "Goldstein",
+   "year": 2023,
+   "arxiv": [
+    "2301.04246"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Josh A Goldstein, Girish Sastry, Micah Musser, Renee DiResta, Matthew Gentzel, and Katerina Sedova. Generative language models and automated influence operations: Emerging threats and potential mitigations. arXiv preprint arXiv:2301.04246, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hadfield2021principal",
+   "title": "The principal-agent alignment problem in artificial intelligence",
+   "title_norm": "the principal agent alignment problem in artificial intelligence",
+   "first_surname": "Hadfield-Menell.",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Dylan Hadfield-Menell. The principal-agent alignment problem in artificial intelligence. Ph. D. dissertation, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hadfield2019legible",
+   "title": "Legible normativity for ai alignment: The value of silly rules",
+   "title_norm": "legible normativity for ai alignment the value of silly rules",
+   "first_surname": "Hadfield-Menell",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Dylan Hadfield-Menell, McKane Andrus, and Gillian Hadfield. Legible normativity for ai alignment: The value of silly rules. In Proceedings of the 2019 AAAI/ACM Conference on AI, Ethics, and Society, pages 115–121, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hadfield2016cooperative",
+   "title": "Cooperative inverse reinforcement learning",
+   "title_norm": "cooperative inverse reinforcement learning",
+   "first_surname": "Hadfield-Menell",
+   "year": 2016,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Dylan Hadfield-Menell, Stuart J Russell, Pieter Abbeel, and Anca Dragan. Cooperative inverse reinforcement learning. Advances in neural information processing systems, 29, 2016.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "havrylov2017emergence",
+   "title": "Emergence of language with multi-agent games: Learning to communicate with sequences of symbols",
+   "title_norm": "emergence of language with multi agent games learning to communicate with sequences of symbols",
+   "first_surname": "Havrylov",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Serhii Havrylov and Ivan Titov. Emergence of language with multi-agent games: Learning to communicate with sequences of symbols. Advances in neural information processing systems, 30, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "henderson2018ethical",
+   "title": "Ethical challenges in data-driven dialogue systems",
+   "title_norm": "ethical challenges in data driven dialogue systems",
+   "first_surname": "Henderson",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Peter Henderson, Koustuv Sinha, Nicolas Angelard-Gontier, Nan Rosemary Ke, Genevieve Fried, Ryan Lowe, and Joelle Pineau. Ethical challenges in data-driven dialogue systems. In Proceedings of the 2018 AAAI/ACM Conference on AI, Ethics, and Society, pages 123–129, 2018.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hendrycks2021measuring",
+   "title": "Measuring mathematical problem solving with the math dataset",
+   "title_norm": "measuring mathematical problem solving with the math dataset",
+   "first_surname": "Hendrycks",
+   "year": 2021,
+   "arxiv": [
+    "2103.03874"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Dan Hendrycks, Collin Burns, Saurav Kadavath, Akul Arora, Steven Basart, Eric Tang, Dawn Song, and Jacob Steinhardt. Measuring mathematical problem solving with the math dataset. arXiv preprint arXiv:2103.03874, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "heo2019knowledge",
+   "title": "Knowledge transfer via distillation of activation boundaries formed by hidden neurons",
+   "title_norm": "knowledge transfer via distillation of activation boundaries formed by hidden neurons",
+   "first_surname": "Heo",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Byeongho Heo, Minsik Lee, Sangdoo Yun, and Jin Young Choi. Knowledge transfer via distillation of activation boundaries formed by hidden neurons. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 33, pages 3779–3787, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hinton2015distilling",
+   "title": "Distilling the knowledge in a neural network",
+   "title_norm": "distilling the knowledge in a neural network",
+   "first_surname": "Hinton",
+   "year": 2015,
+   "arxiv": [
+    "1503.02531"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Geoffrey Hinton, Oriol Vinyals, and Jeff Dean. Distilling the knowledge in a neural network. arXiv preprint arXiv:1503.02531, 2015.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ho2022large",
+   "title": "Large language models are reasoning teachers",
+   "title_norm": "large language models are reasoning teachers",
+   "first_surname": "Ho",
+   "year": 2022,
+   "arxiv": [
+    "2212.10071"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Namgyu Ho, Laura Schmid, and Se-Young Yun. Large language models are reasoning teachers. arXiv preprint arXiv:2212.10071, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hoffmann2022chinchilla",
+   "title": "Training compute-optimal large language models",
+   "title_norm": "training compute optimal large language models",
+   "first_surname": "Hoffmann",
+   "year": 2022,
+   "arxiv": [
+    "2203.15556"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, et al. Training compute-optimal large language models. arXiv preprint arXiv:2203.15556, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "honovich2022unnatural",
+   "title": "Unnatural instructions: Tuning language models with (almost) no human labor",
+   "title_norm": "unnatural instructions tuning language models with almost no human labor",
+   "first_surname": "Honovich",
+   "year": 2022,
+   "arxiv": [
+    "2212.09689"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Or Honovich, Thomas Scialom, Omer Levy, and Timo Schick. Unnatural instructions: Tuning language models with (almost) no human labor. arXiv preprint arXiv:2212.09689, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hosseini2020simple",
+   "title": "A simple language model for task-oriented dialogue",
+   "title_norm": "a simple language model for task oriented dialogue",
+   "first_surname": "Hosseini-Asl",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ehsan Hosseini-Asl, Bryan McCann, Chien-Sheng Wu, Semih Yavuz, and Richard Socher. A simple language model for task-oriented dialogue. Advances in Neural Information Processing Systems, 33:20179–20191, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2022language",
+   "title": "Language models as zero-shot planners: Extracting actionable knowledge for embodied agents",
+   "title_norm": "language models as zero shot planners extracting actionable knowledge for embodied agents",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [
+    "2201.07207"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wenlong Huang, Pieter Abbeel, Deepak Pathak, and Igor Mordatch. Language models as zero-shot planners: Extracting actionable knowledge for embodied agents. arXiv preprint arXiv:2201.07207, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2022inner",
+   "title": "Inner monologue: Embodied reasoning through planning with language models",
+   "title_norm": "inner monologue embodied reasoning through planning with language models",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [
+    "2207.05608"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wenlong Huang, Fei Xia, Ted Xiao, Harris Chan, Jacky Liang, Pete Florence, Andy Zeng, Jonathan Tompson, Igor Mordatch, Yevgen Chebotar, et al. Inner monologue: Embodied reasoning through planning with language models. arXiv preprint arXiv:2207.05608, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "imani2023mathprompter",
+   "title": "Mathprompter: Mathematical reasoning using large language models",
+   "title_norm": "mathprompter mathematical reasoning using large language models",
+   "first_surname": "Imani",
+   "year": 2023,
+   "arxiv": [
+    "2303.05398"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shima Imani, Liang Du, and Harsh Shrivastava. Mathprompter: Mathematical reasoning using large language models. arXiv preprint arXiv:2303.05398, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "iyer2022opt",
+   "title": "Opt-iml: Scaling language model instruction meta learning through the lens of generalization",
+   "title_norm": "opt iml scaling language model instruction meta learning through the lens of generalization",
+   "first_surname": "Iyer",
+   "year": 2022,
+   "arxiv": [
+    "2212.12017"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Srinivasan Iyer, Xi Victoria Lin, Ramakanth Pasunuru, Todor Mihaylov, Dániel Simig, Ping Yu, Kurt Shuster, Tianlu Wang, Qing Liu, Punit Singh Koura, et al. Opt-iml: Scaling language model instruction meta learning through the lens of generalization. arXiv preprint arXiv:2212.12017, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "jiang2020can",
+   "title": "How can we know what language models know?",
+   "title_norm": "how can we know what language models know",
+   "first_surname": "Jiang",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhengbao Jiang, Frank F Xu, Jun Araki, and Graham Neubig. How can we know what language models know? Transactions of the Association for Computational Linguistics, 8:423–438, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "siddaharth2021lila",
+   "title": "Lila: Language-informed latent actions",
+   "title_norm": "lila language informed latent actions",
+   "first_surname": "Karamcheti",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Siddharth Karamcheti, Megha Srivastava, Percy Liang, and Dorsa Sadigh. Lila: Language-informed latent actions. In CoRL, pages 1379–1390, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kenton2021alignment",
+   "title": "Alignment of language agents",
+   "title_norm": "alignment of language agents",
+   "first_surname": "Kenton",
+   "year": 2021,
+   "arxiv": [
+    "2103.14659"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zachary Kenton, Tom Everitt, Laura Weidinger, Iason Gabriel, Vladimir Mikulik, and Geoffrey Irving. Alignment of language agents. arXiv preprint arXiv:2103.14659, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kim2022soda",
+   "title": "Soda: Million-scale dialogue distillation with social commonsense contextualization",
+   "title_norm": "soda million scale dialogue distillation with social commonsense contextualization",
+   "first_surname": "Kim",
+   "year": 2022,
+   "arxiv": [
+    "2212.10465"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hyunwoo Kim, Jack Hessel, Liwei Jiang, Ximing Lu, Youngjae Yu, Pei Zhou, Ronan Le Bras, Malihe Alikhani, Gunhee Kim, Maarten Sap, et al. Soda: Million-scale dialogue distillation with social commonsense contextualization. arXiv preprint arXiv:2212.10465, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kimparaphrasing",
+   "title": "Paraphrasing complex network: Network compression via factor transfer",
+   "title_norm": "paraphrasing complex network network compression via factor transfer",
+   "first_surname": "Kim",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jangho Kim, Seonguk Park, and Nojun Kwak. Paraphrasing complex network: Network compression via factor transfer. In S. Bengio, H. Wallach, H. Larochelle, K. Grauman, N. Cesa-Bianchi, and R. Garnett, editors, Advances in Neural Information Processing Systems, volume 31. Curran Associates, Inc., 2018.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kim2021linda",
+   "title": "Linda: Unsupervised learning to interpolate in natural language processing",
+   "title_norm": "linda unsupervised learning to interpolate in natural language processing",
+   "first_surname": "Kim",
+   "year": 2021,
+   "arxiv": [
+    "2112.13969"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yekyung Kim, Seohyeong Jeong, and Kyunghyun Cho. Linda: Unsupervised learning to interpolate in natural language processing. arXiv preprint arXiv:2112.13969, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "koh2017understanding",
+   "title": "Understanding black-box predictions via influence functions",
+   "title_norm": "understanding black box predictions via influence functions",
+   "first_surname": "Koh",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Pang Wei Koh and Percy Liang. Understanding black-box predictions via influence functions. In International conference on machine learning, pages 1885–1894. PMLR, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kojima2022large",
+   "title": "Large language models are zero-shot reasoners",
+   "title_norm": "large language models are zero shot reasoners",
+   "first_surname": "Kojima",
+   "year": 2022,
+   "arxiv": [
+    "2205.11916"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Takeshi Kojima, Shixiang Shane Gu, Machel Reid, Yutaka Matsuo, and Yusuke Iwasawa. Large language models are zero-shot reasoners. arXiv preprint arXiv:2205.11916, 2022.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kulhanek2021augpt",
+   "title": "Augpt: Auxiliary tasks and data augmentation for end-to-end dialogue with pre-trained language models",
+   "title_norm": "augpt auxiliary tasks and data augmentation for end to end dialogue with pre trained language models",
+   "first_surname": "Kulhánek",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jonáš Kulhánek, Vojtěch Hudeček, Tomáš Nekvinda, and Ondřej Dušek. Augpt: Auxiliary tasks and data augmentation for end-to-end dialogue with pre-trained language models. In Proceedings of the 3rd Workshop on Natural Language Processing for Conversational AI, pages 198–210, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lee2021neural",
+   "title": "Neural data augmentation via example extrapolation",
+   "title_norm": "neural data augmentation via example extrapolation",
+   "first_surname": "Lee",
+   "year": 2021,
+   "arxiv": [
+    "2102.01335"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Kenton Lee, Kelvin Guu, Luheng He, Tim Dozat, and Hyung Won Chung. Neural data augmentation via example extrapolation. arXiv preprint arXiv:2102.01335, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lewkowycz2022solving",
+   "title": "Solving quantitative reasoning problems with language models",
+   "title_norm": "solving quantitative reasoning problems with language models",
+   "first_surname": "Lewkowycz",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Aitor Lewkowycz, Anders Johan Andreassen, David Dohan, Ethan Dyer, Henryk Michalewski, Vinay Venkatesh Ramasesh, Ambrose Slone, Cem Anil, Imanol Schlag, Theo Gutman-Solo, et al. Solving quantitative reasoning problems with language models. 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2022pretrained",
+   "title": "Pre-trained language models for interactive decision-making",
+   "title_norm": "pre trained language models for interactive decision making",
+   "first_surname": "Li",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Shuang Li, Xavier Puig, Chris Paxton, Yilun Du, Clinton Wang, Linxi Fan, Tao Chen, De-An Huang, Ekin Akyürek, Anima Anandkumar, Jacob Andreas, Igor Mordatch, Antonio Torralba, and Yuke Zhu. Pre-trained language models for interactive decision-making, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2021prefix",
+   "title": "Prefix-tuning: Optimizing continuous prompts for generation",
+   "title_norm": "prefix tuning optimizing continuous prompts for generation",
+   "first_surname": "Li",
+   "year": 2021,
+   "arxiv": [
+    "2101.00190"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xiang Lisa Li and Percy Liang. Prefix-tuning: Optimizing continuous prompts for generation. arXiv preprint arXiv:2101.00190, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2022controllable",
+   "title": "Controllable dialogue simulation with in-context learning",
+   "title_norm": "controllable dialogue simulation with in context learning",
+   "first_surname": "Li",
+   "year": 2022,
+   "arxiv": [
+    "2210.04185"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zekun Li, Wenhu Chen, Shiyang Li, Hong Wang, Jing Qian, and Xifeng Yan. Controllable dialogue simulation with in-context learning. arXiv preprint arXiv:2210.04185, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu-etal-2022-wanli",
+   "title": "WANLI: Worker and AI collaboration for natural language inference dataset creation",
+   "title_norm": "wanli worker and ai collaboration for natural language inference dataset creation",
+   "first_surname": "Liu",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Alisa Liu, Swabha Swayamdipta, Noah A. Smith, and Yejin Choi. WANLI: Worker and AI collaboration for natural language inference dataset creation. In Findings of the Association for Computational Linguistics: EMNLP 2022, pages 6826–6847, Abu Dhabi, United Arab Emirates, December 2022. Association for Computational Linguistics.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "evalplus",
+   "title": "Is your code generated by chatgpt really correct? rigorous evaluation of large language models for code generation",
+   "title_norm": "is your code generated by chatgpt really correct rigorous evaluation of large language models for code generation",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [
+    "2305.01210"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, and Lingming Zhang. Is your code generated by chatgpt really correct? rigorous evaluation of large language models for code generation. arXiv preprint arXiv:2305.01210, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lo2023cheap",
+   "title": "Cheap talk discovery and utilization in multi-agent reinforcement learning",
+   "title_norm": "cheap talk discovery and utilization in multi agent reinforcement learning",
+   "first_surname": "Lo",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yat Long Lo, Christian Schroeder de Witt, Samuel Sokota, Jakob Nicolaus Foerster, and Shimon Whiteson. Cheap talk discovery and utilization in multi-agent reinforcement learning. In The Eleventh International Conference on Learning Representations, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "longpre2023flan",
+   "title": "The flan collection: Designing data and methods for effective instruction tuning",
+   "title_norm": "the flan collection designing data and methods for effective instruction tuning",
+   "first_surname": "Longpre",
+   "year": 2023,
+   "arxiv": [
+    "2301.13688"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shayne Longpre, Le Hou, Tu Vu, Albert Webson, Hyung Won Chung, Yi Tay, Denny Zhou, Quoc V Le, Barret Zoph, Jason Wei, et al. The flan collection: Designing data and methods for effective instruction tuning. arXiv preprint arXiv:2301.13688, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lowe2017multi",
+   "title": "Multi-agent actor-critic for mixed cooperative-competitive environments",
+   "title_norm": "multi agent actor critic for mixed cooperative competitive environments",
+   "first_surname": "Lowe",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ryan Lowe, Yi I Wu, Aviv Tamar, Jean Harb, OpenAI Pieter Abbeel, and Igor Mordatch. Multi-agent actor-critic for mixed cooperative-competitive environments. Advances in neural information processing systems, 30, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lu2023dynamic",
+   "title": "Dynamic prompt learning via policy gradient for semi-structured mathematical reasoning",
+   "title_norm": "dynamic prompt learning via policy gradient for semi structured mathematical reasoning",
+   "first_surname": "Lu",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Pan Lu, Liang Qiu, Kai-Wei Chang, Ying Nian Wu, Song-Chun Zhu, Tanmay Rajpurohit, Peter Clark, and Ashwin Kalyan. Dynamic prompt learning via policy gradient for semi-structured mathematical reasoning. In ICLR, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Matthews2022TheAP",
+   "title": "The alignment problem: Machine learning and human values",
+   "title_norm": "the alignment problem machine learning and human values",
+   "first_surname": "Matthews",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Michael J. Matthews, Samuel H. Matthews, and Thomas K. Kelemen. The alignment problem: Machine learning and human values. Personnel Psychology, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "meng2022generating",
+   "title": "Generating training data with language models: Towards zero-shot language understanding",
+   "title_norm": "generating training data with language models towards zero shot language understanding",
+   "first_surname": "Meng",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yu Meng, Jiaxin Huang, Yu Zhang, and Jiawei Han. Generating training data with language models: Towards zero-shot language understanding. In Advances in Neural Information Processing Systems, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "minsky1988society",
+   "title": "Society of mind",
+   "title_norm": "society of mind",
+   "first_surname": "Minsky.",
+   "year": 1988,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Marvin Minsky. Society of mind. Simon and Schuster, 1988.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "minsky2007emotion",
+   "title": "The emotion machine: Commonsense thinking, artificial intelligence, and the future of the human mind",
+   "title_norm": "the emotion machine commonsense thinking artificial intelligence and the future of the human mind",
+   "first_surname": "Minsky.",
+   "year": 2007,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Marvin Minsky. The emotion machine: Commonsense thinking, artificial intelligence, and the future of the human mind. Simon and Schuster, 2007.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "naturalinstructions",
+   "title": "Cross-task generalization via natural language crowdsourcing instructions",
+   "title_norm": "cross task generalization via natural language crowdsourcing instructions",
+   "first_surname": "Mishra",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Swaroop Mishra, Daniel Khashabi, Chitta Baral, and Hannaneh Hajishirzi. Cross-task generalization via natural language crowdsourcing instructions. In ACL, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mordatch2018emergence",
+   "title": "Emergence of grounded compositional language in multi-agent populations",
+   "title_norm": "emergence of grounded compositional language in multi agent populations",
+   "first_surname": "Mordatch",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Igor Mordatch and Pieter Abbeel. Emergence of grounded compositional language in multi-agent populations. In Proceedings of the AAAI conference on artificial intelligence, volume 32, 2018.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "nakano2021webgpt",
+   "title": "Webgpt: Browser-assisted question-answering with human feedback",
+   "title_norm": "webgpt browser assisted question answering with human feedback",
+   "first_surname": "Nakano",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Reiichiro Nakano, Jacob Hilton, Suchir Balaji, Jeff Wu, Long Ouyang, Christina Kim, Christopher Hesse, Shantanu Jain, Vineet Kosaraju, William Saunders, Xu Jiang, Karl Cobbe, Tyna Eloundou, Gretchen Krueger, Kevin Button, Matthew Knight, Benjamin Chess, and John Schulman. Webgpt: Browser-assisted question-answering with human feedback, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "nye2021show",
+   "title": "Show your work: Scratchpads for intermediate computation with language models",
+   "title_norm": "show your work scratchpads for intermediate computation with language models",
+   "first_surname": "Nye",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Maxwell Nye, Anders Johan Andreassen, Guy Gur-Ari, Henryk Michalewski, Jacob Austin, David Bieber, David Dohan, Aitor Lewkowycz, Maarten Bosma, David Luan, Charles Sutton, and Augustus Odena. Show your work: Scratchpads for intermediate computation with language models, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "openai_chatgpt",
+   "title": "Introducing chatgpt",
+   "title_norm": "introducing chatgpt",
+   "first_surname": "OpenAI.",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "OpenAI. Introducing chatgpt. Open AI Blog, 2022.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "openai_plugins",
+   "title": "Chatgpt plugins",
+   "title_norm": "chatgpt plugins",
+   "first_surname": "OpenAI.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "OpenAI. Chatgpt plugins. OpenAI blog, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ouyang2022training",
+   "title": "Training language models to follow instructions with human feedback",
+   "title_norm": "training language models to follow instructions with human feedback",
+   "first_surname": "Ouyang",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Long Ouyang, Jeffrey Wu, Xu Jiang, Diogo Almeida, Carroll Wainwright, Pamela Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray, et al. Training language models to follow instructions with human feedback. Advances in Neural Information Processing Systems, 35:27730–27744, 2022.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Panait2005CooperativeML",
+   "title": "Cooperative multi-agent learning: The state of the art",
+   "title_norm": "cooperative multi agent learning the state of the art",
+   "first_surname": "Panait",
+   "year": 2005,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Liviu Panait and Sean Luke. Cooperative multi-agent learning: The state of the art. Autonomous Agents and Multi-Agent Systems, 11:387–434, 2005.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Papangelis2021GenerativeCN",
+   "title": "Generative conversational networks",
+   "title_norm": "generative conversational networks",
+   "first_surname": "Papangelis",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Alexandros Papangelis, Karthik Gopalakrishnan, Aishwarya Padmakumar, Seokhwan Kim, Gokhan Tur, and Dilek Z. Hakkani-Tür. Generative conversational networks. In SIGDIAL, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "park2019relational",
+   "title": "Relational knowledge distillation",
+   "title_norm": "relational knowledge distillation",
+   "first_surname": "Park",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Wonpyo Park, Dongju Kim, Yan Lu, and Minsu Cho. Relational knowledge distillation. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 3967–3976, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "passban2021alp",
+   "title": "Alp-kd: Attention-based layer projection for knowledge distillation",
+   "title_norm": "alp kd attention based layer projection for knowledge distillation",
+   "first_surname": "Passban",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Peyman Passban, Yimeng Wu, Mehdi Rezagholizadeh, and Qun Liu. Alp-kd: Attention-based layer projection for knowledge distillation. In Proceedings of the AAAI Conference on artificial intelligence, volume 35, pages 13657–13665, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "pichai_2023",
+   "title": "An important next step on our ai journey",
+   "title_norm": "an important next step on our ai journey",
+   "first_surname": "Pichai.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Sundar Pichai. An important next step on our ai journey. Google Blog, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "poslad2007specifying",
+   "title": "Specifying protocols for multi-agent systems interaction",
+   "title_norm": "specifying protocols for multi agent systems interaction",
+   "first_surname": "Poslad.",
+   "year": 2007,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Stefan Poslad. Specifying protocols for multi-agent systems interaction. ACM Transactions on Autonomous and Adaptive Systems (TAAS), 2(4):15–es, 2007.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "radford2019language",
+   "title": "Language models are unsupervised multitask learners",
+   "title_norm": "language models are unsupervised multitask learners",
+   "first_surname": "Radford",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Alec Radford, Jeffrey Wu, Rewon Child, David Luan, Dario Amodei, Ilya Sutskever, et al. Language models are unsupervised multitask learners. OpenAI blog, 1(8):9, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "reed2022gato",
+   "title": "A generalist agent",
+   "title_norm": "a generalist agent",
+   "first_surname": "Reed",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Scott Reed, Konrad Zolna, Emilio Parisotto, Sergio Gomez Colmenarejo, Alexander Novikov, Gabriel Barth-Maron, Mai Gimenez, Yury Sulsky, Jackie Kay, Jost Tobias Springenberg, Tom Eccles, Jake Bruce, Ali Razavi, Ashley Edwards, Nicolas Heess, Yutian Chen, Raia Hadsell, Oriol Vinyals, Mahyar Bordbar, and Nando de Freitas. A generalist agent, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "reynolds2021prompt",
+   "title": "Prompt programming for large language models: Beyond the few-shot paradigm",
+   "title_norm": "prompt programming for large language models beyond the few shot paradigm",
+   "first_surname": "Reynolds",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Laria Reynolds and Kyle McDonell. Prompt programming for large language models: Beyond the few-shot paradigm. In Extended Abstracts of the 2021 CHI Conference on Human Factors in Computing Systems, pages 1–7, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "rombach2021highresolution",
+   "title": "High-resolution image synthesis with latent diffusion models",
+   "title_norm": "high resolution image synthesis with latent diffusion models",
+   "first_surname": "Rombach",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, and Björn Ommer. High-resolution image synthesis with latent diffusion models, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "romero2014fitnets",
+   "title": "Fitnets: Hints for thin deep nets",
+   "title_norm": "fitnets hints for thin deep nets",
+   "first_surname": "Romero",
+   "year": 2014,
+   "arxiv": [
+    "1412.6550"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Adriana Romero, Nicolas Ballas, Samira Ebrahimi Kahou, Antoine Chassang, Carlo Gatta, and Yoshua Bengio. Fitnets: Hints for thin deep nets. arXiv preprint arXiv:1412.6550, 2014.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "rosenbaum2022linguist",
+   "title": "Linguist: Language model instruction tuning to generate annotated utterances for intent classification and slot tagging",
+   "title_norm": "linguist language model instruction tuning to generate annotated utterances for intent classification and slot tagging",
+   "first_surname": "Rosenbaum",
+   "year": 2022,
+   "arxiv": [
+    "2209.09900"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Andy Rosenbaum, Saleh Soltan, Wael Hamza, Yannick Versley, and Markus Boese. Linguist: Language model instruction tuning to generate annotated utterances for intent classification and slot tagging. arXiv preprint arXiv:2209.09900, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "russell2010artificial",
+   "title": "Artificial intelligence a modern approach",
+   "title_norm": "artificial intelligence a modern approach",
+   "first_surname": "Russell.",
+   "year": 2010,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Stuart J Russell. Artificial intelligence a modern approach. Pearson Education, Inc., 2010.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "sahu2022data",
+   "title": "Data augmentation for intent classification with off-the-shelf large language models",
+   "title_norm": "data augmentation for intent classification with off the shelf large language models",
+   "first_surname": "Sahu",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Gaurav Sahu, Pau Rodriguez, Issam H Laradji, Parmida Atighehchian, David Vazquez, and Dzmitry Bahdanau. Data augmentation for intent classification with off-the-shelf large language models. ACL, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "saunders2022self",
+   "title": "Self-critiquing models for assisting human evaluators",
+   "title_norm": "self critiquing models for assisting human evaluators",
+   "first_surname": "Saunders",
+   "year": 2022,
+   "arxiv": [
+    "2206.05802"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "William Saunders, Catherine Yeh, Jeff Wu, Steven Bills, Long Ouyang, Jonathan Ward, and Jan Leike. Self-critiquing models for assisting human evaluators. arXiv preprint arXiv:2206.05802, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "schick2023toolformer",
+   "title": "Toolformer: Language models can teach themselves to use tools",
+   "title_norm": "toolformer language models can teach themselves to use tools",
+   "first_surname": "Schick",
+   "year": 2023,
+   "arxiv": [
+    "2302.04761"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, Roberta Raileanu, Maria Lomeli, Luke Zettlemoyer, Nicola Cancedda, and Thomas Scialom. Toolformer: Language models can teach themselves to use tools. arXiv preprint arXiv:2302.04761, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "schick-schutze-2021-generating",
+   "title": "Generating datasets with pretrained language models",
+   "title_norm": "generating datasets with pretrained language models",
+   "first_surname": "Schick",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Timo Schick and Hinrich Schütze. Generating datasets with pretrained language models. In Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing, pages 6943–6951, Online and Punta Cana, Dominican Republic, November 2021. Association for Computational Linguistics.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "sheng2022learning",
+   "title": "Learning structured communication for multi-agent reinforcement learning",
+   "title_norm": "learning structured communication for multi agent reinforcement learning",
+   "first_surname": "Sheng",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Junjie Sheng, Xiangfeng Wang, Bo Jin, Junchi Yan, Wenhao Li, Tsung-Hui Chang, Jun Wang, and Hongyuan Zha. Learning structured communication for multi-agent reinforcement learning. Autonomous Agents and Multi-Agent Systems, 36(2):50, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shi2022language",
+   "title": "Language models are multilingual chain-of-thought reasoners",
+   "title_norm": "language models are multilingual chain of thought reasoners",
+   "first_surname": "Shi",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Freda Shi, Mirac Suzgun, Markus Freitag, Xuezhi Wang, Suraj Srivats, Soroush Vosoughi, Hyung Won Chung, Yi Tay, Sebastian Ruder, Denny Zhou, et al. Language models are multilingual chain-of-thought reasoners. In ICLR, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shin2020autoprompt",
+   "title": "Autoprompt: Eliciting knowledge from language models with automatically generated prompts",
+   "title_norm": "autoprompt eliciting knowledge from language models with automatically generated prompts",
+   "first_surname": "Shin",
+   "year": 2020,
+   "arxiv": [
+    "2010.15980"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Taylor Shin, Yasaman Razeghi, Robert L Logan IV, Eric Wallace, and Sameer Singh. Autoprompt: Eliciting knowledge from language models with automatically generated prompts. arXiv preprint arXiv:2010.15980, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shinn2023reflexion",
+   "title": "Reflexion: an autonomous agent with dynamic memory and self-reflection",
+   "title_norm": "reflexion an autonomous agent with dynamic memory and self reflection",
+   "first_surname": "Shinn",
+   "year": 2023,
+   "arxiv": [
+    "2303.11366"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Noah Shinn, Beck Labash, and Ashwin Gopinath. Reflexion: an autonomous agent with dynamic memory and self-reflection. arXiv preprint arXiv:2303.11366, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shuster2022blenderbot",
+   "title": "Blenderbot 3: a deployed conversational agent that continually learns to responsibly engage",
+   "title_norm": "blenderbot 3 a deployed conversational agent that continually learns to responsibly engage",
+   "first_surname": "Shuster",
+   "year": 2022,
+   "arxiv": [
+    "2208.03188"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Kurt Shuster, Jing Xu, Mojtaba Komeili, Da Ju, Eric Michael Smith, Stephen Roller, Megan Ung, Moya Chen, Kushal Arora, Joshua Lane, et al. Blenderbot 3: a deployed conversational agent that continually learns to responsibly engage. arXiv preprint arXiv:2208.03188, 2022.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "silver2016mastering",
+   "title": "Mastering the game of go with deep neural networks and tree search",
+   "title_norm": "mastering the game of go with deep neural networks and tree search",
+   "first_surname": "Silver",
+   "year": 2016,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "David Silver, Aja Huang, Chris J Maddison, Arthur Guez, Laurent Sifre, George Van Den Driessche, Julian Schrittwieser, Ioannis Antonoglou, Veda Panneershelvam, Marc Lanctot, et al. Mastering the game of go with deep neural networks and tree search. nature, 529(7587):484–489, 2016.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "silver2017mastering",
+   "title": "Mastering the game of go without human knowledge",
+   "title_norm": "mastering the game of go without human knowledge",
+   "first_surname": "Silver",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "David Silver, Julian Schrittwieser, Karen Simonyan, Ioannis Antonoglou, Aja Huang, Arthur Guez, Thomas Hubert, Lucas Baker, Matthew Lai, Adrian Bolton, et al. Mastering the game of go without human knowledge. nature, 550(7676):354–359, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "sridhar2023hierarchical",
+   "title": "Hierarchical prompting assists large language model on web navigation",
+   "title_norm": "hierarchical prompting assists large language model on web navigation",
+   "first_surname": "Sridhar",
+   "year": null,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Abishek Sridhar, Robert Lo, Frank F. Xu, Hao Zhu, and Shuyan Zhou. Hierarchical prompting assists large language model on web navigation. In ArXiv, preprint.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Stray2020AligningAO",
+   "title": "Aligning ai optimization to community well-being",
+   "title_norm": "aligning ai optimization to community well being",
+   "first_surname": "Stray.",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jonathan Stray. Aligning ai optimization to community well-being. International Journal of Community Well-Being, 3:443 – 463, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "sukhbaatar2016learning",
+   "title": "Learning multiagent communication with backpropagation",
+   "title_norm": "learning multiagent communication with backpropagation",
+   "first_surname": "Sukhbaatar",
+   "year": 2016,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Sainbayar Sukhbaatar, Rob Fergus, et al. Learning multiagent communication with backpropagation. Advances in neural information processing systems, 29, 2016.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "tamkin2021understanding",
+   "title": "Understanding the capabilities, limitations, and societal impact of large language models",
+   "title_norm": "understanding the capabilities limitations and societal impact of large language models",
+   "first_surname": "Tamkin",
+   "year": 2021,
+   "arxiv": [
+    "2102.02503"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Alex Tamkin, Miles Brundage, Jack Clark, and Deep Ganguli. Understanding the capabilities, limitations, and societal impact of large language models. arXiv preprint arXiv:2102.02503, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Tan1997MultiAgentRL",
+   "title": "Multi-agent reinforcement learning: Independent versus cooperative agents",
+   "title_norm": "multi agent reinforcement learning independent versus cooperative agents",
+   "first_surname": "Tan.",
+   "year": 1997,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ming Tan. Multi-agent reinforcement learning: Independent versus cooperative agents. In International Conference on Machine Learning, 1997.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "alpaca",
+   "title": "Stanford alpaca: An instruction-following llama model",
+   "title_norm": "stanford alpaca an instruction following llama model",
+   "first_surname": "Taori",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/tatsu-lab/stanford_alpaca,"
+   ],
+   "visible": "Rohan Taori, Ishaan Gulrajani, Tianyi Zhang, Yann Dubois, Xuechen Li, Carlos Guestrin, Percy Liang, and Tatsunori B. Hashimoto. Stanford alpaca: An instruction-following llama model. https://github.com/tatsu-lab/stanford_alpaca, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "tesauro1995temporal",
+   "title": "Temporal difference learning and td-gammon",
+   "title_norm": "temporal difference learning and td gammon",
+   "first_surname": "al.",
+   "year": 1995,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Gerald Tesauro et al. Temporal difference learning and td-gammon. Communications of the ACM, 38(3):58–68, 1995.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "thoppilan2022lamda",
+   "title": "Lamda: Language models for dialog applications",
+   "title_norm": "lamda language models for dialog applications",
+   "first_surname": "Thoppilan",
+   "year": 2022,
+   "arxiv": [
+    "2201.08239"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Romal Thoppilan, Daniel De Freitas, Jamie Hall, Noam Shazeer, Apoorv Kulshreshtha, Heng-Tze Cheng, Alicia Jin, Taylor Bos, Leslie Baker, Yu Du, et al. Lamda: Language models for dialog applications. arXiv preprint arXiv:2201.08239, 2022.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "touvron2023llama",
+   "title": "Llama: Open and efficient foundation language models",
+   "title_norm": "llama open and efficient foundation language models",
+   "first_surname": "Touvron",
+   "year": 2023,
+   "arxiv": [
+    "2302.13971"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, et al. Llama: Open and efficient foundation language models. arXiv preprint arXiv:2302.13971, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023self",
+   "title": "Self-consistency improves chain of thought reasoning in language models",
+   "title_norm": "self consistency improves chain of thought reasoning in language models",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, and Denny Zhou. Self-consistency improves chain of thought reasoning in language models. In ICLR, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2022self",
+   "title": "Self-instruct: Aligning language model with self generated instructions",
+   "title_norm": "self instruct aligning language model with self generated instructions",
+   "first_surname": "Wang",
+   "year": 2022,
+   "arxiv": [
+    "2212.10560"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A Smith, Daniel Khashabi, and Hannaneh Hajishirzi. Self-instruct: Aligning language model with self generated instructions. arXiv preprint arXiv:2212.10560, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "supernaturalinstructions",
+   "title": "Super-naturalinstructions:generalization via declarative instructions on 1600+ tasks",
+   "title_norm": "super naturalinstructions generalization via declarative instructions on 1600 tasks",
+   "first_surname": "Wang",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yizhong Wang, Swaroop Mishra, Pegah Alipoormolabashi, Yeganeh Kordi, Amirreza Mirzaei, Anjana Arunkumar, Arjun Ashok, Arut Selvan Dhanasekaran, Atharva Naik, David Stap, et al. Super-naturalinstructions:generalization via declarative instructions on 1600+ tasks. In EMNLP, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei2021flan",
+   "title": "Finetuned language models are zero-shot learners",
+   "title_norm": "finetuned language models are zero shot learners",
+   "first_surname": "Wei",
+   "year": 2021,
+   "arxiv": [
+    "2109.01652"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jason Wei, Maarten Bosma, Vincent Y Zhao, Kelvin Guu, Adams Wei Yu, Brian Lester, Nan Du, Andrew M Dai, and Quoc V Le. Finetuned language models are zero-shot learners. arXiv preprint arXiv:2109.01652, 2021.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei2022emergent",
+   "title": "Emergent abilities of large language models",
+   "title_norm": "emergent abilities of large language models",
+   "first_surname": "Wei",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, and William Fedus. Emergent abilities of large language models. Transactions on Machine Learning Research, 2022. Survey Certification.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei2022chain",
+   "title": "Chain of thought prompting elicits reasoning in large language models",
+   "title_norm": "chain of thought prompting elicits reasoning in large language models",
+   "first_surname": "Wei",
+   "year": 2022,
+   "arxiv": [
+    "2201.11903"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Ed Chi, Quoc Le, and Denny Zhou. Chain of thought prompting elicits reasoning in large language models. arXiv preprint arXiv:2201.11903, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wolf-etal-2020-transformers",
+   "title": "Transformers: State-of-the-art natural language processing",
+   "title_norm": "transformers state of the art natural language processing",
+   "first_surname": "Wolf",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue, Anthony Moi, Pierric Cistac, Tim Rault, Rémi Louf, Morgan Funtowicz, Joe Davison, Sam Shleifer, Patrick von Platen, Clara Ma, Yacine Jernite, Julien Plu, Canwen Xu, Teven Le Scao, Sylvain Gugger, Mariama Drame, Quentin Lhoest, and Alexander M. Rush. Transformers: State-of-the-art natural language processing. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations, pages 38–45, Online, October 2020. Association for Computational Linguistics.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wooldridge2009introduction",
+   "title": "An introduction to multiagent systems",
+   "title_norm": "an introduction to multiagent systems",
+   "first_surname": "Wooldridge.",
+   "year": 2009,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Michael Wooldridge. An introduction to multiagent systems. John wiley & sons, 2009.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2023react",
+   "title": "ReAct: Synergizing reasoning and acting in language models",
+   "title_norm": "react synergizing reasoning and acting in language models",
+   "first_surname": "Yao",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao. ReAct: Synergizing reasoning and acting in language models. In International Conference on Learning Representations (ICLR), 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zagoruyko2016paying",
+   "title": "Paying more attention to attention: Improving the performance of convolutional neural networks via attention transfer",
+   "title_norm": "paying more attention to attention improving the performance of convolutional neural networks via attention transfer",
+   "first_surname": "Zagoruyko",
+   "year": 2016,
+   "arxiv": [
+    "1612.03928"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Sergey Zagoruyko and Nikos Komodakis. Paying more attention to attention: Improving the performance of convolutional neural networks via attention transfer. arXiv preprint arXiv:1612.03928, 2016.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zelikman2022star",
+   "title": "Star: Bootstrapping reasoning with reasoning",
+   "title_norm": "star bootstrapping reasoning with reasoning",
+   "first_surname": "Zelikman",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Eric Zelikman, Yuhuai Wu, Jesse Mu, and Noah D. Goodman. Star: Bootstrapping reasoning with reasoning, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Zhang2020GroundedCG",
+   "title": "Grounded conversation generation as guided traverses in commonsense knowledge graphs",
+   "title_norm": "grounded conversation generation as guided traverses in commonsense knowledge graphs",
+   "first_surname": "Zhang",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Houyu Zhang, Zhenghao Liu, Chenyan Xiong, and Zhiyuan Liu. Grounded conversation generation as guided traverses in commonsense knowledge graphs. In ACL, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Zhang2020DialogueDO",
+   "title": "Dialogue distillation: Open-domain dialogue augmentation using unpaired data",
+   "title_norm": "dialogue distillation open domain dialogue augmentation using unpaired data",
+   "first_surname": "Zhang",
+   "year": 2020,
+   "arxiv": [
+    "2009.09427"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Rongsheng Zhang, Yinhe Zheng, Jianzhi Shao, Xiao-Xi Mao, Yadong Xi, and Minlie Huang. Dialogue distillation: Open-domain dialogue augmentation using unpaired data. ArXiv, abs/2009.09427, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhang2022opt",
+   "title": "Opt: Open pre-trained transformer language models",
+   "title_norm": "opt open pre trained transformer language models",
+   "first_surname": "Zhang",
+   "year": 2022,
+   "arxiv": [
+    "2205.01068"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Susan Zhang, Stephen Roller, Naman Goyal, Mikel Artetxe, Moya Chen, Shuohui Chen, Christopher Dewan, Mona Diab, Xian Li, Xi Victoria Lin, et al. Opt: Open pre-trained transformer language models. arXiv preprint arXiv:2205.01068, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhang2023automatic",
+   "title": "Automatic chain of thought prompting in large language models",
+   "title_norm": "automatic chain of thought prompting in large language models",
+   "first_surname": "Zhang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhuosheng Zhang, Aston Zhang, Mu Li, and Alex Smola. Automatic chain of thought prompting in large language models. In ICLR, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhang2023multimodal",
+   "title": "Multimodal chain-of-thought reasoning in language models",
+   "title_norm": "multimodal chain of thought reasoning in language models",
+   "first_surname": "Zhang",
+   "year": 2023,
+   "arxiv": [
+    "2302.00923"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhuosheng Zhang, Aston Zhang, Mu Li, Hai Zhao, George Karypis, and Alex Smola. Multimodal chain-of-thought reasoning in language models. arXiv preprint arXiv:2302.00923, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhou2022least",
+   "title": "Least-to-most prompting enables complex reasoning in large language models",
+   "title_norm": "least to most prompting enables complex reasoning in large language models",
+   "first_surname": "Zhou",
+   "year": 2022,
+   "arxiv": [
+    "2205.10625"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Denny Zhou, Nathanael Schärli, Le Hou, Jason Wei, Nathan Scales, Xuezhi Wang, Dale Schuurmans, Olivier Bousquet, Quoc Le, and Ed Chi. Least-to-most prompting enables complex reasoning in large language models. arXiv preprint arXiv:2205.10625, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhou2023webarena",
+   "title": "Webarena: A realistic web environment for building autonomous agents",
+   "title_norm": "webarena a realistic web environment for building autonomous agents",
+   "first_surname": "Zhou",
+   "year": 2023,
+   "arxiv": [
+    "2307.13854"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shuyan Zhou, Frank F Xu, Hao Zhu, Xuhui Zhou, Robert Lo, Abishek Sridhar, Xianyi Cheng, Yonatan Bisk, Daniel Fried, Uri Alon, et al. Webarena: A realistic web environment for building autonomous agents. arXiv preprint arXiv:2307.13854, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhou2023large",
+   "title": "Large language models are human-level prompt engineers",
+   "title_norm": "large language models are human level prompt engineers",
+   "first_surname": "Zhou",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yongchao Zhou, Andrei Ioan Muresanu, Ziwen Han, Keiran Paster, Silviu Pitis, Harris Chan, and Jimmy Ba. Large language models are human-level prompt engineers. In The Eleventh International Conference on Learning Representations, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhu2023chatgpt",
+   "title": "Chatgpt asks, blip-2 answers: Automatic questioning towards enriched visual descriptions",
+   "title_norm": "chatgpt asks blip 2 answers automatic questioning towards enriched visual descriptions",
+   "first_surname": "Zhu",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Deyao Zhu, Jun Chen, Kilichbek Haydarov, Xiaoqian Shen, Wenxuan Zhang, and Mohamed Elhoseiny. Chatgpt asks, blip-2 answers: Automatic questioning towards enriched visual descriptions, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  }
+ ]
+}

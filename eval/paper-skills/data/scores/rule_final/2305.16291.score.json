@@ -1,0 +1,33 @@
+{
+ "gt": 92,
+ "extracted": 92,
+ "titled_gt": 89,
+ "seg_recall": 1.0,
+ "seg_precision": 0.9674,
+ "merged": 0,
+ "missed": 0,
+ "spurious": 3,
+ "year_acc": 1.0,
+ "arxiv": {
+  "tp": 55,
+  "fp": 0,
+  "fn": 0
+ },
+ "doi": {
+  "tp": 0,
+  "fp": 0,
+  "fn": 0
+ },
+ "cite_link_recall": 1.0,
+ "reported_uncited": 0,
+ "reported_dangling": 0,
+ "citation_style": "numeric",
+ "citing_sentences": 67,
+ "missed_titles": [],
+ "spurious_raw": [
+  "Significant-gravitas/auto-gpt: An experimental open-source attempt to make gpt-4 fully autonomous., ",
+  "Introducing chatgpt, 2022.",
+  "New and improved embedding model, 2022."
+ ],
+ "merged_examples": []
+}

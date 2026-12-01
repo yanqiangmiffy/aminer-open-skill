@@ -1,0 +1,448 @@
+{
+ "id": "2303.11366",
+ "n": 31,
+ "nocite_all": false,
+ "entries": [
+  {
+   "key": "ahn2022can",
+   "title": "Do as i can, not as i say: Grounding language in robotic affordances",
+   "title_norm": "do as i can not as i say grounding language in robotic affordances",
+   "first_surname": "Ahn",
+   "year": 2022,
+   "arxiv": [
+    "2204.01691"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ahn, M., Brohan, A., Brown, N., Chebotar, Y., Cortes, O., David, B., Finn, C., Gopalakrishnan, K., Hausman, K., Herzog, A., et al. (2022). Do as i can, not as i say: Grounding language in robotic affordances. arXiv preprint arXiv:2204.01691.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "austin2021program",
+   "title": "Program synthesis with large language models",
+   "title_norm": "program synthesis with large language models",
+   "first_surname": "Austin",
+   "year": 2021,
+   "arxiv": [
+    "2108.07732"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Austin, J., Odena, A., Nye, M., Bosma, M., Michalewski, H., Dohan, D., Jiang, E., Cai, C., Terry, M., Le, Q., et al. (2021). Program synthesis with large language models. arXiv preprint arXiv:2108.07732.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "brooks2022context",
+   "title": "In-context policy iteration",
+   "title_norm": "in context policy iteration",
+   "first_surname": "Brooks",
+   "year": 2022,
+   "arxiv": [
+    "2210.03821"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Brooks, E., Walls, L., Lewis, R. L., and Singh, S. (2022). In-context policy iteration. arXiv preprint arXiv:2210.03821.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "cassano2022multiple",
+   "title": "Multipl-e: A scalable and extensible approach to benchmarking neural code generation",
+   "title_norm": "multipl e a scalable and extensible approach to benchmarking neural code generation",
+   "first_surname": "Cassano",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Cassano, F., Gouwar, J., Nguyen, D., Nguyen, S., Phipps-Costin, L., Pinckney, D., Yee, M.-H., Zi, Y., Anderson, C. J., Feldman, M. Q., Guha, A., Greenberg, M., and Jangda, A. (2022). Multipl-e: A scalable and extensible approach to benchmarking neural code generation.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2022codet",
+   "title": "Codet: Code generation with generated tests",
+   "title_norm": "codet code generation with generated tests",
+   "first_surname": "Chen",
+   "year": 2022,
+   "arxiv": [
+    "2207.10397"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chen, B., Zhang, F., Nguyen, A., Zan, D., Lin, Z., Lou, J.-G., and Chen, W. (2022). Codet: Code generation with generated tests. arXiv preprint arXiv:2207.10397.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2021evaluating",
+   "title": "Evaluating large language models trained on code",
+   "title_norm": "evaluating large language models trained on code",
+   "first_surname": "Chen",
+   "year": 2021,
+   "arxiv": [
+    "2107.03374"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chen, M., Tworek, J., Jun, H., Yuan, Q., Pinto, H. P. d. O., Kaplan, J., Edwards, H., Burda, Y., Joseph, N., Brockman, G., et al. (2021). Evaluating large language models trained on code. arXiv preprint arXiv:2107.03374.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2023teaching",
+   "title": "Teaching large language models to self-debug",
+   "title_norm": "teaching large language models to self debug",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [
+    "2304.05128"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chen, X., Lin, M., Schärli, N., and Zhou, D. (2023). Teaching large language models to self-debug. arXiv preprint arXiv:2304.05128.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "cote2019textworld",
+   "title": "Textworld: A learning environment for text-based games",
+   "title_norm": "textworld a learning environment for text based games",
+   "first_surname": "Côté",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Côté, M.-A., Kádár, A., Yuan, X., Kybartas, B., Barnes, T., Fine, E., Moore, J., Hausknecht, M., El Asri, L., Adada, M., et al. (2019). Textworld: A learning environment for text-based games. In Computer Games: 7th Workshop, CGW 2018, Held in Conjunction with the 27th International Conference on Artificial Intelligence, IJCAI 2018, Stockholm, Sweden, July 13, 2018, Revised Selected Papers 7, pages 41–75. Springer.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "goodman2023meta",
+   "title": "Meta-prompt: A simple self-improving language agent",
+   "title_norm": "meta prompt a simple self improving language agent",
+   "first_surname": "Goodman",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Goodman, N. (2023). Meta-prompt: A simple self-improving language agent. noahgoodman.substack.com.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kim2023language",
+   "title": "Language models can solve computer tasks",
+   "title_norm": "language models can solve computer tasks",
+   "first_surname": "Kim",
+   "year": 2023,
+   "arxiv": [
+    "2303.17491"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Kim, G., Baldi, P., and McAleer, S. (2023). Language models can solve computer tasks. arXiv preprint arXiv:2303.17491.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "flaky-tests",
+   "title": "A large-scale longitudinal study of flaky tests",
+   "title_norm": "a large scale longitudinal study of flaky tests",
+   "first_surname": "Lam",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Lam, W., Winter, S., Wei, A., Xie, T., Marinov, D., and Bell, J. (2020). A large-scale longitudinal study of flaky tests. Proc. ACM Program. Lang., 4(OOPSLA).",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "le2022coderl",
+   "title": "Coderl: Mastering code generation through pretrained models and deep reinforcement learning",
+   "title_norm": "coderl mastering code generation through pretrained models and deep reinforcement learning",
+   "first_surname": "Le",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Le, H., Wang, Y., Gotmare, A. D., Savarese, S., and Hoi, S. C. H. (2022). Coderl: Mastering code generation through pretrained models and deep reinforcement learning. Advances in Neural Information Processing Systems, 35:21314–21328.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2023starcoder",
+   "title": "Starcoder: may the source be with you!",
+   "title_norm": "starcoder may the source be with you",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2305.06161"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Li, R., Allal, L. B., Zi, Y., Muennighoff, N., Kocetkov, D., Mou, C., Marone, M., Akiki, C., Li, J., Chim, J., et al. (2023). Starcoder: may the source be with you! arXiv preprint arXiv:2305.06161.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2022competition",
+   "title": "Competition-level code generation with alphacode",
+   "title_norm": "competition level code generation with alphacode",
+   "first_surname": "Li",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Li, Y., Choi, D., Chung, J., Kushman, N., Schrittwieser, J., Leblond, R., Eccles, T., Keeling, J., Gimeno, F., Dal Lago, A., et al. (2022). Competition-level code generation with alphacode. Science, 378(6624):1092–1097.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "madaan2023self",
+   "title": "Self-refine: Iterative refinement with self-feedback",
+   "title_norm": "self refine iterative refinement with self feedback",
+   "first_surname": "Madaan",
+   "year": 2023,
+   "arxiv": [
+    "2303.17651"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Madaan, A., Tandon, N., Gupta, P., Hallinan, S., Gao, L., Wiegreffe, S., Alon, U., Dziri, N., Prabhumoye, S., Yang, Y., et al. (2023). Self-refine: Iterative refinement with self-feedback. arXiv preprint arXiv:2303.17651.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "nair2023dera",
+   "title": "Dera: Enhancing large language model completions with dialog-enabled resolving agents",
+   "title_norm": "dera enhancing large language model completions with dialog enabled resolving agents",
+   "first_surname": "Nair",
+   "year": 2023,
+   "arxiv": [
+    "2303.17071"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Nair, V., Schumacher, E., Tso, G., and Kannan, A. (2023). Dera: Enhancing large language model completions with dialog-enabled resolving agents. arXiv preprint arXiv:2303.17071.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "nakano2021webgpt",
+   "title": "Webgpt: Browser-assisted question-answering with human feedback",
+   "title_norm": "webgpt browser assisted question answering with human feedback",
+   "first_surname": "Nakano",
+   "year": 2021,
+   "arxiv": [
+    "2112.09332"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Nakano, R., Hilton, J., Balaji, S., Wu, J., Ouyang, L., Kim, C., Hesse, C., Jain, S., Kosaraju, V., Saunders, W., et al. (2021). Webgpt: Browser-assisted question-answering with human feedback. arXiv preprint arXiv:2112.09332.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "openai2023gpt4",
+   "title": "Gpt-4 technical report",
+   "title_norm": "gpt 4 technical report",
+   "first_surname": "OpenAI",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "OpenAI (2023). Gpt-4 technical report. ArXiv.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "park2023generative",
+   "title": "Generative agents: Interactive simulacra of human behavior",
+   "title_norm": "generative agents interactive simulacra of human behavior",
+   "first_surname": "Park",
+   "year": 2023,
+   "arxiv": [
+    "2304.03442"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Park, J. S., O'Brien, J. C., Cai, C. J., Morris, M. R., Liang, P., and Bernstein, M. S. (2023). Generative agents: Interactive simulacra of human behavior. arXiv preprint arXiv:2304.03442.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "paul2023refiner",
+   "title": "Refiner: Reasoning feedback on intermediate representations",
+   "title_norm": "refiner reasoning feedback on intermediate representations",
+   "first_surname": "Paul",
+   "year": 2023,
+   "arxiv": [
+    "2304.01904"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Paul, D., Ismayilzada, M., Peyrard, M., Borges, B., Bosselut, A., West, R., and Faltings, B. (2023). Refiner: Reasoning feedback on intermediate representations. arXiv preprint arXiv:2304.01904.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "pryzant2023automatic",
+   "title": "Automatic prompt optimization with\" gradient descent\" and beam search",
+   "title_norm": "automatic prompt optimization with gradient descent and beam search",
+   "first_surname": "Pryzant",
+   "year": 2023,
+   "arxiv": [
+    "2305.03495"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Pryzant, R., Iter, D., Li, J., Lee, Y. T., Zhu, C., and Zeng, M. (2023). Automatic prompt optimization with\" gradient descent\" and beam search. arXiv preprint arXiv:2305.03495.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "schick2023toolformer",
+   "title": "Toolformer: Language models can teach themselves to use tools",
+   "title_norm": "toolformer language models can teach themselves to use tools",
+   "first_surname": "Schick",
+   "year": 2023,
+   "arxiv": [
+    "2302.04761"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Schick, T., Dwivedi-Yu, J., Dessì, R., Raileanu, R., Lomeli, M., Zettlemoyer, L., Cancedda, N., and Scialom, T. (2023). Toolformer: Language models can teach themselves to use tools. arXiv preprint arXiv:2302.04761.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shen2023hugginggpt",
+   "title": "Hugginggpt: Solving ai tasks with chatgpt and its friends in huggingface",
+   "title_norm": "hugginggpt solving ai tasks with chatgpt and its friends in huggingface",
+   "first_surname": "Shen",
+   "year": 2023,
+   "arxiv": [
+    "2303.17580"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shen, Y., Song, K., Tan, X., Li, D., Lu, W., and Zhuang, Y. (2023). Hugginggpt: Solving ai tasks with chatgpt and its friends in huggingface. arXiv preprint arXiv:2303.17580.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ALFWorld20",
+   "title": "ALFWorld: Aligning Text and Embodied Environments for Interactive Learning",
+   "title_norm": "alfworld aligning text and embodied environments for interactive learning",
+   "first_surname": "Shridhar",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Shridhar, M., Yuan, X., Côté, M.-A., Bisk, Y., Trischler, A., and Hausknecht, M. (2021). ALFWorld: Aligning Text and Embodied Environments for Interactive Learning. In Proceedings of the International Conference on Learning Representations (ICLR).",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Sutton1998",
+   "title": "Reinforcement Learning: An Introduction",
+   "title_norm": "reinforcement learning an introduction",
+   "first_surname": "Sutton",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Sutton, R. S. and Barto, A. G. (2018). Reinforcement Learning: An Introduction. The MIT Press, second edition.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei2022chain",
+   "title": "Chain of thought prompting elicits reasoning in large language models",
+   "title_norm": "chain of thought prompting elicits reasoning in large language models",
+   "first_surname": "Wei",
+   "year": 2022,
+   "arxiv": [
+    "2201.11903"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wei, J., Wang, X., Schuurmans, D., Bosma, M., Chi, E., Le, Q., and Zhou, D. (2022). Chain of thought prompting elicits reasoning in large language models. arXiv preprint arXiv:2201.11903.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "xie2023decomposition",
+   "title": "Decomposition enhances reasoning via self-evaluation guided decoding",
+   "title_norm": "decomposition enhances reasoning via self evaluation guided decoding",
+   "first_surname": "Xie",
+   "year": 2023,
+   "arxiv": [
+    "2305.00633"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xie, Y., Kawaguchi, K., Zhao, Y., Zhao, X., Kan, M.-Y., He, J., and Xie, Q. (2023). Decomposition enhances reasoning via self-evaluation guided decoding. arXiv preprint arXiv:2305.00633.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yang2018hotpotqa",
+   "title": "HotpotQA: A dataset for diverse, explainable multi-hop question answering",
+   "title_norm": "hotpotqa a dataset for diverse explainable multi hop question answering",
+   "first_surname": "Yang",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yang, Z., Qi, P., Zhang, S., Bengio, Y., Cohen, W. W., Salakhutdinov, R., and Manning, C. D. (2018). HotpotQA: A dataset for diverse, explainable multi-hop question answering. In Conference on Empirical Methods in Natural Language Processing (EMNLP).",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2022webshop",
+   "title": "Webshop: Towards scalable real-world web interaction with grounded language agents",
+   "title_norm": "webshop towards scalable real world web interaction with grounded language agents",
+   "first_surname": "Yao",
+   "year": null,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yao, S., Chen, H., Yang, J., and Narasimhan, K. (preprint). Webshop: Towards scalable real-world web interaction with grounded language agents. In ArXiv.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2023react",
+   "title": "ReAct: Synergizing reasoning and acting in language models",
+   "title_norm": "react synergizing reasoning and acting in language models",
+   "first_surname": "Yao",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yao, S., Zhao, J., Yu, D., Du, N., Shafran, I., Narasimhan, K., and Cao, Y. (2023). ReAct: Synergizing reasoning and acting in language models. In International Conference on Learning Representations (ICLR).",
+   "gt_cites": 7,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yoran2023answering",
+   "title": "Answering questions by meta-reasoning over multiple chains of thought",
+   "title_norm": "answering questions by meta reasoning over multiple chains of thought",
+   "first_surname": "Yoran",
+   "year": 2023,
+   "arxiv": [
+    "2304.13007"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yoran, O., Wolfson, T., Bogin, B., Katz, U., Deutch, D., and Berant, J. (2023). Answering questions by meta-reasoning over multiple chains of thought. arXiv preprint arXiv:2304.13007.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  }
+ ]
+}

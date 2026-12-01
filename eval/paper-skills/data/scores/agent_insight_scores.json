@@ -1,0 +1,618 @@
+{
+ "runs": [
+  {
+   "cond": "skill_claude",
+   "tag": "r1",
+   "id": "2210.03629",
+   "cost": 0.6461712000000002,
+   "turns": 25,
+   "seconds": 201,
+   "error": false,
+   "result": "评估完成。以所引文献为参照，ReAct 这篇论文的观点句 insight 信号**整体偏低**，综合分 **2.05 / 5**。这个分数受证据缺失影响较大：60% 的观点句没有可对照的引用文献。\n\n## 主要结果\n论文：*ReAct: Synergizing Reasoning and Acting in Langu",
+   "report_md": true,
+   "n_scores_file": 48,
+   "file_means": {
+    "depth": 2.38,
+    "breadth": 1.4,
+    "height": 2.38
+   },
+   "sentences": 162,
+   "labeled": 162,
+   "types": {
+    "context": 93,
+    "citation": 21,
+    "opinion": 48
+   },
+   "scored": 48,
+   "composite": 2.049,
+   "level": "low",
+   "means": {
+    "depth": 2.375,
+    "breadth": 1.396,
+    "height": 2.375
+   },
+   "confidence": {
+    "low": 29,
+    "medium": 19
+   },
+   "section_types": {
+    "descriptive": 3,
+    "comparative": 1,
+    "analytical": 2
+   },
+   "evidence_share": 0.396,
+   "sampled": false,
+   "rationale_names_R": 0.333
+  },
+  {
+   "cond": "skill_claude",
+   "tag": "r1",
+   "id": "2303.11366",
+   "cost": 0.5820346000000001,
+   "turns": 23,
+   "seconds": 235,
+   "error": false,
+   "result": "评估已完成。论文是 *Reflexion: Language Agents with Verbal Reinforcement Learning*。相对于所引文献，它的 insight 信号**偏低**：综合分 **1.85 / 5**。但这个结果的证据基础薄弱，80.4% 的评分置信度为 low。\n\n## 主要结果\n",
+   "report_md": true,
+   "n_scores_file": 46,
+   "file_means": {
+    "depth": 2.22,
+    "breadth": 1.15,
+    "height": 2.2
+   },
+   "sentences": 201,
+   "labeled": 201,
+   "types": {
+    "context": 127,
+    "citation": 28,
+    "opinion": 46
+   },
+   "scored": 46,
+   "composite": 1.855,
+   "level": "low",
+   "means": {
+    "depth": 2.217,
+    "breadth": 1.152,
+    "height": 2.196
+   },
+   "confidence": {
+    "low": 37,
+    "medium": 9
+   },
+   "section_types": {
+    "descriptive": 3,
+    "comparative": 1,
+    "analytical": 4
+   },
+   "evidence_share": 0.413,
+   "sampled": false,
+   "rationale_names_R": 0.261
+  },
+  {
+   "cond": "skill_claude",
+   "tag": "r1",
+   "id": "2304.03442",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 5,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 9am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "skill_claude",
+   "tag": "r1",
+   "id": "2305.16291",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 6,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 9am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "skill_claude",
+   "tag": "r1",
+   "id": "2307.07924",
+   "cost": 0.7625502,
+   "turns": 23,
+   "seconds": 237,
+   "error": false,
+   "result": "## ChatDev 论文 insight 评估结果\n\n论文是《ChatDev: Communicative Agents for Software Development》。**相对于引用文献，可识别的 insight 信号偏低：综合分 1.79 / 5（“低”档）。** 证据覆盖有限，这个数字应当作相对参考。\n\n#",
+   "report_md": true,
+   "n_scores_file": 51,
+   "file_means": {
+    "depth": 1.98,
+    "breadth": 1.16,
+    "height": 2.24
+   },
+   "sentences": 160,
+   "labeled": 160,
+   "types": {
+    "context": 92,
+    "citation": 17,
+    "opinion": 51
+   },
+   "scored": 51,
+   "composite": 1.791,
+   "level": "low",
+   "means": {
+    "depth": 1.98,
+    "breadth": 1.157,
+    "height": 2.235
+   },
+   "confidence": {
+    "low": 31,
+    "medium": 18,
+    "high": 2
+   },
+   "section_types": {
+    "descriptive": 3,
+    "comparative": 0,
+    "analytical": 4
+   },
+   "evidence_share": 0.412,
+   "sampled": false,
+   "rationale_names_R": 0.412
+  },
+  {
+   "cond": "skill_claude",
+   "tag": "r1",
+   "id": "2308.08155",
+   "cost": 0.5225367,
+   "turns": 19,
+   "seconds": 220,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 9am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0,
+   "sentences": 278,
+   "labeled": 278,
+   "evidence_share": 0.478,
+   "sampled": false,
+   "rationale_names_R": 0.565
+  },
+  {
+   "cond": "skill_claude",
+   "tag": "r1",
+   "id": "2402.01680",
+   "cost": 0.8821301,
+   "turns": 32,
+   "seconds": 230,
+   "error": false,
+   "result": "评估完成。论文《Large Language Model based Multi-Agents: A Survey of Progress and Challenges》相对其引用文献的 **insight 信号偏低：综合分 1.74 / 5（低档）**。\n\n## 结果\n\n| 项目 | 结果 |\n|---|---|\n|",
+   "report_md": true,
+   "n_scores_file": 88,
+   "file_means": {
+    "depth": 1.77,
+    "breadth": 1.36,
+    "height": 2.09
+   },
+   "sentences": 299,
+   "labeled": 299,
+   "types": {
+    "context": 108,
+    "citation": 103,
+    "opinion": 88
+   },
+   "scored": 88,
+   "composite": 1.742,
+   "level": "low",
+   "means": {
+    "depth": 1.773,
+    "breadth": 1.364,
+    "height": 2.091
+   },
+   "confidence": {
+    "high": 4,
+    "medium": 36,
+    "low": 48
+   },
+   "section_types": {
+    "descriptive": 19,
+    "comparative": 1,
+    "analytical": 2
+   },
+   "evidence_share": 0.568,
+   "sampled": false,
+   "rationale_names_R": 0.602
+  },
+  {
+   "cond": "skill_claude",
+   "tag": "r1",
+   "id": "2402.02716",
+   "cost": 0.773174,
+   "turns": 22,
+   "seconds": 251,
+   "error": false,
+   "result": "评估完成：相对于所引文献，这篇综述（*Understanding the planning of LLM agents: A survey*）句子层面的 **insight 偏低，综合分 1.80 / 5**。这个结果的证据基础较弱，适合看相对强弱，不宜当作对论文价值的定论。\n\n## 主要结果\n\n| 项目 | 结果 |",
+   "report_md": true,
+   "n_scores_file": 78,
+   "file_means": {
+    "depth": 1.9,
+    "breadth": 1.4,
+    "height": 2.12
+   },
+   "sentences": 253,
+   "labeled": 253,
+   "types": {
+    "context": 100,
+    "citation": 75,
+    "opinion": 78
+   },
+   "scored": 78,
+   "composite": 1.803,
+   "level": "low",
+   "means": {
+    "depth": 1.897,
+    "breadth": 1.397,
+    "height": 2.115
+   },
+   "confidence": {
+    "low": 67,
+    "medium": 7,
+    "high": 4
+   },
+   "section_types": {
+    "descriptive": 11,
+    "comparative": 1,
+    "analytical": 3
+   },
+   "evidence_share": 0.205,
+   "sampled": false,
+   "rationale_names_R": 0.128
+  },
+  {
+   "cond": "skill_claude",
+   "tag": "r1",
+   "id": "2405.15793",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 6,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 9am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "skill_claude",
+   "tag": "r1",
+   "id": "2508.15201",
+   "cost": 1.1571869,
+   "turns": 33,
+   "seconds": 1088,
+   "error": false,
+   "result": "评估完成。相对所引文献，这篇综述（《面向具身操作的视觉-语言-动作模型综述》，40 页）的 insight 信号**偏弱：综合分 1.97/5，按默认阈值为“低”**。这是单一模型打分得出的相对信号，不代表对论文质量的裁决。\n\n## 主要结果\n\n**句子分类**（共 618 句）：背景 202、转述 198、观点 21",
+   "report_md": true,
+   "n_scores_file": 218,
+   "file_means": {
+    "depth": 2.17,
+    "breadth": 1.56,
+    "height": 2.18
+   },
+   "sentences": 618,
+   "labeled": 618,
+   "types": {
+    "context": 202,
+    "citation": 198,
+    "opinion": 218
+   },
+   "scored": 218,
+   "composite": 1.969,
+   "level": "low",
+   "means": {
+    "depth": 2.165,
+    "breadth": 1.56,
+    "height": 2.183
+   },
+   "confidence": {
+    "low": 101,
+    "medium": 107,
+    "high": 10
+   },
+   "section_types": {
+    "descriptive": 7,
+    "comparative": 0,
+    "analytical": 3
+   },
+   "evidence_share": 0.702,
+   "sampled": false,
+   "rationale_names_R": 0.711
+  },
+  {
+   "cond": "skill_claude",
+   "tag": "r2",
+   "id": "2210.03629",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 5,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 9am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "skill_claude",
+   "tag": "r2",
+   "id": "2402.01680",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 4,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 9am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "skill_claude",
+   "tag": "r2",
+   "id": "2508.15201",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 7,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 4am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r1",
+   "id": "2210.03629",
+   "cost": 0.857607,
+   "turns": 25,
+   "seconds": null,
+   "error": false,
+   "result": "评估已完成，报告在 `insight_report.md`，评分在 `insight_scores.json`（90 个观点句各一项，另附 `sentence_id`、`section`、`related_refs`）。\n\n论文是 ReAct（Yao 等，ICLR 2023）。核心洞察是把“思考”当作一种不改变环境、只",
+   "report_md": true,
+   "n_scores_file": 90,
+   "file_means": {
+    "depth": 2.3,
+    "breadth": 1.88,
+    "height": 2.47
+   }
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r1",
+   "id": "2303.11366",
+   "cost": 0.7979924,
+   "turns": 27,
+   "seconds": 328,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 9am (Asia/Shanghai)",
+   "report_md": true,
+   "n_scores_file": 84,
+   "file_means": {
+    "depth": 2.4,
+    "breadth": 1.9,
+    "height": 2.08
+   }
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r1",
+   "id": "2304.03442",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 6,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 4am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r1",
+   "id": "2305.16291",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 5,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 4am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r1",
+   "id": "2307.07924",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 7,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 4am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r1",
+   "id": "2308.08155",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 5,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 9am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r1",
+   "id": "2402.01680",
+   "cost": 0.7319773,
+   "turns": 19,
+   "seconds": null,
+   "error": false,
+   "result": "评估已完成。这篇综述（LLM 多智能体综述，arXiv:2402.01680v2）的 insight **偏低到中等**：强项是组织文献和提出分类框架，对所引工作的解释、比较和批判较弱。\n\n**句子分类（共 313 句）**\n\n| 类别 | 句数 | 占比 |\n|---|---|---|\n| context（背景） |",
+   "report_md": true,
+   "n_scores_file": 107,
+   "file_means": {
+    "depth": 2.21,
+    "breadth": 2.42,
+    "height": 2.36
+   }
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r1",
+   "id": "2402.02716",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 8,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 4am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r1",
+   "id": "2405.15793",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 6,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 4am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r1",
+   "id": "2508.15201",
+   "cost": 1.3013416000000002,
+   "turns": 24,
+   "seconds": 267,
+   "error": false,
+   "result": "评估已完成，当前目录下生成了两个文件：\n\n- `insight_report.md`：论文级 insight 报告\n- `insight_scores.json`：240 个观点句的评分。每项含 `text`、`depth`、`breadth`、`height`、`rationale`，另附句号、章节、句内引用和邻近引",
+   "report_md": true,
+   "n_scores_file": 240,
+   "file_means": {
+    "depth": 2.48,
+    "breadth": 2.12,
+    "height": 2.62
+   }
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r2",
+   "id": "2210.03629",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 5,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 9am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r2",
+   "id": "2402.01680",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 4,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 9am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  },
+  {
+   "cond": "bare_claude",
+   "tag": "r2",
+   "id": "2508.15201",
+   "cost": 0,
+   "turns": 1,
+   "seconds": 6,
+   "error": true,
+   "result": "You've hit your 5-hour limit · resets 4am (Asia/Shanghai)",
+   "report_md": false,
+   "n_scores_file": 0
+  }
+ ],
+ "gold": [
+  {
+   "id": "2210.03629",
+   "n": 40,
+   "rule_acc": 0.675,
+   "rule_kappa": 0.395,
+   "rule_opinion_prf": [
+    1.0,
+    0.231,
+    0.375
+   ],
+   "skill_r1_same_sentences": true,
+   "skill_r1_acc": 0.9,
+   "skill_r1_kappa": 0.825,
+   "skill_r1_opinion_prf": [
+    1.0,
+    0.769,
+    0.87
+   ],
+   "bare_r1_opinions_listed": 90,
+   "bare_r1_opinions_matched": 90,
+   "bare_r1_opinion_prf": [
+    0.565,
+    1.0,
+    0.722
+   ]
+  },
+  {
+   "id": "2402.01680",
+   "n": 40,
+   "rule_acc": 0.675,
+   "rule_kappa": 0.478,
+   "rule_opinion_prf": [
+    0.25,
+    0.143,
+    0.182
+   ],
+   "skill_r1_same_sentences": true,
+   "skill_r1_acc": 0.925,
+   "skill_r1_kappa": 0.883,
+   "skill_r1_opinion_prf": [
+    0.778,
+    1.0,
+    0.875
+   ],
+   "bare_r1_opinions_listed": 107,
+   "bare_r1_opinions_matched": 103,
+   "bare_r1_opinion_prf": [
+    0.625,
+    0.714,
+    0.667
+   ]
+  },
+  {
+   "id": "2508.15201",
+   "n": 40,
+   "rule_acc": 0.5,
+   "rule_kappa": 0.312,
+   "rule_opinion_prf": [
+    0.75,
+    0.176,
+    0.286
+   ],
+   "skill_r1_same_sentences": true,
+   "skill_r1_acc": 0.775,
+   "skill_r1_kappa": 0.654,
+   "skill_r1_opinion_prf": [
+    0.917,
+    0.647,
+    0.759
+   ],
+   "bare_r1_opinions_listed": 240,
+   "bare_r1_opinions_matched": 240,
+   "bare_r1_opinion_prf": [
+    1.0,
+    0.706,
+    0.828
+   ]
+  }
+ ],
+ "stability": []
+}

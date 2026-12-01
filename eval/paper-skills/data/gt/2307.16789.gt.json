@@ -1,0 +1,688 @@
+{
+ "id": "2307.16789",
+ "n": 47,
+ "nocite_all": false,
+ "entries": [
+  {
+   "key": "ahn2022can",
+   "title": "Do as i can, not as i say: Grounding language in robotic affordances",
+   "title_norm": "do as i can not as i say grounding language in robotic affordances",
+   "first_surname": "Ahn",
+   "year": 2022,
+   "arxiv": [
+    "2204.01691"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Michael Ahn, Anthony Brohan, Noah Brown, Yevgen Chebotar, Omar Cortes, Byron David, Chelsea Finn, Keerthana Gopalakrishnan, Karol Hausman, Alex Herzog, et al. Do as i can, not as i say: Grounding language in robotic affordances. ArXiv preprint, abs/2204.01691, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bach2022promptsource",
+   "title": "Promptsource: An integrated development environment and repository for natural language prompts",
+   "title_norm": "promptsource an integrated development environment and repository for natural language prompts",
+   "first_surname": "Bach",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Stephen Bach, Victor Sanh, Zheng Xin Yong, Albert Webson, Colin Raffel, Nihal V Nayak, Abheesht Sharma, Taewoon Kim, M Saiful Bari, Thibault Févry, et al. Promptsource: An integrated development environment and repository for natural language prompts. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: System Demonstrations, pp. 93–104, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bubeck2023sparks",
+   "title": "Sparks of artificial general intelligence: Early experiments with gpt-4",
+   "title_norm": "sparks of artificial general intelligence early experiments with gpt 4",
+   "first_surname": "Bubeck",
+   "year": 2023,
+   "arxiv": [
+    "2303.12712"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Sébastien Bubeck, Varun Chandrasekaran, Ronen Eldan, Johannes Gehrke, Eric Horvitz, Ece Kamar, Peter Lee, Yin Tat Lee, Yuanzhi Li, Scott Lundberg, et al. Sparks of artificial general intelligence: Early experiments with gpt-4. arXiv preprint arXiv:2303.12712, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2023extending",
+   "title": "Extending context window of large language models via positional interpolation",
+   "title_norm": "extending context window of large language models via positional interpolation",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [
+    "2306.15595"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shouyuan Chen, Sherman Wong, Liangjian Chen, and Yuandong Tian. Extending context window of large language models via positional interpolation. arXiv preprint arXiv:2306.15595, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "vicuna2023",
+   "title": "Vicuna: An open-source chatbot impressing gpt-4 with 90%* chatgpt quality, March",
+   "title_norm": "vicuna an open source chatbot impressing gpt 4 with 90 chatgpt quality march",
+   "first_surname": "Chiang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://lmsys.org/blog/2023-03-30-vicuna/."
+   ],
+   "visible": "Wei-Lin Chiang, Zhuohan Li, Zi Lin, Ying Sheng, Zhanghao Wu, Hao Zhang, Lianmin Zheng, Siyuan Zhuang, Yonghao Zhuang, Joseph E. Gonzalez, Ion Stoica, and Eric P. Xing. Vicuna: An open-source chatbot impressing gpt-4 with 90%* chatgpt quality, March 2023. URL https://lmsys.org/blog/2023-03-30-vicuna/.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "devlin2018bert",
+   "title": "BERT: Pre-training of deep bidirectional transformers for language understanding",
+   "title_norm": "bert pre training of deep bidirectional transformers for language understanding",
+   "first_surname": "Devlin",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [
+    "10.18653/v1/N19-1423"
+   ],
+   "urls": [
+    "https://aclanthology.org/N19-1423."
+   ],
+   "visible": "Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. BERT: Pre-training of deep bidirectional transformers for language understanding. In Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers), pp. 4171–4186, Minneapolis, Minnesota, 2019. Association for Computational Linguistics. doi:10.18653/v1/N19-1423. URL https://aclanthology.org/N19-1423.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ding2023enhancing",
+   "title": "Enhancing chat language models by scaling high-quality instructional conversations",
+   "title_norm": "enhancing chat language models by scaling high quality instructional conversations",
+   "first_surname": "Ding",
+   "year": 2023,
+   "arxiv": [
+    "2305.14233"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ning Ding, Yulin Chen, Bokai Xu, Yujia Qin, Zhi Zheng, Shengding Hu, Zhiyuan Liu, Maosong Sun, and Bowen Zhou. Enhancing chat language models by scaling high-quality instructional conversations. arXiv preprint arXiv:2305.14233, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gao2023assistgpt",
+   "title": "Assistgpt: A general multi-modal assistant that can plan, execute, inspect, and learn",
+   "title_norm": "assistgpt a general multi modal assistant that can plan execute inspect and learn",
+   "first_surname": "Gao",
+   "year": 2023,
+   "arxiv": [
+    "2306.08640"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Difei Gao, Lei Ji, Luowei Zhou, Kevin Qinghong Lin, Joya Chen, Zihan Fan, and Mike Zheng Shou. Assistgpt: A general multi-modal assistant that can plan, execute, inspect, and learn. arXiv preprint arXiv:2306.08640, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gupta2023visual",
+   "title": "Visual programming: Compositional visual reasoning without training",
+   "title_norm": "visual programming compositional visual reasoning without training",
+   "first_surname": "Gupta",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Tanmay Gupta and Aniruddha Kembhavi. Visual programming: Compositional visual reasoning without training. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 14953–14962, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hao2023toolkengpt",
+   "title": "Toolkengpt: Augmenting frozen language models with massive tools via tool embeddings",
+   "title_norm": "toolkengpt augmenting frozen language models with massive tools via tool embeddings",
+   "first_surname": "Hao",
+   "year": 2023,
+   "arxiv": [
+    "2305.11554"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shibo Hao, Tianyang Liu, Zhen Wang, and Zhiting Hu. Toolkengpt: Augmenting frozen language models with massive tools via tool embeddings. arXiv preprint arXiv:2305.11554, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2022language",
+   "title": "Language models as zero-shot planners: Extracting actionable knowledge for embodied agents",
+   "title_norm": "language models as zero shot planners extracting actionable knowledge for embodied agents",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Wenlong Huang, Pieter Abbeel, Deepak Pathak, and Igor Mordatch. Language models as zero-shot planners: Extracting actionable knowledge for embodied agents. In Kamalika Chaudhuri, Stefanie Jegelka, Le Song, Csaba Szepesvári, Gang Niu, and Sivan Sabato (eds.), International Conference on Machine Learning, ICML 2022, 17-23 July 2022, Baltimore, Maryland, USA, volume 162 of Proceedings of Machine Learning Research, pp. 9118–9147. PMLR, 2022a.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2022inner",
+   "title": "Inner monologue: Embodied reasoning through planning with language models",
+   "title_norm": "inner monologue embodied reasoning through planning with language models",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [
+    "2207.05608"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wenlong Huang, Fei Xia, Ted Xiao, Harris Chan, Jacky Liang, Pete Florence, Andy Zeng, Jonathan Tompson, Igor Mordatch, Yevgen Chebotar, et al. Inner monologue: Embodied reasoning through planning with language models. ArXiv preprint, abs/2207.05608, 2022b.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "jarvelin2002cumulated",
+   "title": "Cumulated gain-based evaluation of ir techniques",
+   "title_norm": "cumulated gain based evaluation of ir techniques",
+   "first_surname": "Järvelin",
+   "year": 2002,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Kalervo Järvelin and Jaana Kekäläinen. Cumulated gain-based evaluation of ir techniques. ACM Transactions on Information Systems (TOIS), 20 (4): 422–446, 2002.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "jin2023genegpt",
+   "title": "Genegpt: Augmenting large language models with domain tools for improved access to biomedical information",
+   "title_norm": "genegpt augmenting large language models with domain tools for improved access to biomedical information",
+   "first_surname": "Jin",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Qiao Jin, Yifan Yang, Qingyu Chen, and Zhiyong Lu. Genegpt: Augmenting large language models with domain tools for improved access to biomedical information. ArXiv, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2023api",
+   "title": "Api-bank: A benchmark for tool-augmented llms",
+   "title_norm": "api bank a benchmark for tool augmented llms",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2304.08244"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Minghao Li, Feifan Song, Bowen Yu, Haiyang Yu, Zhoujun Li, Fei Huang, and Yongbin Li. Api-bank: A benchmark for tool-augmented llms. arXiv preprint arXiv:2304.08244, 2023a.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "alpaca_eval",
+   "title": "Alpacaeval: An automatic evaluator of instruction-following models",
+   "title_norm": "alpacaeval an automatic evaluator of instruction following models",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/tatsu-lab/alpaca_eval,"
+   ],
+   "visible": "Xuechen Li, Tianyi Zhang, Yann Dubois, Rohan Taori, Ishaan Gulrajani, Carlos Guestrin, Percy Liang, and Tatsunori B. Hashimoto. Alpacaeval: An automatic evaluator of instruction-following models. https://github.com/tatsu-lab/alpaca_eval, 2023b.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mishra2022cross",
+   "title": "Cross-task generalization via natural language crowdsourcing instructions",
+   "title_norm": "cross task generalization via natural language crowdsourcing instructions",
+   "first_surname": "Mishra",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Swaroop Mishra, Daniel Khashabi, Chitta Baral, and Hannaneh Hajishirzi. Cross-task generalization via natural language crowdsourcing instructions. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pp. 3470–3487, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "nakano2021webgpt",
+   "title": "Webgpt: Browser-assisted question-answering with human feedback",
+   "title_norm": "webgpt browser assisted question answering with human feedback",
+   "first_surname": "Nakano",
+   "year": 2021,
+   "arxiv": [
+    "2112.09332"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Reiichiro Nakano, Jacob Hilton, Suchir Balaji, Jeff Wu, Long Ouyang, Christina Kim, Christopher Hesse, Shantanu Jain, Vineet Kosaraju, William Saunders, et al. Webgpt: Browser-assisted question-answering with human feedback. ArXiv preprint, abs/2112.09332, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "openaichatgptblog",
+   "title": "OpenAI: Introducing ChatGPT",
+   "title_norm": "openai introducing chatgpt",
+   "first_surname": "OpenAI",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://openai.com/blog/chatgpt."
+   ],
+   "visible": "OpenAI. OpenAI: Introducing ChatGPT, 2022. URL https://openai.com/blog/chatgpt.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "openai2023gpt4",
+   "title": "Gpt-4 technical report",
+   "title_norm": "gpt 4 technical report",
+   "first_surname": "OpenAI",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "OpenAI. Gpt-4 technical report, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "patil2023gorilla",
+   "title": "Gorilla: Large language model connected with massive apis",
+   "title_norm": "gorilla large language model connected with massive apis",
+   "first_surname": "Patil",
+   "year": 2023,
+   "arxiv": [
+    "2305.15334"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shishir G Patil, Tianjun Zhang, Xin Wang, and Joseph E Gonzalez. Gorilla: Large language model connected with massive apis. arXiv preprint arXiv:2305.15334, 2023.",
+   "gt_cites": 8,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "penedo2023refinedweb",
+   "title": "The refinedweb dataset for falcon llm: outperforming curated corpora with web data, and web data only",
+   "title_norm": "the refinedweb dataset for falcon llm outperforming curated corpora with web data and web data only",
+   "first_surname": "Penedo",
+   "year": 2023,
+   "arxiv": [
+    "2306.01116"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Guilherme Penedo, Quentin Malartic, Daniel Hesslow, Ruxandra Cojocaru, Alessandro Cappelli, Hamza Alobeidli, Baptiste Pannier, Ebtesam Almazrouei, and Julien Launay. The refinedweb dataset for falcon llm: outperforming curated corpora with web data, and web data only. arXiv preprint arXiv:2306.01116, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "qian2023creator",
+   "title": "Creator: Disentangling abstract and concrete reasonings of large language models through tool creation",
+   "title_norm": "creator disentangling abstract and concrete reasonings of large language models through tool creation",
+   "first_surname": "Qian",
+   "year": 2023,
+   "arxiv": [
+    "2305.14318"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Cheng Qian, Chi Han, Yi R Fung, Yujia Qin, Zhiyuan Liu, and Heng Ji. Creator: Disentangling abstract and concrete reasonings of large language models through tool creation. arXiv preprint arXiv:2305.14318, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "qin2023webcpm",
+   "title": "Webcpm: Interactive web search for chinese long-form question answering",
+   "title_norm": "webcpm interactive web search for chinese long form question answering",
+   "first_surname": "Qin",
+   "year": 2023,
+   "arxiv": [
+    "2305.06849"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yujia Qin, Zihan Cai, Dian Jin, Lan Yan, Shihao Liang, Kunlun Zhu, Yankai Lin, Xu Han, Ning Ding, Huadong Wang, et al. Webcpm: Interactive web search for chinese long-form question answering. arXiv preprint arXiv:2305.06849, 2023a.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "qin2023tool",
+   "title": "Tool learning with foundation models",
+   "title_norm": "tool learning with foundation models",
+   "first_surname": "Qin",
+   "year": 2023,
+   "arxiv": [
+    "2304.08354"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yujia Qin, Shengding Hu, Yankai Lin, Weize Chen, Ning Ding, Ganqu Cui, Zheni Zeng, Yufei Huang, Chaojun Xiao, Chi Han, et al. Tool learning with foundation models. arXiv preprint arXiv:2304.08354, 2023b.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "reimers2019sentence",
+   "title": "Sentence-bert: Sentence embeddings using siamese bert-networks",
+   "title_norm": "sentence bert sentence embeddings using siamese bert networks",
+   "first_surname": "Reimers",
+   "year": 2019,
+   "arxiv": [
+    "1908.10084"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Nils Reimers and Iryna Gurevych. Sentence-bert: Sentence embeddings using siamese bert-networks. arXiv preprint arXiv:1908.10084, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "robertson2009probabilistic",
+   "title": "The probabilistic relevance framework: Bm25 and beyond",
+   "title_norm": "the probabilistic relevance framework bm25 and beyond",
+   "first_surname": "Robertson",
+   "year": 2009,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Stephen Robertson, Hugo Zaragoza, et al. The probabilistic relevance framework: Bm25 and beyond. Foundations and Trends in Information Retrieval, 3 (4): 333–389, 2009.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "schick2023toolformer",
+   "title": "Toolformer: Language models can teach themselves to use tools",
+   "title_norm": "toolformer language models can teach themselves to use tools",
+   "first_surname": "Schick",
+   "year": 2023,
+   "arxiv": [
+    "2302.04761"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, Roberta Raileanu, Maria Lomeli, Luke Zettlemoyer, Nicola Cancedda, and Thomas Scialom. Toolformer: Language models can teach themselves to use tools. ArXiv preprint, abs/2302.04761, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shen2023hugginggpt",
+   "title": "Hugginggpt: Solving ai tasks with chatgpt and its friends in huggingface",
+   "title_norm": "hugginggpt solving ai tasks with chatgpt and its friends in huggingface",
+   "first_surname": "Shen",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yongliang Shen, Kaitao Song, Xu Tan, Dongsheng Li, Weiming Lu, and Yueting Zhuang. Hugginggpt: Solving ai tasks with chatgpt and its friends in huggingface, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shinn2023reflexion",
+   "title": "Reflexion: Language agents with verbal reinforcement learning",
+   "title_norm": "reflexion language agents with verbal reinforcement learning",
+   "first_surname": "Shinn",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Noah Shinn, Federico Cassano, Beck Labash, Ashwin Gopinath, Karthik Narasimhan, and Shunyu Yao. Reflexion: Language agents with verbal reinforcement learning, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "song2023restgpt",
+   "title": "Restgpt: Connecting large language models with real-world applications via restful apis",
+   "title_norm": "restgpt connecting large language models with real world applications via restful apis",
+   "first_surname": "Song",
+   "year": 2023,
+   "arxiv": [
+    "2306.06624"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yifan Song, Weimin Xiong, Dawei Zhu, Cheng Li, Ke Wang, Ye Tian, and Sujian Li. Restgpt: Connecting large language models with real-world applications via restful apis. arXiv preprint arXiv:2306.06624, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "tang2023toolalpaca",
+   "title": "Toolalpaca: Generalized tool learning for language models with 3000 simulated cases",
+   "title_norm": "toolalpaca generalized tool learning for language models with 3000 simulated cases",
+   "first_surname": "Tang",
+   "year": 2023,
+   "arxiv": [
+    "2306.05301"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Qiaoyu Tang, Ziliang Deng, Hongyu Lin, Xianpei Han, Qiao Liang, and Le Sun. Toolalpaca: Generalized tool learning for language models with 3000 simulated cases. arXiv preprint arXiv:2306.05301, 2023.",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "alpaca",
+   "title": "Stanford alpaca: An instruction-following llama model",
+   "title_norm": "stanford alpaca an instruction following llama model",
+   "first_surname": "Taori",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/tatsu-lab/stanford_alpaca,"
+   ],
+   "visible": "Rohan Taori, Ishaan Gulrajani, Tianyi Zhang, Yann Dubois, Xuechen Li, Carlos Guestrin, Percy Liang, and Tatsunori B. Hashimoto. Stanford alpaca: An instruction-following llama model. https://github.com/tatsu-lab/stanford_alpaca, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "touvron2023llama",
+   "title": "Llama: Open and efficient foundation language models",
+   "title_norm": "llama open and efficient foundation language models",
+   "first_surname": "Touvron",
+   "year": 2023,
+   "arxiv": [
+    "2302.13971"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, Aurelien Rodriguez, Armand Joulin, Edouard Grave, and Guillaume Lample. Llama: Open and efficient foundation language models. arXiv preprint arXiv:2302.13971, 2023a.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "touvron2023llama2",
+   "title": "Llama 2: Open foundation and fine-tuned chat models",
+   "title_norm": "llama 2 open foundation and fine tuned chat models",
+   "first_surname": "Touvron",
+   "year": 2023,
+   "arxiv": [
+    "2307.09288"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hugo Touvron, Louis Martin, Kevin Stone, Peter Albert, Amjad Almahairi, Yasmine Babaei, Nikolay Bashlykov, Soumya Batra, Prajjwal Bhargava, Shruti Bhosale, et al. Llama 2: Open foundation and fine-tuned chat models. arXiv preprint arXiv:2307.09288, 2023b.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "vemprala2023chatgpt",
+   "title": "Chatgpt for robotics: Design principles and model abilities",
+   "title_norm": "chatgpt for robotics design principles and model abilities",
+   "first_surname": "Vemprala",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Sai Vemprala, Rogerio Bonatti, Arthur Bucker, and Ashish Kapoor. Chatgpt for robotics: Design principles and model abilities. Technical Report MSR-TR-2023-8, Microsoft, February 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2022self",
+   "title": "Self-instruct: Aligning language model with self generated instructions",
+   "title_norm": "self instruct aligning language model with self generated instructions",
+   "first_surname": "Wang",
+   "year": 2022,
+   "arxiv": [
+    "2212.10560"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A Smith, Daniel Khashabi, and Hannaneh Hajishirzi. Self-instruct: Aligning language model with self generated instructions. arXiv preprint arXiv:2212.10560, 2022.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei2021finetuned",
+   "title": "Finetuned language models are zero-shot learners",
+   "title_norm": "finetuned language models are zero shot learners",
+   "first_surname": "Wei",
+   "year": 2021,
+   "arxiv": [
+    "2109.01652"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jason Wei, Maarten Bosma, Vincent Y Zhao, Kelvin Guu, Adams Wei Yu, Brian Lester, Nan Du, Andrew M Dai, and Quoc V Le. Finetuned language models are zero-shot learners. arXiv preprint arXiv:2109.01652, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei2023chainofthought",
+   "title": "Chain-of-thought prompting elicits reasoning in large language models",
+   "title_norm": "chain of thought prompting elicits reasoning in large language models",
+   "first_surname": "Wei",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, and Denny Zhou. Chain-of-thought prompting elicits reasoning in large language models, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wu2023visual",
+   "title": "Visual chatgpt: Talking, drawing and editing with visual foundation models",
+   "title_norm": "visual chatgpt talking drawing and editing with visual foundation models",
+   "first_surname": "Wu",
+   "year": 2023,
+   "arxiv": [
+    "2303.04671"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chenfei Wu, Shengming Yin, Weizhen Qi, Xiaodong Wang, Zecheng Tang, and Nan Duan. Visual chatgpt: Talking, drawing and editing with visual foundation models. ArXiv preprint, abs/2303.04671, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "xu2023wizardlm",
+   "title": "Wizardlm: Empowering large language models to follow complex instructions",
+   "title_norm": "wizardlm empowering large language models to follow complex instructions",
+   "first_surname": "Xu",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Can Xu, Qingfeng Sun, Kai Zheng, Xiubo Geng, Pu Zhao, Jiazhan Feng, Chongyang Tao, and Daxin Jiang. Wizardlm: Empowering large language models to follow complex instructions, 2023a.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "xu2023tool",
+   "title": "On the tool manipulation capability of open-source large language models",
+   "title_norm": "on the tool manipulation capability of open source large language models",
+   "first_surname": "Xu",
+   "year": 2023,
+   "arxiv": [
+    "2305.16504"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Qiantong Xu, Fenglu Hong, Bo Li, Changran Hu, Zhengyu Chen, and Jian Zhang. On the tool manipulation capability of open-source large language models. arXiv preprint arXiv:2305.16504, 2023b.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yang2023chatgpt",
+   "title": "Chatgpt is not enough: Enhancing large language models with knowledge graphs for fact-aware language modeling",
+   "title_norm": "chatgpt is not enough enhancing large language models with knowledge graphs for fact aware language modeling",
+   "first_surname": "Yang",
+   "year": 2023,
+   "arxiv": [
+    "2306.11489"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Linyao Yang, Hongyang Chen, Zhao Li, Xiao Ding, and Xindong Wu. Chatgpt is not enough: Enhancing large language models with knowledge graphs for fact-aware language modeling. arXiv preprint arXiv:2306.11489, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2022react",
+   "title": "React: Synergizing reasoning and acting in language models",
+   "title_norm": "react synergizing reasoning and acting in language models",
+   "first_surname": "Yao",
+   "year": 2022,
+   "arxiv": [
+    "2210.03629"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao. React: Synergizing reasoning and acting in language models. ArXiv preprint, abs/2210.03629, 2022.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2023tree",
+   "title": "Tree of thoughts: Deliberate problem solving with large language models",
+   "title_norm": "tree of thoughts deliberate problem solving with large language models",
+   "first_surname": "Yao",
+   "year": 2023,
+   "arxiv": [
+    "2305.10601"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Thomas L Griffiths, Yuan Cao, and Karthik Narasimhan. Tree of thoughts: Deliberate problem solving with large language models. arXiv preprint arXiv:2305.10601, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ye2023large",
+   "title": "Large language model as autonomous decision maker",
+   "title_norm": "large language model as autonomous decision maker",
+   "first_surname": "Ye",
+   "year": 2023,
+   "arxiv": [
+    "2308.12519"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yining Ye, Xin Cong, Yujia Qin, Yankai Lin, Zhiyuan Liu, and Maosong Sun. Large language model as autonomous decision maker. arXiv preprint arXiv:2308.12519, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhuang2023toolqa",
+   "title": "Toolqa: A dataset for llm question answering with external tools",
+   "title_norm": "toolqa a dataset for llm question answering with external tools",
+   "first_surname": "Zhuang",
+   "year": 2023,
+   "arxiv": [
+    "2306.13304"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yuchen Zhuang, Yue Yu, Kuan Wang, Haotian Sun, and Chao Zhang. Toolqa: A dataset for llm question answering with external tools. arXiv preprint arXiv:2306.13304, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  }
+ ]
+}

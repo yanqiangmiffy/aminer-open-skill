@@ -1,0 +1,38 @@
+{
+ "gt": 77,
+ "extracted": 138,
+ "titled_gt": 77,
+ "seg_recall": 0.974,
+ "seg_precision": 0.5435,
+ "merged": 2,
+ "missed": 0,
+ "spurious": 62,
+ "year_acc": 1.0,
+ "arxiv": {
+  "tp": 8,
+  "fp": 0,
+  "fn": 0
+ },
+ "doi": {
+  "tp": 1,
+  "fp": 0,
+  "fn": 0
+ },
+ "cite_link_recall": 0.7467,
+ "reported_uncited": 82,
+ "reported_dangling": 0,
+ "citation_style": "author-year",
+ "citing_sentences": 41,
+ "missed_titles": [],
+ "spurious_raw": [
+  "J. Schmidhuber. A self-referential weight matrix. In Proceedings of the International Conference on ",
+  "One limitation of the MetaGPT version in the main text of this paper is that each software project i",
+  "This is somewhat related to the idea of recursive self-improvement, first informally proposed in 196",
+  "More recent, somewhat related work leverages the reasoning ability of Large Language Models (LLMs) a",
+  "In our present work, we also explore a self-referential mechanism that recursively modifies the cons",
+  "One current limitation is that these summary-based optimizations only modify constraints in the spec"
+ ],
+ "merged_examples": [
+  "Jürgen Schmidhuber. A ‘self-referential’weight matrix. In ICANN’93: Proceedings of the International Conference on Artificial Neural Network"
+ ]
+}

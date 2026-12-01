@@ -1,0 +1,688 @@
+{
+ "id": "2308.08155",
+ "n": 47,
+ "nocite_all": false,
+ "entries": [
+  {
+   "key": "adlakha2023evaluating",
+   "title": "Evaluating correctness and faithfulness of instruction-following models for question answering",
+   "title_norm": "evaluating correctness and faithfulness of instruction following models for question answering",
+   "first_surname": "Adlakha",
+   "year": 2023,
+   "arxiv": [
+    "2307.16877"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Vaibhav Adlakha, Parishad BehnamGhader, Xing Han Lu, Nicholas Meade, and Siva Reddy. Evaluating correctness and faithfulness of instruction-following models for question answering. arXiv preprint arXiv:2307.16877, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "amershi-chi19",
+   "title": "Guidelines for human-ai interaction",
+   "title_norm": "guidelines for human ai interaction",
+   "first_surname": "Amershi",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Saleema Amershi, Dan Weld, Mihaela Vorvoreanu, Adam Fourney, Besmira Nushi, Penny Collisson, Jina Suh, Shamsi Iqbal, Paul N Bennett, Kori Inkpen, et al. Guidelines for human-ai interaction. In Proceedings of the 2019 chi conference on human factors in computing systems, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "amodei-arxiv2016",
+   "title": "Concrete problems in ai safety",
+   "title_norm": "concrete problems in ai safety",
+   "first_surname": "Amodei",
+   "year": 2016,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Dario Amodei, Chris Olah, Jacob Steinhardt, Paul Christiano, John Schulman, and Dan Mané. Concrete problems in ai safety, 2016.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "autogpt",
+   "title": "Documentation | auto-gpt",
+   "title_norm": "documentation auto gpt",
+   "first_surname": "AutoGPT",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://docs.agpt.co/,"
+   ],
+   "visible": "AutoGPT. Documentation | auto-gpt. https://docs.agpt.co/, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "babyagi",
+   "title": "Github | babyagi",
+   "title_norm": "github babyagi",
+   "first_surname": "BabyAGI",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/yoheinakajima/babyagi,"
+   ],
+   "visible": "BabyAGI. Github | babyagi. https://github.com/yoheinakajima/babyagi, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Cai2019HelloAU",
+   "title": "\"hello ai\": Uncovering the onboarding needs of medical practitioners for human-ai collaborative decision-making",
+   "title_norm": "hello ai uncovering the onboarding needs of medical practitioners for human ai collaborative decision making",
+   "first_surname": "Cai",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Carrie J. Cai, Samantha Winter, David F. Steiner, Lauren Wilcox, and Michael Terry. \"hello ai\": Uncovering the onboarding needs of medical practitioners for human-ai collaborative decision-making. Proceedings of the ACM on Human-Computer Interaction, 2019.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "cai2023large",
+   "title": "Large language models as tool makers",
+   "title_norm": "large language models as tool makers",
+   "first_surname": "Cai",
+   "year": 2023,
+   "arxiv": [
+    "2305.17126"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Tianle Cai, Xuezhi Wang, Tengyu Ma, Xinyun Chen, and Denny Zhou. Large language models as tool makers. arXiv preprint arXiv:2305.17126, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chromadb",
+   "title": "Chromadb",
+   "title_norm": "chromadb",
+   "first_surname": "Chroma",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/chroma-core/chroma,"
+   ],
+   "visible": "Chroma. Chromadb. https://github.com/chroma-core/chroma, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dibia-2023-lida",
+   "title": "LIDA: A tool for automatic generation of grammar-agnostic visualizations and infographics using large language models",
+   "title_norm": "lida a tool for automatic generation of grammar agnostic visualizations and infographics using large language models",
+   "first_surname": "Dibia",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Victor Dibia. LIDA: A tool for automatic generation of grammar-agnostic visualizations and infographics using large language models. In Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 3: System Demonstrations), Toronto, Canada, July 2023. Association for Computational Linguistics.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dong2023self",
+   "title": "Self-collaboration code generation via chatgpt",
+   "title_norm": "self collaboration code generation via chatgpt",
+   "first_surname": "Dong",
+   "year": 2023,
+   "arxiv": [
+    "2304.07590"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yihong Dong, Xue Jiang, Zhi Jin, and Ge Li. Self-collaboration code generation via chatgpt. arXiv preprint arXiv:2304.07590, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "du2023improving",
+   "title": "Improving factuality and reasoning in language models through multiagent debate",
+   "title_norm": "improving factuality and reasoning in language models through multiagent debate",
+   "first_surname": "Du",
+   "year": 2023,
+   "arxiv": [
+    "2305.14325"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yilun Du, Shuang Li, Antonio Torralba, Joshua B Tenenbaum, and Igor Mordatch. Improving factuality and reasoning in language models through multiagent debate. arXiv preprint arXiv:2305.14325, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "funccall",
+   "title": "Function calling and other api updates",
+   "title_norm": "function calling and other api updates",
+   "first_surname": "Eleti",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://openai.com/blog/function-calling-and-other-api-updates,"
+   ],
+   "visible": "Atty Eleti, Jeff Harris, and Logan Kilpatrick. Function calling and other api updates. https://openai.com/blog/function-calling-and-other-api-updates, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "guidance",
+   "title": "Guidance",
+   "title_norm": "guidance",
+   "first_surname": "Guidance",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/guidance-ai/guidance,"
+   ],
+   "visible": "Guidance. Guidance. https://github.com/guidance-ai/guidance, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hendrycks2021measuring",
+   "title": "Measuring mathematical problem solving with the math dataset",
+   "title_norm": "measuring mathematical problem solving with the math dataset",
+   "first_surname": "Hendrycks",
+   "year": 2021,
+   "arxiv": [
+    "2103.03874"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Dan Hendrycks, Collin Burns, Saurav Kadavath, Akul Arora, Steven Basart, Eric Tang, Dawn Song, and Jacob Steinhardt. Measuring mathematical problem solving with the math dataset. arXiv preprint arXiv:2103.03874, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hong2023metagpt",
+   "title": "Metagpt: Meta programming for multi-agent collaborative framework",
+   "title_norm": "metagpt meta programming for multi agent collaborative framework",
+   "first_surname": "Hong",
+   "year": 2023,
+   "arxiv": [
+    "2308.00352"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Sirui Hong, Xiawu Zheng, Jonathan Chen, Yuheng Cheng, Ceyao Zhang, Zili Wang, Steven Ka Shing Yau, Zijuan Lin, Liyang Zhou, Chenyu Ran, et al. Metagpt: Meta programming for multi-agent collaborative framework. arXiv preprint arXiv:2308.00352, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "horvitz-chi99",
+   "title": "Principles of mixed-initiative user interfaces",
+   "title_norm": "principles of mixed initiative user interfaces",
+   "first_surname": "Horvitz",
+   "year": 1999,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Eric Horvitz. Principles of mixed-initiative user interfaces. In Proceedings of the SIGCHI conference on Human Factors in Computing Systems, 1999.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "transformersagent",
+   "title": "Transformers agent",
+   "title_norm": "transformers agent",
+   "first_surname": "HuggingFace",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://huggingface.co/docs/transformers/transformers_agents,"
+   ],
+   "visible": "HuggingFace. Transformers agent. https://huggingface.co/docs/transformers/transformers_agents, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kim2023language",
+   "title": "Language models can solve computer tasks",
+   "title_norm": "language models can solve computer tasks",
+   "first_surname": "Kim",
+   "year": 2023,
+   "arxiv": [
+    "2303.17491"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Geunwoo Kim, Pierre Baldi, and Stephen McAleer. Language models can solve computer tasks. arXiv preprint arXiv:2303.17491, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kwiatkowski2019natural",
+   "title": "Natural questions: a benchmark for question answering research",
+   "title_norm": "natural questions a benchmark for question answering research",
+   "first_surname": "Kwiatkowski",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Tom Kwiatkowski, Jennimaria Palomaki, Olivia Redfield, Michael Collins, Ankur Parikh, Chris Alberti, Danielle Epstein, Illia Polosukhin, Jacob Devlin, Kenton Lee, et al. Natural questions: a benchmark for question answering research. Transactions of the Association for Computational Linguistics, 2019.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "langchain",
+   "title": "Introduction | langchain",
+   "title_norm": "introduction langchain",
+   "first_surname": "LangChain",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://python.langchain.com/en/latest/index.html,"
+   ],
+   "visible": "LangChain. Introduction | langchain. https://python.langchain.com/en/latest/index.html, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lewis2017deal",
+   "title": "Deal or no deal? end-to-end learning for negotiation dialogues",
+   "title_norm": "deal or no deal end to end learning for negotiation dialogues",
+   "first_surname": "Lewis",
+   "year": 2017,
+   "arxiv": [
+    "1706.05125"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Mike Lewis, Denis Yarats, Yann N Dauphin, Devi Parikh, and Dhruv Batra. Deal or no deal? end-to-end learning for negotiation dialogues. arXiv preprint arXiv:1706.05125, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lewis2020retrieval",
+   "title": "Retrieval-augmented generation for knowledge-intensive nlp tasks",
+   "title_norm": "retrieval augmented generation for knowledge intensive nlp tasks",
+   "first_surname": "Lewis",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Küttler, Mike Lewis, Wen-tau Yih, Tim Rocktäschel, et al. Retrieval-augmented generation for knowledge-intensive nlp tasks. Advances in Neural Information Processing Systems, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2023large",
+   "title": "Large language models for supply chain optimization",
+   "title_norm": "large language models for supply chain optimization",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2307.03875"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Beibin Li, Konstantina Mellou, Bo Zhang, Jeevan Pathuri, and Ishai Menache. Large language models for supply chain optimization. arXiv preprint arXiv:2307.03875, 2023a.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2023camel",
+   "title": "Camel: Communicative agents for \"mind\" exploration of large scale language model society",
+   "title_norm": "camel communicative agents for mind exploration of large scale language model society",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Guohao Li, Hasan Abed Al Kader Hammoud, Hani Itani, Dmitrii Khizbullin, and Bernard Ghanem. Camel: Communicative agents for \"mind\" exploration of large scale language model society, 2023b.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liang-arxiv2023",
+   "title": "Encouraging divergent thinking in large language models through multi-agent debate",
+   "title_norm": "encouraging divergent thinking in large language models through multi agent debate",
+   "first_surname": "Liang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Tian Liang, Zhiwei He, Wenxiang Jiao, Xing Wang, Yan Wang, Rui Wang, Yujiu Yang, Zhaopeng Tu, and Shuming Shi. Encouraging divergent thinking in large language models through multi-agent debate, 2023.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu2018reinforcement",
+   "title": "Reinforcement learning on web interfaces using workflow-guided exploration",
+   "title_norm": "reinforcement learning on web interfaces using workflow guided exploration",
+   "first_surname": "Liu",
+   "year": 2018,
+   "arxiv": [
+    "1802.08802"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Evan Zheran Liu, Kelvin Guu, Panupong Pasupat, Tianlin Shi, and Percy Liang. Reinforcement learning on web interfaces using workflow-guided exploration. arXiv preprint arXiv:1802.08802, 2018.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Liu_LlamaIndex_2022",
+   "title": "LlamaIndex, November",
+   "title_norm": "llamaindex november",
+   "first_surname": "Liu",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/jerryjliu/llama_index."
+   ],
+   "visible": "Jerry Liu. LlamaIndex, November 2022. URL https://github.com/jerryjliu/llama_index.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mnih2013playing",
+   "title": "Playing atari with deep reinforcement learning",
+   "title_norm": "playing atari with deep reinforcement learning",
+   "first_surname": "Mnih",
+   "year": 2013,
+   "arxiv": [
+    "1312.5602"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. Playing atari with deep reinforcement learning. arXiv preprint arXiv:1312.5602, 2013.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "navigli2023biases",
+   "title": "Biases in large language models: Origins, inventory and discussion",
+   "title_norm": "biases in large language models origins inventory and discussion",
+   "first_surname": "Navigli",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Roberto Navigli, Simone Conia, and Björn Ross. Biases in large language models: Origins, inventory and discussion. ACM Journal of Data and Information Quality, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gptPlugin",
+   "title": "ChatGPT plugins",
+   "title_norm": "chatgpt plugins",
+   "first_surname": "OpenAI",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://openai.com/blog/chatgpt-plugins,"
+   ],
+   "visible": "OpenAI. ChatGPT plugins. https://openai.com/blog/chatgpt-plugins, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "park2023generative",
+   "title": "Generative agents: Interactive simulacra of human behavior",
+   "title_norm": "generative agents interactive simulacra of human behavior",
+   "first_surname": "Park",
+   "year": 2023,
+   "arxiv": [
+    "2304.03442"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Joon Sung Park, Joseph C O'Brien, Carrie J Cai, Meredith Ringel Morris, Percy Liang, and Michael S Bernstein. Generative agents: Interactive simulacra of human behavior. arXiv preprint arXiv:2304.03442, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "parvez2021retrieval",
+   "title": "Retrieval augmented code generation and summarization",
+   "title_norm": "retrieval augmented code generation and summarization",
+   "first_surname": "Parvez",
+   "year": 2021,
+   "arxiv": [
+    "2108.11601"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Md Rizwan Parvez, Wasi Uddin Ahmad, Saikat Chakraborty, Baishakhi Ray, and Kai-Wei Chang. Retrieval augmented code generation and summarization. arXiv preprint arXiv:2108.11601, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "patil2023gorilla",
+   "title": "Gorilla: Large language model connected with massive apis",
+   "title_norm": "gorilla large language model connected with massive apis",
+   "first_surname": "Patil",
+   "year": 2023,
+   "arxiv": [
+    "2305.15334"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shishir G. Patil, Tianjun Zhang, Xin Wang, and Joseph E. Gonzalez. Gorilla: Large language model connected with massive apis. arXiv preprint arXiv:2305.15334, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "reimers-2019-sentence-bert",
+   "title": "Sentence-bert: Sentence embeddings using siamese bert-networks",
+   "title_norm": "sentence bert sentence embeddings using siamese bert networks",
+   "first_surname": "Reimers",
+   "year": 2019,
+   "arxiv": [
+    "1908.10084"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/1908.10084."
+   ],
+   "visible": "Nils Reimers and Iryna Gurevych. Sentence-bert: Sentence embeddings using siamese bert-networks. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing. Association for Computational Linguistics, 11 2019. URL https://arxiv.org/abs/1908.10084.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "sk",
+   "title": "Semantic kernel",
+   "title_norm": "semantic kernel",
+   "first_surname": "Semantic-Kernel",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/microsoft/semantic-kernel,"
+   ],
+   "visible": "Semantic-Kernel. Semantic kernel. https://github.com/microsoft/semantic-kernel, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shen2021igibson",
+   "title": "igibson 1.0: A simulation environment for interactive tasks in large realistic scenes",
+   "title_norm": "igibson 1 0 a simulation environment for interactive tasks in large realistic scenes",
+   "first_surname": "Shen",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Bokui Shen, Fei Xia, Chengshu Li, Roberto Martín-Martín, Linxi Fan, Guanzhi Wang, Claudia Pérez-D’Arpino, Shyamal Buch, Sanjana Srivastava, Lyne Tchapmi, et al. igibson 1.0: A simulation environment for interactive tasks in large realistic scenes. In 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). IEEE, 2021.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shi2017world",
+   "title": "World of bits: An open-domain platform for web-based agents",
+   "title_norm": "world of bits an open domain platform for web based agents",
+   "first_surname": "Shi",
+   "year": 2017,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Tianlin Shi, Andrej Karpathy, Linxi Fan, Jonathan Hernandez, and Percy Liang. World of bits: An open-domain platform for web-based agents. In International Conference on Machine Learning. PMLR, 2017.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ALFWorld20",
+   "title": "ALFWorld: Aligning Text and Embodied Environments for Interactive Learning",
+   "title_norm": "alfworld aligning text and embodied environments for interactive learning",
+   "first_surname": "Shridhar",
+   "year": 2021,
+   "arxiv": [
+    "2010.03768"
+   ],
+   "doi": [],
+   "urls": [
+    "https://arxiv.org/abs/2010.03768."
+   ],
+   "visible": "Mohit Shridhar, Xingdi Yuan, Marc-Alexandre Côté, Yonatan Bisk, Adam Trischler, and Matthew Hausknecht. ALFWorld: Aligning Text and Embodied Environments for Interactive Learning. In Proceedings of the International Conference on Learning Representations (ICLR), 2021. URL https://arxiv.org/abs/2010.03768.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "vinyals2017starcraft",
+   "title": "Starcraft ii: A new challenge for reinforcement learning",
+   "title_norm": "starcraft ii a new challenge for reinforcement learning",
+   "first_surname": "Vinyals",
+   "year": 2017,
+   "arxiv": [
+    "1708.04782"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Oriol Vinyals, Timo Ewalds, Sergey Bartunov, Petko Georgiev, Alexander Sasha Vezhnevets, Michelle Yeo, Alireza Makhzani, Heinrich Küttler, John Agapiou, Julian Schrittwieser, et al. Starcraft ii: A new challenge for reinforcement learning. arXiv preprint arXiv:1708.04782, 2017.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2021flaml",
+   "title": "Flaml: A fast and lightweight automl library",
+   "title_norm": "flaml a fast and lightweight automl library",
+   "first_surname": "Wang",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Chi Wang, Qingyun Wu, Markus Weimer, and Erkang Zhu. Flaml: A fast and lightweight automl library. Proceedings of Machine Learning and Systems, 2021.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023voyager",
+   "title": "Voyager: An open-ended embodied agent with large language models",
+   "title_norm": "voyager an open ended embodied agent with large language models",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2305.16291"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi Fan, and Anima Anandkumar. Voyager: An open-ended embodied agent with large language models. arXiv preprint arXiv:2305.16291, 2023a.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023survey",
+   "title": "A survey on large language model based autonomous agents",
+   "title_norm": "a survey on large language model based autonomous agents",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2308.11432"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, Jingsen Zhang, Zhiyuan Chen, Jiakai Tang, Xu Chen, Yankai Lin, et al. A survey on large language model based autonomous agents. arXiv preprint arXiv:2308.11432, 2023b.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "weld-aaai94",
+   "title": "The first law of robotics (a call to arms)",
+   "title_norm": "the first law of robotics a call to arms",
+   "first_surname": "Weld",
+   "year": 1994,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Daniel S. Weld and Oren Etzioni. The first law of robotics (a call to arms). In AAAI Conference on Artificial Intelligence, 1994.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "langchainproblem",
+   "title": "Langchain problem",
+   "title_norm": "langchain problem",
+   "first_surname": "Woolf",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://minimaxir.com/2023/07/langchain-problem/,"
+   ],
+   "visible": "Max Woolf. Langchain problem. https://minimaxir.com/2023/07/langchain-problem/, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wu2023empirical",
+   "title": "An empirical study on challenging math problem solving with gpt-4",
+   "title_norm": "an empirical study on challenging math problem solving with gpt 4",
+   "first_surname": "Wu",
+   "year": 2023,
+   "arxiv": [
+    "2306.01337"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yiran Wu, Feiran Jia, Shaokun Zhang, Qingyun Wu, Hangyu Li, Erkang Zhu, Yue Wang, Yin Tat Lee, Richard Peng, and Chi Wang. An empirical study on challenging math problem solving with gpt-4. arXiv preprint arXiv:2306.01337, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "xi2023rise",
+   "title": "The rise and potential of large language model based agents: A survey",
+   "title_norm": "the rise and potential of large language model based agents a survey",
+   "first_surname": "Xi",
+   "year": 2023,
+   "arxiv": [
+    "2309.07864"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhiheng Xi, Wenxiang Chen, Xin Guo, Wei He, Yiwen Ding, Boyang Hong, Ming Zhang, Junzhe Wang, Senjie Jin, Enyu Zhou, et al. The rise and potential of large language model based agents: A survey. arXiv preprint arXiv:2309.07864, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2022react",
+   "title": "React: Synergizing reasoning and acting in language models",
+   "title_norm": "react synergizing reasoning and acting in language models",
+   "first_surname": "Yao",
+   "year": 2022,
+   "arxiv": [
+    "2210.03629"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao. React: Synergizing reasoning and acting in language models. arXiv preprint arXiv:2210.03629, 2022.",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  }
+ ]
+}

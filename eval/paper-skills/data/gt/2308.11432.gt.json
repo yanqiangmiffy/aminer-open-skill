@@ -1,0 +1,2670 @@
+{
+ "id": "2308.11432",
+ "n": 185,
+ "nocite_all": false,
+ "entries": [
+  {
+   "key": "mnih2015human",
+   "title": "Human-level control through deep reinforcement learning",
+   "title_norm": "human level control through deep reinforcement learning",
+   "first_surname": "Mnih",
+   "year": 2015,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Mnih V, Kavukcuoglu K, Silver D, Rusu A A, Veness J, Bellemare M G, Graves A, Riedmiller M, Fidjeland A K, Ostrovski G, others . Human-level control through deep reinforcement learning. nature, 2015, 518(7540): 529–533",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lillicrap2015continuous",
+   "title": "Continuous control with deep reinforcement learning",
+   "title_norm": "continuous control with deep reinforcement learning",
+   "first_surname": "Lillicrap",
+   "year": 2015,
+   "arxiv": [
+    "1509.02971"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Lillicrap T P, Hunt J J, Pritzel A, Heess N, Erez T, Tassa Y, Silver D, Wierstra D. Continuous control with deep reinforcement learning. arXiv preprint arXiv:1509.02971, 2015",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "schulman2017proximal",
+   "title": "Proximal policy optimization algorithms",
+   "title_norm": "proximal policy optimization algorithms",
+   "first_surname": "Schulman",
+   "year": 2017,
+   "arxiv": [
+    "1707.06347"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Schulman J, Wolski F, Dhariwal P, Radford A, Klimov O. Proximal policy optimization algorithms. arXiv preprint arXiv:1707.06347, 2017",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "haarnoja2018soft",
+   "title": "Soft actor-critic: Off-policy maximum entropy deep reinforcement learning with a stochastic actor",
+   "title_norm": "soft actor critic off policy maximum entropy deep reinforcement learning with a stochastic actor",
+   "first_surname": "Haarnoja",
+   "year": 2018,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Haarnoja T, Zhou A, Abbeel P, Levine S. Soft actor-critic: Off-policy maximum entropy deep reinforcement learning with a stochastic actor. In: International conference on machine learning. 2018, 1861–1870",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "brown2020language",
+   "title": "Language models are few-shot learners",
+   "title_norm": "language models are few shot learners",
+   "first_surname": "Brown",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Brown T, Mann B, Ryder N, Subbiah M, Kaplan J D, Dhariwal P, Neelakantan A, Shyam P, Sastry G, Askell A, others . Language models are few-shot learners. Advances in neural information processing systems, 2020, 33: 1877–1901",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "radford2019language",
+   "title": "Language models are unsupervised multitask learners",
+   "title_norm": "language models are unsupervised multitask learners",
+   "first_surname": "Radford",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Radford A, Wu J, Child R, Luan D, Amodei D, Sutskever I, others . Language models are unsupervised multitask learners. OpenAI blog, 2019, 1(8): 9",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "achiam2023gpt",
+   "title": "Gpt-4 technical report",
+   "title_norm": "gpt 4 technical report",
+   "first_surname": "Achiam",
+   "year": 2023,
+   "arxiv": [
+    "2303.08774"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Achiam J, Adler S, Agarwal S, Ahmad L, Akkaya I, Aleman F L, Almeida D, Altenschmidt J, Altman S, Anadkat S, others . Gpt-4 technical report. arXiv preprint arXiv:2303.08774, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Claude2",
+   "title": "Model card and evaluations for claude models",
+   "title_norm": "model card and evaluations for claude models",
+   "first_surname": ".",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://www-files.anthropic.com/production/images/Model-Card-Claude-2.pdf?ref=maginative.com,"
+   ],
+   "visible": "Anthropic . Model card and evaluations for claude models. https://www-files.anthropic.com/production/images/Model-Card-Claude-2.pdf?ref=maginative.com, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "touvron2023llama",
+   "title": "Llama: Open and efficient foundation language models",
+   "title_norm": "llama open and efficient foundation language models",
+   "first_surname": "Touvron",
+   "year": 2023,
+   "arxiv": [
+    "2302.13971"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Touvron H, Lavril T, Izacard G, Martinet X, Lachaux M A, Lacroix T, Rozière B, Goyal N, Hambro E, Azhar F, others . Llama: Open and efficient foundation language models. arXiv preprint arXiv:2302.13971, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "touvron2023llama2",
+   "title": "Llama 2: Open foundation and fine-tuned chat models",
+   "title_norm": "llama 2 open foundation and fine tuned chat models",
+   "first_surname": "Touvron",
+   "year": 2023,
+   "arxiv": [
+    "2307.09288"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Touvron H, Martin L, Stone K, Albert P, Almahairi A, Babaei Y, Bashlykov N, Batra S, Bhargava P, Bhosale S, others . Llama 2: Open foundation and fine-tuned chat models. arXiv preprint arXiv:2307.09288, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2019generative",
+   "title": "Generative adversarial user model for reinforcement learning based recommendation system",
+   "title_norm": "generative adversarial user model for reinforcement learning based recommendation system",
+   "first_surname": "Chen",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Chen X, Li S, Li H, Jiang S, Qi Y, Song L. Generative adversarial user model for reinforcement learning based recommendation system. In: International Conference on Machine Learning. 2019, 1052–1061",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shinn2023reflexion",
+   "title": "Reflexion: Language agents with verbal reinforcement learning",
+   "title_norm": "reflexion language agents with verbal reinforcement learning",
+   "first_surname": "Shinn",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Shinn N, Cassano F, Gopinath A, Narasimhan K, Yao S. Reflexion: Language agents with verbal reinforcement learning. Advances in Neural Information Processing Systems, 2024, 36",
+   "gt_cites": 9,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shen2023hugginggpt",
+   "title": "Hugginggpt: Solving ai tasks with chatgpt and its friends in hugging face",
+   "title_norm": "hugginggpt solving ai tasks with chatgpt and its friends in hugging face",
+   "first_surname": "Shen",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Shen Y, Song K, Tan X, Li D, Lu W, Zhuang Y. Hugginggpt: Solving ai tasks with chatgpt and its friends in hugging face. Advances in Neural Information Processing Systems, 2024, 36",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "qin2023toolllm",
+   "title": "Toolllm: Facilitating large language models to master 16000+ real-world apis",
+   "title_norm": "toolllm facilitating large language models to master 16000 real world apis",
+   "first_surname": "Qin",
+   "year": 2023,
+   "arxiv": [
+    "2307.16789"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Qin Y, Liang S, Ye Y, Zhu K, Yan L, Lu Y, Lin Y, Cong X, Tang X, Qian B, others . Toolllm: Facilitating large language models to master 16000+ real-world apis. arXiv preprint arXiv:2307.16789, 2023",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "schick2023toolformer",
+   "title": "Toolformer: Language models can teach themselves to use tools",
+   "title_norm": "toolformer language models can teach themselves to use tools",
+   "first_surname": "Schick",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Schick T, Dwivedi-Yu J, Dessì R, Raileanu R, Lomeli M, Hambro E, Zettlemoyer L, Cancedda N, Scialom T. Toolformer: Language models can teach themselves to use tools. Advances in Neural Information Processing Systems, 2024, 36",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhu2023ghost",
+   "title": "Ghost in the minecraft: Generally capable agents for open-world enviroments via large language models with text-based knowledge and memory",
+   "title_norm": "ghost in the minecraft generally capable agents for open world enviroments via large language models with text based knowledge and memory",
+   "first_surname": "Zhu",
+   "year": 2023,
+   "arxiv": [
+    "2305.17144"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhu X, Chen Y, Tian H, Tao C, Su W, Yang C, Huang G, Li B, Lu L, Wang X, others . Ghost in the minecraft: Generally capable agents for open-world enviroments via large language models with text-based knowledge and memory. arXiv preprint arXiv:2305.17144, 2023",
+   "gt_cites": 21,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "sclar2023minding",
+   "title": "Minding language models'(lack of) theory of mind: A plug-and-play multi-character belief tracker",
+   "title_norm": "minding language models lack of theory of mind a plug and play multi character belief tracker",
+   "first_surname": "Sclar",
+   "year": 2023,
+   "arxiv": [
+    "2306.00924"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Sclar M, Kumar S, West P, Suhr A, Choi Y, Tsvetkov Y. Minding language models'(lack of) theory of mind: A plug-and-play multi-character belief tracker. arXiv preprint arXiv:2306.00924, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "qian2023communicative",
+   "title": "Communicative agents for software development",
+   "title_norm": "communicative agents for software development",
+   "first_surname": "Qian",
+   "year": 2023,
+   "arxiv": [
+    "2307.07924"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Qian C, Cong X, Yang C, Chen W, Su Y, Xu J, Liu Z, Sun M. Communicative agents for software development. arXiv preprint arXiv:2307.07924, 2023",
+   "gt_cites": 12,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "AgentVerse",
+   "title": "Agentverse",
+   "title_norm": "agentverse",
+   "first_surname": "C.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/OpenBMB/AgentVerse,"
+   ],
+   "visible": "al. e C. Agentverse. https://github.com/OpenBMB/AgentVerse, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "park2023generative",
+   "title": "Generative agents: Interactive simulacra of human behavior",
+   "title_norm": "generative agents interactive simulacra of human behavior",
+   "first_surname": "Park",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Park J S, O'Brien J, Cai C J, Morris M R, Liang P, Bernstein M S. Generative agents: Interactive simulacra of human behavior. In: Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology. 2023, 1–22",
+   "gt_cites": 16,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023recagent",
+   "title": "Recagent: A novel simulation paradigm for recommender systems",
+   "title_norm": "recagent a novel simulation paradigm for recommender systems",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2306.02552"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wang L, Zhang J, Chen X, Lin Y, Song R, Zhao W X, Wen J R. Recagent: A novel simulation paradigm for recommender systems. arXiv preprint arXiv:2306.02552, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhang2023building",
+   "title": "Building cooperative embodied agents modularly with large language models",
+   "title_norm": "building cooperative embodied agents modularly with large language models",
+   "first_surname": "Zhang",
+   "year": 2023,
+   "arxiv": [
+    "2307.02485"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhang H, Du W, Shan J, Zhou Q, Du Y, Tenenbaum J B, Shu T, Gan C. Building cooperative embodied agents modularly with large language models. arXiv preprint arXiv:2307.02485, 2023",
+   "gt_cites": 8,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hong2023metagpt",
+   "title": "Metagpt: Meta programming for multi-agent collaborative framework",
+   "title_norm": "metagpt meta programming for multi agent collaborative framework",
+   "first_surname": "Hong",
+   "year": 2023,
+   "arxiv": [
+    "2308.00352"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hong S, Zheng X, Chen J, Cheng Y, Wang J, Zhang C, Wang Z, Yau S K S, Lin Z, Zhou L, others . Metagpt: Meta programming for multi-agent collaborative framework. arXiv preprint arXiv:2308.00352, 2023",
+   "gt_cites": 6,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dong2023self",
+   "title": "Self-collaboration code generation via chatgpt",
+   "title_norm": "self collaboration code generation via chatgpt",
+   "first_surname": "Dong",
+   "year": 2023,
+   "arxiv": [
+    "2304.07590"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Dong Y, Jiang X, Jin Z, Li G. Self-collaboration code generation via chatgpt. arXiv preprint arXiv:2304.07590, 2023",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "safdari2023personality",
+   "title": "Personality traits in large language models",
+   "title_norm": "personality traits in large language models",
+   "first_surname": "Safdari",
+   "year": 2023,
+   "arxiv": [
+    "2307.00184"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Safdari M, Serapio-García G, Crepy C, Fitz S, Romero P, Sun L, Abdulhai M, Faust A, Matarić M. Personality traits in large language models. arXiv preprint arXiv:2307.00184, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "johnson2014measuring",
+   "title": "Measuring thirty facets of the five factor model with a 120-item public domain inventory: Development of the ipip-neo-120",
+   "title_norm": "measuring thirty facets of the five factor model with a 120 item public domain inventory development of the ipip neo 120",
+   "first_surname": "A.",
+   "year": 2014,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Johnson J A. Measuring thirty facets of the five factor model with a 120-item public domain inventory: Development of the ipip-neo-120. Journal of research in personality, 2014, 51: 78–89",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "john1991big",
+   "title": "Big five inventory",
+   "title_norm": "big five inventory",
+   "first_surname": "John",
+   "year": 1991,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "John O P, Donahue E M, Kentle R L. Big five inventory. Journal of Personality and Social Psychology, 1991",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "deshpande2023toxicity",
+   "title": "Toxicity in chatgpt: Analyzing persona-assigned language models",
+   "title_norm": "toxicity in chatgpt analyzing persona assigned language models",
+   "first_surname": "Deshpande",
+   "year": 2023,
+   "arxiv": [
+    "2304.05335"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Deshpande A, Murahari V, Rajpurohit T, Kalyan A, Narasimhan K. Toxicity in chatgpt: Analyzing persona-assigned language models. arXiv preprint arXiv:2304.05335, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "argyle2023out",
+   "title": "Out of one, many: Using language models to simulate human samples",
+   "title_norm": "out of one many using language models to simulate human samples",
+   "first_surname": "Argyle",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Argyle L P, Busby E C, Fulda N, Gubler J R, Rytting C, Wingate D. Out of one, many: Using language models to simulate human samples. Political Analysis, 2023, 31(3): 337–351",
+   "gt_cites": 9,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "fischer2023reflective",
+   "title": "Reflective linguistic programming (rlp): A stepping stone in socially-aware agi (socialagi)",
+   "title_norm": "reflective linguistic programming rlp a stepping stone in socially aware agi socialagi",
+   "first_surname": "A.",
+   "year": 2023,
+   "arxiv": [
+    "2305.12647"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Fischer K A. Reflective linguistic programming (rlp): A stepping stone in socially-aware agi (socialagi). arXiv preprint arXiv:2305.12647, 2023",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "rana2023sayplan",
+   "title": "Sayplan: Grounding large language models using 3d scene graphs for scalable robot task planning",
+   "title_norm": "sayplan grounding large language models using 3d scene graphs for scalable robot task planning",
+   "first_surname": "Rana",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Rana K, Haviland J, Garg S, Abou-Chakra J, Reid I, Suenderhauf N. Sayplan: Grounding large language models using 3d scene graphs for scalable robot task planning. In: 7th Annual Conference on Robot Learning. 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhu2023calypso",
+   "title": "Calypso: Llms as dungeon master's assistants",
+   "title_norm": "calypso llms as dungeon master s assistants",
+   "first_surname": "Zhu",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhu A, Martin L, Head A, Callison-Burch C. Calypso: Llms as dungeon master's assistants. In: Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment. 2023, 380–390",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023describe",
+   "title": "Describe, explain, plan and select: Interactive planning with large language models enables open-world multi-task agents",
+   "title_norm": "describe explain plan and select interactive planning with large language models enables open world multi task agents",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2302.01560"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wang Z, Cai S, Chen G, Liu A, Ma X, Liang Y. Describe, explain, plan and select: Interactive planning with large language models enables open-world multi-task agents. arXiv preprint arXiv:2302.01560, 2023",
+   "gt_cites": 10,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lin2023agentsims",
+   "title": "Agentsims: An open-source sandbox for large language model evaluation",
+   "title_norm": "agentsims an open source sandbox for large language model evaluation",
+   "first_surname": "Lin",
+   "year": 2023,
+   "arxiv": [
+    "2308.04026"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Lin J, Zhao H, Zhang A, Wu Y, Ping H, Chen Q. Agentsims: An open-source sandbox for large language model evaluation. arXiv preprint arXiv:2308.04026, 2023",
+   "gt_cites": 7,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liang2023unleashing",
+   "title": "Unleashing infinite-length input capacity for large-scale language models with self-controlled memory system",
+   "title_norm": "unleashing infinite length input capacity for large scale language models with self controlled memory system",
+   "first_surname": "Liang",
+   "year": 2023,
+   "arxiv": [
+    "2304.13343"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Liang X, Wang B, Huang H, Wu S, Wu P, Lu L, Ma Z, Li Z. Unleashing infinite-length input capacity for large-scale language models with self-controlled memory system. arXiv preprint arXiv:2304.13343, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ng2023simplyretrieve",
+   "title": "Simplyretrieve: A private and lightweight retrieval-centric generative ai tool",
+   "title_norm": "simplyretrieve a private and lightweight retrieval centric generative ai tool",
+   "first_surname": "Ng",
+   "year": 2023,
+   "arxiv": [
+    "2308.03983"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ng Y, Miyashita D, Hoshi Y, Morioka Y, Torii O, Kodama T, Deguchi J. Simplyretrieve: A private and lightweight retrieval-centric generative ai tool. arXiv preprint arXiv:2308.03983, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2023memory",
+   "title": "Memory sandbox: Transparent and interactive memory management for conversational agents",
+   "title_norm": "memory sandbox transparent and interactive memory management for conversational agents",
+   "first_surname": "Huang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Huang Z, Gutierrez S, Kamana H, MacNeil S. Memory sandbox: Transparent and interactive memory management for conversational agents. In: Adjunct Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology. 2023, 1–3",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023voyager",
+   "title": "Voyager: An open-ended embodied agent with large language models",
+   "title_norm": "voyager an open ended embodied agent with large language models",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2305.16291"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wang G, Xie Y, Jiang Y, Mandlekar A, Xiao C, Zhu Y, Fan L, Anandkumar A. Voyager: An open-ended embodied agent with large language models. arXiv preprint arXiv:2305.16291, 2023",
+   "gt_cites": 16,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhong2023memorybank",
+   "title": "Memorybank: Enhancing large language models with long-term memory",
+   "title_norm": "memorybank enhancing large language models with long term memory",
+   "first_surname": "Zhong",
+   "year": 2023,
+   "arxiv": [
+    "2305.10250"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhong W, Guo L, Gao Q, Wang Y. Memorybank: Enhancing large language models with long-term memory. arXiv preprint arXiv:2305.10250, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hu2023chatdb",
+   "title": "Chatdb: Augmenting llms with databases as their symbolic memory",
+   "title_norm": "chatdb augmenting llms with databases as their symbolic memory",
+   "first_surname": "Hu",
+   "year": 2023,
+   "arxiv": [
+    "2306.03901"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hu C, Fu J, Du C, Luo S, Zhao J, Zhao H. Chatdb: Augmenting llms with databases as their symbolic memory. arXiv preprint arXiv:2306.03901, 2023",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "modarressi2023ret",
+   "title": "Ret-llm: Towards a general read-write memory for large language models",
+   "title_norm": "ret llm towards a general read write memory for large language models",
+   "first_surname": "Modarressi",
+   "year": 2023,
+   "arxiv": [
+    "2305.14322"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Modarressi A, Imani A, Fayyaz M, Schütze H. Ret-llm: Towards a general read-write memory for large language models. arXiv preprint arXiv:2305.14322, 2023",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "schuurmans2023memory",
+   "title": "Memory augmented large language models are computationally universal",
+   "title_norm": "memory augmented large language models are computationally universal",
+   "first_surname": "D.",
+   "year": 2023,
+   "arxiv": [
+    "2301.04589"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Schuurmans D. Memory augmented large language models are computationally universal. arXiv preprint arXiv:2301.04589, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhao2023expel",
+   "title": "Expel: Llm agents are experiential learners",
+   "title_norm": "expel llm agents are experiential learners",
+   "first_surname": "Zhao",
+   "year": 2023,
+   "arxiv": [
+    "2308.10144"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhao A, Huang D, Xu Q, Lin M, Liu Y J, Huang G. Expel: Llm agents are experiential learners. arXiv preprint arXiv:2308.10144, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2022language",
+   "title": "Language models as zero-shot planners: Extracting actionable knowledge for embodied agents",
+   "title_norm": "language models as zero shot planners extracting actionable knowledge for embodied agents",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Huang W, Abbeel P, Pathak D, Mordatch I. Language models as zero-shot planners: Extracting actionable knowledge for embodied agents. In: International Conference on Machine Learning. 2022, 9118–9147",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei2022chain",
+   "title": "Chain-of-thought prompting elicits reasoning in large language models",
+   "title_norm": "chain of thought prompting elicits reasoning in large language models",
+   "first_surname": "Wei",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Wei J, Wang X, Schuurmans D, Bosma M, Xia F, Chi E, Le Q V, Zhou D, others . Chain-of-thought prompting elicits reasoning in large language models. Advances in Neural Information Processing Systems, 2022, 35: 24824–24837",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kojima2022large",
+   "title": "Large language models are zero-shot reasoners",
+   "title_norm": "large language models are zero shot reasoners",
+   "first_surname": "Kojima",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Kojima T, Gu S S, Reid M, Matsuo Y, Iwasawa Y. Large language models are zero-shot reasoners. Advances in neural information processing systems, 2022, 35: 22199–22213",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "raman2022planning",
+   "title": "Planning with large language models via corrective re-prompting",
+   "title_norm": "planning with large language models via corrective re prompting",
+   "first_surname": "Raman",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Raman S S, Cohen V, Rosen E, Idrees I, Paulius D, Tellex S. Planning with large language models via corrective re-prompting. In: NeurIPS 2022 Foundation Models for Decision Making Workshop. 2022",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "xu2023rewoo",
+   "title": "Rewoo: Decoupling reasoning from observations for efficient augmented language models",
+   "title_norm": "rewoo decoupling reasoning from observations for efficient augmented language models",
+   "first_surname": "Xu",
+   "year": 2023,
+   "arxiv": [
+    "2305.18323"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xu B, Peng Z, Lei B, Mukherjee S, Liu Y, Xu D. Rewoo: Decoupling reasoning from observations for efficient augmented language models. arXiv preprint arXiv:2305.18323, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lin2023swiftsage",
+   "title": "Swiftsage: A generative agent with fast and slow thinking for complex interactive tasks",
+   "title_norm": "swiftsage a generative agent with fast and slow thinking for complex interactive tasks",
+   "first_surname": "Lin",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Lin B Y, Fu Y, Yang K, Brahman F, Huang S, Bhagavatula C, Ammanabrolu P, Choi Y, Ren X. Swiftsage: A generative agent with fast and slow thinking for complex interactive tasks. Advances in Neural Information Processing Systems, 2024, 36",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "evans2013dual",
+   "title": "Dual-process theories of higher cognition: Advancing the debate",
+   "title_norm": "dual process theories of higher cognition advancing the debate",
+   "first_surname": "Evans",
+   "year": 2013,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Evans J S B, Stanovich K E. Dual-process theories of higher cognition: Advancing the debate. Perspectives on psychological science, 2013, 8(3): 223–241",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2022self",
+   "title": "Self-consistency improves chain of thought reasoning in language models",
+   "title_norm": "self consistency improves chain of thought reasoning in language models",
+   "first_surname": "Wang",
+   "year": 2022,
+   "arxiv": [
+    "2203.11171"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wang X, Wei J, Schuurmans D, Le Q, Chi E, Narang S, Chowdhery A, Zhou D. Self-consistency improves chain of thought reasoning in language models. arXiv preprint arXiv:2203.11171, 2022",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2023tree",
+   "title": "Tree of thoughts: Deliberate problem solving with large language models",
+   "title_norm": "tree of thoughts deliberate problem solving with large language models",
+   "first_surname": "Yao",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yao S, Yu D, Zhao J, Shafran I, Griffiths T, Cao Y, Narasimhan K. Tree of thoughts: Deliberate problem solving with large language models. Advances in Neural Information Processing Systems, 2024, 36",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023recmind",
+   "title": "Recmind: Large language model powered agent for recommendation",
+   "title_norm": "recmind large language model powered agent for recommendation",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2308.14296"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wang Y, Jiang Z, Chen Z, Yang F, Zhou Y, Cho E, Fan X, Huang X, Lu Y, Yang Y. Recmind: Large language model powered agent for recommendation. arXiv preprint arXiv:2308.14296, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "besta2023graph",
+   "title": "Graph of thoughts: Solving elaborate problems with large language models",
+   "title_norm": "graph of thoughts solving elaborate problems with large language models",
+   "first_surname": "Besta",
+   "year": 2023,
+   "arxiv": [
+    "2308.09687"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Besta M, Blach N, Kubicek A, Gerstenberger R, Gianinazzi L, Gajda J, Lehmann T, Podstawski M, Niewiadomski H, Nyczyk P, others . Graph of thoughts: Solving elaborate problems with large language models. arXiv preprint arXiv:2308.09687, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "sel2023algorithm",
+   "title": "Algorithm of thoughts: Enhancing exploration of ideas in large language models",
+   "title_norm": "algorithm of thoughts enhancing exploration of ideas in large language models",
+   "first_surname": "Sel",
+   "year": 2023,
+   "arxiv": [
+    "2308.10379"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Sel B, Al-Tawaha A, Khattar V, Wang L, Jia R, Jin M. Algorithm of thoughts: Enhancing exploration of ideas in large language models. arXiv preprint arXiv:2308.10379, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gramopadhye2023generating",
+   "title": "Generating executable action plans with environmentally-aware language models",
+   "title_norm": "generating executable action plans with environmentally aware language models",
+   "first_surname": "Gramopadhye",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Gramopadhye M, Szafir D. Generating executable action plans with environmentally-aware language models. In: 2023 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). 2023, 3568–3575",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hao2023reasoning",
+   "title": "Reasoning with language model is planning with world model",
+   "title_norm": "reasoning with language model is planning with world model",
+   "first_surname": "Hao",
+   "year": 2023,
+   "arxiv": [
+    "2305.14992"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hao S, Gu Y, Ma H, Hong J J, Wang Z, Wang D Z, Hu Z. Reasoning with language model is planning with world model. arXiv preprint arXiv:2305.14992, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu2023llmp+",
+   "title": "LLM+P: Empowering large language models with optimal planning proficiency",
+   "title_norm": "llm p empowering large language models with optimal planning proficiency",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [
+    "2304.11477"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Liu B, Jiang Y, Zhang X, Liu Q, Zhang S, Biswas J, Stone P. LLM+P: Empowering large language models with optimal planning proficiency. arXiv preprint arXiv:2304.11477, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dagan2023dynamic",
+   "title": "Dynamic planning with a llm",
+   "title_norm": "dynamic planning with a llm",
+   "first_surname": "Dagan",
+   "year": 2023,
+   "arxiv": [
+    "2308.06391"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Dagan G, Keller F, Lascarides A. Dynamic planning with a llm. arXiv preprint arXiv:2308.06391, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2022react",
+   "title": "React: Synergizing reasoning and acting in language models",
+   "title_norm": "react synergizing reasoning and acting in language models",
+   "first_surname": "Yao",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yao S, Zhao J, Yu D, Du N, Shafran I, Narasimhan K, Cao Y. React: Synergizing reasoning and acting in language models. In: The Twelfth International Conference on Learning Representations. 2023",
+   "gt_cites": 7,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "song2023llmplanner",
+   "title": "Llm-planner: Few-shot grounded planning for embodied agents with large language models",
+   "title_norm": "llm planner few shot grounded planning for embodied agents with large language models",
+   "first_surname": "Song",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Song C H, Wu J, Washington C, Sadler B M, Chao W L, Su Y. Llm-planner: Few-shot grounded planning for embodied agents with large language models. In: Proceedings of the IEEE/CVF International Conference on Computer Vision. 2023, 2998–3009",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2022inner",
+   "title": "Inner monologue: Embodied reasoning through planning with language models",
+   "title_norm": "inner monologue embodied reasoning through planning with language models",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [
+    "2207.05608"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Huang W, Xia F, Xiao T, Chan H, Liang J, Florence P, Zeng A, Tompson J, Mordatch I, Chebotar Y, others . Inner monologue: Embodied reasoning through planning with language models. arXiv preprint arXiv:2207.05608, 2022",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "madaan2023self",
+   "title": "Self-refine: Iterative refinement with self-feedback",
+   "title_norm": "self refine iterative refinement with self feedback",
+   "first_surname": "Madaan",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Madaan A, Tandon N, Gupta P, Hallinan S, Gao L, Wiegreffe S, Alon U, Dziri N, Prabhumoye S, Yang Y, others . Self-refine: Iterative refinement with self-feedback. Advances in Neural Information Processing Systems, 2024, 36",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "miao2023selfcheck",
+   "title": "Selfcheck: Using llms to zero-shot check their own step-by-step reasoning",
+   "title_norm": "selfcheck using llms to zero shot check their own step by step reasoning",
+   "first_surname": "Miao",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Miao N, Teh Y W, Rainforth T. Selfcheck: Using llms to zero-shot check their own step-by-step reasoning. In: The Twelfth International Conference on Learning Representations. 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2023interact",
+   "title": "Interact: Exploring the potentials of chatgpt as a cooperative agent",
+   "title_norm": "interact exploring the potentials of chatgpt as a cooperative agent",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [
+    "2308.01552"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chen P L, Chang C S. Interact: Exploring the potentials of chatgpt as a cooperative agent. arXiv preprint arXiv:2308.01552, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2023chatcot",
+   "title": "Chatcot: Tool-augmented chain-of-thought reasoning on chat-based large language models",
+   "title_norm": "chatcot tool augmented chain of thought reasoning on chat based large language models",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [
+    "2305.14323"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chen Z, Zhou K, Zhang B, Gong Z, Zhao W X, Wen J R. Chatcot: Tool-augmented chain-of-thought reasoning on chat-based large language models. arXiv preprint arXiv:2305.14323, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "nakano2021webgpt",
+   "title": "Webgpt: Browser-assisted question-answering with human feedback",
+   "title_norm": "webgpt browser assisted question answering with human feedback",
+   "first_surname": "Nakano",
+   "year": 2021,
+   "arxiv": [
+    "2112.09332"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Nakano R, Hilton J, Balaji S, Wu J, Ouyang L, Kim C, Hesse C, Jain S, Kosaraju V, Saunders W, others . Webgpt: Browser-assisted question-answering with human feedback. arXiv preprint arXiv:2112.09332, 2021",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ruan2023tptu",
+   "title": "TPTU: Task planning and tool usage of large language model-based AI agents",
+   "title_norm": "tptu task planning and tool usage of large language model based ai agents",
+   "first_surname": "Ruan",
+   "year": 2023,
+   "arxiv": [
+    "2308.03427"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ruan J, Chen Y, Zhang B, Xu Z, Bao T, Du G, Shi S, Mao H, Zeng X, Zhao R. TPTU: Task planning and tool usage of large language model-based AI agents. arXiv preprint arXiv:2308.03427, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "patil2023gorilla",
+   "title": "Gorilla: Large language model connected with massive apis",
+   "title_norm": "gorilla large language model connected with massive apis",
+   "first_surname": "Patil",
+   "year": 2023,
+   "arxiv": [
+    "2305.15334"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Patil S G, Zhang T, Wang X, Gonzalez J E. Gorilla: Large language model connected with massive apis. arXiv preprint arXiv:2305.15334, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2023api",
+   "title": "Api-bank: A benchmark for tool-augmented llms",
+   "title_norm": "api bank a benchmark for tool augmented llms",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2304.08244"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Li M, Song F, Yu B, Yu H, Li Z, Huang F, Li Y. Api-bank: A benchmark for tool-augmented llms. arXiv preprint arXiv:2304.08244, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "song2023restgpt",
+   "title": "Restgpt: Connecting large language models with real-world applications via restful apis",
+   "title_norm": "restgpt connecting large language models with real world applications via restful apis",
+   "first_surname": "Song",
+   "year": 2023,
+   "arxiv": [
+    "2306.06624"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Song Y, Xiong W, Zhu D, Li C, Wang K, Tian Y, Li S. Restgpt: Connecting large language models with real-world applications via restful apis. arXiv preprint arXiv:2306.06624, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liang2023taskmatrix",
+   "title": "Taskmatrix. ai: Completing tasks by connecting foundation models with millions of apis",
+   "title_norm": "taskmatrix ai completing tasks by connecting foundation models with millions of apis",
+   "first_surname": "Liang",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Liang Y, Wu C, Song T, Wu W, Xia Y, Liu Y, Ou Y, Lu S, Ji L, Mao S, others . Taskmatrix. ai: Completing tasks by connecting foundation models with millions of apis. Intelligent Computing, 2024, 3: 0063",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "karpas2022mrkl",
+   "title": "Mrkl systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete reasoning",
+   "title_norm": "mrkl systems a modular neuro symbolic architecture that combines large language models external knowledge sources and discrete reasoning",
+   "first_surname": "Karpas",
+   "year": 2022,
+   "arxiv": [
+    "2205.00445"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Karpas E, Abend O, Belinkov Y, Lenz B, Lieber O, Ratner N, Shoham Y, Bata H, Levine Y, Leyton-Brown K, others . Mrkl systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete reasoning. arXiv preprint arXiv:2205.00445, 2022",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ge2024openagi",
+   "title": "Openagi: When llm meets domain experts",
+   "title_norm": "openagi when llm meets domain experts",
+   "first_surname": "Ge",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ge Y, Hua W, Mei K, Tan J, Xu S, Li Z, Zhang Y, others . Openagi: When llm meets domain experts. Advances in Neural Information Processing Systems, 2024, 36",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "suris2023vipergpt",
+   "title": "Vipergpt: Visual inference via python execution for reasoning",
+   "title_norm": "vipergpt visual inference via python execution for reasoning",
+   "first_surname": "Surís",
+   "year": 2023,
+   "arxiv": [
+    "2303.08128"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Surís D, Menon S, Vondrick C. Vipergpt: Visual inference via python execution for reasoning. arXiv preprint arXiv:2303.08128, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bran2023chemcrow",
+   "title": "Chemcrow: Augmenting large-language models with chemistry tools",
+   "title_norm": "chemcrow augmenting large language models with chemistry tools",
+   "first_surname": "Bran",
+   "year": 2023,
+   "arxiv": [
+    "2304.05376"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Bran A M, Cox S, White A D, Schwaller P. Chemcrow: Augmenting large-language models with chemistry tools. arXiv preprint arXiv:2304.05376, 2023",
+   "gt_cites": 9,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yang2023mm",
+   "title": "Mm-react: Prompting chatgpt for multimodal reasoning and action",
+   "title_norm": "mm react prompting chatgpt for multimodal reasoning and action",
+   "first_surname": "Yang",
+   "year": 2023,
+   "arxiv": [
+    "2303.11381"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yang Z, Li L, Wang J, Lin K, Azarnasab E, Ahmed F, Liu Z, Liu C, Zeng M, Wang L. Mm-react: Prompting chatgpt for multimodal reasoning and action. arXiv preprint arXiv:2303.11381, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gao2023s",
+   "title": "S3: Social-network simulation system with large language model-empowered agents",
+   "title_norm": "s3 social network simulation system with large language model empowered agents",
+   "first_surname": "Gao",
+   "year": 2023,
+   "arxiv": [
+    "2307.14984"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Gao C, Lan X, Lu Z, Mao J, Piao J, Wang H, Jin D, Li Y. S3: Social-network simulation system with large language model-empowered agents. arXiv preprint arXiv:2307.14984, 2023",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ahn2022can",
+   "title": "Do as i can, not as i say: Grounding language in robotic affordances",
+   "title_norm": "do as i can not as i say grounding language in robotic affordances",
+   "first_surname": "Ahn",
+   "year": 2022,
+   "arxiv": [
+    "2204.01691"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ahn M, Brohan A, Brown N, Chebotar Y, Cortes O, David B, Finn C, Fu C, Gopalakrishnan K, Hausman K, others . Do as i can, not as i say: Grounding language in robotic affordances. arXiv preprint arXiv:2204.01691, 2022",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "park2022social",
+   "title": "Social simulacra: Creating populated prototypes for social computing systems",
+   "title_norm": "social simulacra creating populated prototypes for social computing systems",
+   "first_surname": "Park",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Park J S, Popowski L, Cai C, Morris M R, Liang P, Bernstein M S. Social simulacra: Creating populated prototypes for social computing systems. In: Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology. 2022, 1–18",
+   "gt_cites": 10,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2023camel",
+   "title": "Camel: Communicative agents for\" mind\" exploration of large scale language model society",
+   "title_norm": "camel communicative agents for mind exploration of large scale language model society",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2303.17760"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Li G, Hammoud H A A K, Itani H, Khizbullin D, Ghanem B. Camel: Communicative agents for\" mind\" exploration of large scale language model society. arXiv preprint arXiv:2303.17760, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Auto-gpt",
+   "title": "Auto-GPT",
+   "title_norm": "auto gpt",
+   "first_surname": "T.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/Significant-Gravitas/Auto-GPT,"
+   ],
+   "visible": "al. e T. Auto-GPT. https://github.com/Significant-Gravitas/Auto-GPT, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu2023training",
+   "title": "Training socially aligned language models in simulated human society",
+   "title_norm": "training socially aligned language models in simulated human society",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [
+    "2305.16960"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Liu R, Yang R, Jia C, Zhang G, Zhou D, Dai A M, Yang D, Vosoughi S. Training socially aligned language models in simulated human society. arXiv preprint arXiv:2305.16960, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2023introspective",
+   "title": "Introspective tips: Large language model for in-context decision making",
+   "title_norm": "introspective tips large language model for in context decision making",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [
+    "2305.11598"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chen L, Wang L, Dong H, Du Y, Yan J, Yang F, Li S, Zhao P, Qin S, Rajmohan S, others . Introspective tips: Large language model for in-context decision making. arXiv preprint arXiv:2305.11598, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu2023chain",
+   "title": "Chain of hindsight aligns language models with feedback",
+   "title_norm": "chain of hindsight aligns language models with feedback",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Liu H, Sferrazza C, Abbeel P. Chain of hindsight aligns language models with feedback. In: The Twelfth International Conference on Learning Representations. 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2022webshop",
+   "title": "Webshop: Towards scalable real-world web interaction with grounded language agents",
+   "title_norm": "webshop towards scalable real world web interaction with grounded language agents",
+   "first_surname": "Yao",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yao S, Chen H, Yang J, Narasimhan K. Webshop: Towards scalable real-world web interaction with grounded language agents. Advances in Neural Information Processing Systems, 2022, 35: 20744–20757",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dan2023educhat",
+   "title": "Educhat: A large-scale language model-based chatbot system for intelligent education",
+   "title_norm": "educhat a large scale language model based chatbot system for intelligent education",
+   "first_surname": "Dan",
+   "year": 2023,
+   "arxiv": [
+    "2308.02773"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Dan Y, Lei Z, Gu Y, Li Y, Yin J, Lin J, Ye L, Tie Z, Zhou Y, Wang Y, others . Educhat: A large-scale language model-based chatbot system for intelligent education. arXiv preprint arXiv:2308.02773, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "deng2023mind2web",
+   "title": "Mind2web: Towards a generalist agent for the web",
+   "title_norm": "mind2web towards a generalist agent for the web",
+   "first_surname": "Deng",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Deng X, Gu Y, Zheng B, Chen S, Stevens S, Wang B, Sun H, Su Y. Mind2web: Towards a generalist agent for the web. Advances in Neural Information Processing Systems, 2024, 36",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "sun2023sql",
+   "title": "Sql-palm: Improved large language modeladaptation for text-to-sql",
+   "title_norm": "sql palm improved large language modeladaptation for text to sql",
+   "first_surname": "Sun",
+   "year": 2023,
+   "arxiv": [
+    "2306.00739"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Sun R, Arik S O, Nakhost H, Dai H, Sinha R, Yin P, Pfister T. Sql-palm: Improved large language modeladaptation for text-to-sql. arXiv preprint arXiv:2306.00739, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao2023retroformer",
+   "title": "Retroformer: Retrospective large language agents with policy gradient optimization",
+   "title_norm": "retroformer retrospective large language agents with policy gradient optimization",
+   "first_surname": "Yao",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yao W, Heinecke S, Niebles J C, Liu Z, Feng Y, Xue L, Murthy R, Chen Z, Zhang J, Arpit D, Xu R, Mui P, Wang H, Xiong C, Savarese S. Retroformer: Retrospective large language agents with policy gradient optimization, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shu2023rah",
+   "title": "Rah! recsys-assistant-human: A human-central recommendation framework with large language models",
+   "title_norm": "rah recsys assistant human a human central recommendation framework with large language models",
+   "first_surname": "Shu",
+   "year": 2023,
+   "arxiv": [
+    "2308.09904"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Shu Y, Gu H, Zhang P, Zhang H, Lu T, Li D, Gu N. Rah! recsys-assistant-human: A human-central recommendation framework with large language models. arXiv preprint arXiv:2308.09904, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mandi2023roco",
+   "title": "Roco: Dialectic multi-robot collaboration with large language models",
+   "title_norm": "roco dialectic multi robot collaboration with large language models",
+   "first_surname": "Mandi",
+   "year": 2023,
+   "arxiv": [
+    "2307.04738"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Mandi Z, Jain S, Song S. Roco: Dialectic multi-robot collaboration with large language models. arXiv preprint arXiv:2307.04738, 2023",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhang2023prefer",
+   "title": "Prefer: Prompt ensemble learning via feedback-reflect-refine",
+   "title_norm": "prefer prompt ensemble learning via feedback reflect refine",
+   "first_surname": "Zhang",
+   "year": 2023,
+   "arxiv": [
+    "2308.12033"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhang C, Liu L, Wang J, Wang C, Sun X, Wang H, Cai M. Prefer: Prompt ensemble learning via feedback-reflect-refine. arXiv preprint arXiv:2308.12033, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "du2023improving",
+   "title": "Improving factuality and reasoning in language models through multiagent debate",
+   "title_norm": "improving factuality and reasoning in language models through multiagent debate",
+   "first_surname": "Du",
+   "year": 2023,
+   "arxiv": [
+    "2305.14325"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Du Y, Li S, Torralba A, Tenenbaum J B, Mordatch I. Improving factuality and reasoning in language models through multiagent debate. arXiv preprint arXiv:2305.14325, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yang2023appagent",
+   "title": "Appagent: Multimodal agents as smartphone users",
+   "title_norm": "appagent multimodal agents as smartphone users",
+   "first_surname": "Yang",
+   "year": 2023,
+   "arxiv": [
+    "2312.13771"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Yang Z, Liu J, Han Y, Chen X, Huang Z, Fu B, Yu G. Appagent: Multimodal agents as smartphone users. arXiv preprint arXiv:2312.13771, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "madaan2022memory",
+   "title": "Memory-assisted prompt editing to improve GPT-3 after deployment",
+   "title_norm": "memory assisted prompt editing to improve gpt 3 after deployment",
+   "first_surname": "Madaan",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Madaan A, Tandon N, Clark P, Yang Y. Memory-assisted prompt editing to improve GPT-3 after deployment. In: Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing. 2022",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "colas2023augmenting",
+   "title": "Augmenting autotelic agents with large language models",
+   "title_norm": "augmenting autotelic agents with large language models",
+   "first_surname": "Colas",
+   "year": 2023,
+   "arxiv": [
+    "2305.12487"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Colas C, Teodorescu L, Oudeyer P Y, Yuan X, Côté M A. Augmenting autotelic agents with large language models. arXiv preprint arXiv:2305.12487, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "nascimento2023self",
+   "title": "Self-adaptive large language model (llm)-based multiagent systems",
+   "title_norm": "self adaptive large language model llm based multiagent systems",
+   "first_surname": "Nascimento",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Nascimento N, Alencar P, Cowan D. Self-adaptive large language model (llm)-based multiagent systems. In: 2023 IEEE International Conference on Autonomic Computing and Self-Organizing Systems Companion (ACSOS-C). 2023, 104–109",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "saha2023can",
+   "title": "Can language models teach weaker agents? teacher explanations improve students via theory of mind",
+   "title_norm": "can language models teach weaker agents teacher explanations improve students via theory of mind",
+   "first_surname": "Saha",
+   "year": 2023,
+   "arxiv": [
+    "2306.09299"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Saha S, Hase P, Bansal M. Can language models teach weaker agents? teacher explanations improve students via theory of mind. arXiv preprint arXiv:2306.09299, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhuge2023mindstorms",
+   "title": "Mindstorms in natural language-based societies of mind",
+   "title_norm": "mindstorms in natural language based societies of mind",
+   "first_surname": "Zhuge",
+   "year": 2023,
+   "arxiv": [
+    "2305.17066"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhuge M, Liu H, Faccio F, Ashley D R, Csordás R, Gopalakrishnan A, Hamdi A, Hammoud H A A K, Herrmann V, Irie K, others . Mindstorms in natural language-based societies of mind. arXiv preprint arXiv:2305.17066, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "aher2023using",
+   "title": "Using large language models to simulate multiple humans and replicate human subject studies",
+   "title_norm": "using large language models to simulate multiple humans and replicate human subject studies",
+   "first_surname": "Aher",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Aher G V, Arriaga R I, Kalai A T. Using large language models to simulate multiple humans and replicate human subject studies. In: International Conference on Machine Learning. 2023, 337–371",
+   "gt_cites": 8,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "akata2023playing",
+   "title": "Playing repeated games with large language models",
+   "title_norm": "playing repeated games with large language models",
+   "first_surname": "Akata",
+   "year": 2023,
+   "arxiv": [
+    "2305.16867"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Akata E, Schulz L, Coda-Forno J, Oh S J, Bethge M, Schulz E. Playing repeated games with large language models. arXiv preprint arXiv:2305.16867, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ma2023understanding",
+   "title": "Understanding the benefits and challenges of using large language model-based conversational agents for mental well-being support",
+   "title_norm": "understanding the benefits and challenges of using large language model based conversational agents for mental well being support",
+   "first_surname": "Ma",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ma Z, Mei Y, Su Z. Understanding the benefits and challenges of using large language model-based conversational agents for mental well-being support. In: AMIA Annual Symposium Proceedings. 2023, 1105",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ziems2023can",
+   "title": "Can large language models transform computational social science?",
+   "title_norm": "can large language models transform computational social science",
+   "first_surname": "Ziems",
+   "year": 2023,
+   "arxiv": [
+    "2305.03514"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ziems C, Held W, Shaikh O, Chen J, Zhang Z, Yang D. Can large language models transform computational social science? arXiv preprint arXiv:2305.03514, 2023",
+   "gt_cites": 11,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "horton2023large",
+   "title": "Large language models as simulated economic agents: What can we learn from homo silicus?",
+   "title_norm": "large language models as simulated economic agents what can we learn from homo silicus",
+   "first_surname": "J.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Horton J J. Large language models as simulated economic agents: What can we learn from homo silicus? Technical report, National Bureau of Economic Research, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2023you",
+   "title": "Are you in a masquerade? exploring the behavior and impact of large language model driven social bots in online social networks",
+   "title_norm": "are you in a masquerade exploring the behavior and impact of large language model driven social bots in online social networks",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2307.10337"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Li S, Yang J, Zhao K. Are you in a masquerade? exploring the behavior and impact of large language model driven social bots in online social networks. arXiv preprint arXiv:2307.10337, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2023quantifying",
+   "title": "Quantifying the impact of large language models on collective opinion dynamics",
+   "title_norm": "quantifying the impact of large language models on collective opinion dynamics",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2308.03313"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Li C, Su X, Fan C, Han H, Xue C, Zheng C. Quantifying the impact of large language models on collective opinion dynamics. arXiv preprint arXiv:2308.03313, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kovavc2023socialai",
+   "title": "The socialai school: Insights from developmental psychology towards artificial socio-cultural agents",
+   "title_norm": "the socialai school insights from developmental psychology towards artificial socio cultural agents",
+   "first_surname": "Kovač",
+   "year": 2023,
+   "arxiv": [
+    "2307.07871"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Kovač G, Portelas R, Dominey P F, Oudeyer P Y. The socialai school: Insights from developmental psychology towards artificial socio-cultural agents. arXiv preprint arXiv:2307.07871, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "williams2023epidemic",
+   "title": "Epidemic modeling with generative agents",
+   "title_norm": "epidemic modeling with generative agents",
+   "first_surname": "Williams",
+   "year": 2023,
+   "arxiv": [
+    "2307.04986"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Williams R, Hosseinichimeh N, Majumdar A, Ghaffarzadegan N. Epidemic modeling with generative agents. arXiv preprint arXiv:2307.04986, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "jinxin2023cgmi",
+   "title": "Cgmi: Configurable general multi-agent interaction framework",
+   "title_norm": "cgmi configurable general multi agent interaction framework",
+   "first_surname": "Jinxin",
+   "year": 2023,
+   "arxiv": [
+    "2308.12503"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Jinxin S, Jiabao Z, Yilei W, Xingjiao W, Jiawen L, Liang H. Cgmi: Configurable general multi-agent interaction framework. arXiv preprint arXiv:2308.12503, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "cui2023chatlaw",
+   "title": "Chatlaw: Open-source legal large language model with integrated external knowledge bases",
+   "title_norm": "chatlaw open source legal large language model with integrated external knowledge bases",
+   "first_surname": "Cui",
+   "year": 2023,
+   "arxiv": [
+    "2306.16092"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Cui J, Li Z, Yan Y, Chen B, Yuan L. Chatlaw: Open-source legal large language model with integrated external knowledge bases. arXiv preprint arXiv:2306.16092, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hamilton2023blind",
+   "title": "Blind judgement: Agent-based supreme court modelling with gpt",
+   "title_norm": "blind judgement agent based supreme court modelling with gpt",
+   "first_surname": "S.",
+   "year": 2023,
+   "arxiv": [
+    "2301.05327"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hamilton S. Blind judgement: Agent-based supreme court modelling with gpt. arXiv preprint arXiv:2301.05327, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "bail2023can",
+   "title": "Can generative ai improve social science?",
+   "title_norm": "can generative ai improve social science",
+   "first_surname": "A.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Bail C A. Can generative ai improve social science? 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "boiko2023emergent",
+   "title": "Emergent autonomous scientific research capabilities of large language models",
+   "title_norm": "emergent autonomous scientific research capabilities of large language models",
+   "first_surname": "Boiko",
+   "year": 2023,
+   "arxiv": [
+    "2304.05332"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Boiko D A, MacKnight R, Gomes G. Emergent autonomous scientific research capabilities of large language models. arXiv preprint arXiv:2304.05332, 2023",
+   "gt_cites": 7,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kang2023chatmof",
+   "title": "Chatmof: An autonomous ai system for predicting and generating metal-organic frameworks",
+   "title_norm": "chatmof an autonomous ai system for predicting and generating metal organic frameworks",
+   "first_surname": "Kang",
+   "year": 2023,
+   "arxiv": [
+    "2308.01423"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Kang Y, Kim J. Chatmof: An autonomous ai system for predicting and generating metal-organic frameworks. arXiv preprint arXiv:2308.01423, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "swan2023math",
+   "title": "Math agents: Computational infrastructure, mathematical embedding, and genomics",
+   "title_norm": "math agents computational infrastructure mathematical embedding and genomics",
+   "first_surname": "Swan",
+   "year": 2023,
+   "arxiv": [
+    "2307.02502"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Swan M, Kido T, Roland E, Santos R P d. Math agents: Computational infrastructure, mathematical embedding, and genomics. arXiv preprint arXiv:2307.02502, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Drori_2022",
+   "title": "A neural network solves, explains, and generates university math problems by program synthesis and few-shot learning at human level",
+   "title_norm": "a neural network solves explains and generates university math problems by program synthesis and few shot learning at human level",
+   "first_surname": "Drori",
+   "year": 2022,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Drori I, Zhang S, Shuttleworth R, Tang L, Lu A, Ke E, Liu K, Chen L, Tran S, Cheng N, others . A neural network solves, explains, and generates university math problems by program synthesis and few-shot learning at human level. Proceedings of the National Academy of Sciences, 2022, 119(32): e2123433119",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2021evaluating",
+   "title": "Evaluating large language models trained on code",
+   "title_norm": "evaluating large language models trained on code",
+   "first_surname": "Chen",
+   "year": 2021,
+   "arxiv": [
+    "2107.03374"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chen M, Tworek J, Jun H, Yuan Q, Pinto H P d O, Kaplan J, Edwards H, Burda Y, Joseph N, Brockman G, others . Evaluating large language models trained on code. arXiv preprint arXiv:2107.03374, 2021",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liffiton2023codehelp",
+   "title": "Codehelp: Using large language models with guardrails for scalable support in programming classes",
+   "title_norm": "codehelp using large language models with guardrails for scalable support in programming classes",
+   "first_surname": "Liffiton",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Liffiton M, Sheese B E, Savelka J, Denny P. Codehelp: Using large language models with guardrails for scalable support in programming classes. In: Proceedings of the 23rd Koli Calling International Conference on Computing Education Research. 2023, 1–11",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "matelsky2023large",
+   "title": "A large language model-assisted education tool to provide feedback on open-ended responses",
+   "title_norm": "a large language model assisted education tool to provide feedback on open ended responses",
+   "first_surname": "Matelsky",
+   "year": 2023,
+   "arxiv": [
+    "2308.02439"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Matelsky J K, Parodi F, Liu T, Lange R D, Kording K P. A large language model-assisted education tool to provide feedback on open-ended responses. arXiv preprint arXiv:2308.02439, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "grossmann2023ai",
+   "title": "Ai and the transformation of social science research",
+   "title_norm": "ai and the transformation of social science research",
+   "first_surname": "Grossmann",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Grossmann I, Feinberg M, Parker D C, Christakis N A, Tetlock P E, Cunningham W A. Ai and the transformation of social science research. Science, 2023, 380(6650): 1108–1109",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhou2023llm",
+   "title": "Llm as dba",
+   "title_norm": "llm as dba",
+   "first_surname": "Zhou",
+   "year": 2023,
+   "arxiv": [
+    "2308.05481"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhou X, Li G, Liu Z. Llm as dba. arXiv preprint arXiv:2308.05481, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "he2023chateda",
+   "title": "Chateda: A large language model powered autonomous agent for eda",
+   "title_norm": "chateda a large language model powered autonomous agent for eda",
+   "first_surname": "He",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "He Z, Wu H, Zhang X, Yao X, Zheng S, Zheng H, Yu B. Chateda: A large language model powered autonomous agent for eda. In: 2023 ACM/IEEE 5th Workshop on Machine Learning for CAD (MLCAD). 2023, 1–6",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2023recommender",
+   "title": "Recommender ai agent: Integrating large language models for interactive recommendations",
+   "title_norm": "recommender ai agent integrating large language models for interactive recommendations",
+   "first_surname": "Huang",
+   "year": 2023,
+   "arxiv": [
+    "2308.16505"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Huang X, Lian J, Lei Y, Yao J, Lian D, Xie X. Recommender ai agent: Integrating large language models for interactive recommendations. arXiv preprint arXiv:2308.16505, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "deng2023pentestgpt",
+   "title": "Pentestgpt: An llm-empowered automatic penetration testing tool",
+   "title_norm": "pentestgpt an llm empowered automatic penetration testing tool",
+   "first_surname": "Deng",
+   "year": 2023,
+   "arxiv": [
+    "2308.06782"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Deng G, Liu Y, Mayoral-Vilches V, Liu P, Li Y, Xu Y, Zhang T, Liu Y, Pinzger M, Rass S. Pentestgpt: An llm-empowered automatic penetration testing tool. arXiv preprint arXiv:2308.06782, 2023",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "SmolModels",
+   "title": "Smolmodels",
+   "title_norm": "smolmodels",
+   "first_surname": "S.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/smol-ai/developer,"
+   ],
+   "visible": "al. e S. Smolmodels. https://github.com/smol-ai/developer, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "DemoGPT",
+   "title": "DemoGPT",
+   "title_norm": "demogpt",
+   "first_surname": "U.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/melih-unsal/DemoGPT,"
+   ],
+   "visible": "al. e M U. DemoGPT. https://github.com/melih-unsal/DemoGPT, 2023",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "GPTEngineer",
+   "title": "GPT engineer",
+   "title_norm": "gpt engineer",
+   "first_surname": "O.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/AntonOsika/gpt-engineer,"
+   ],
+   "visible": "al. e A O. GPT engineer. https://github.com/AntonOsika/gpt-engineer, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "xia2023towards",
+   "title": "Towards autonomous system: flexible modular production system enhanced with large language model agents",
+   "title_norm": "towards autonomous system flexible modular production system enhanced with large language model agents",
+   "first_surname": "Xia",
+   "year": 2023,
+   "arxiv": [
+    "2304.14721"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Xia Y, Shenoy M, Jazdi N, Weyrich M. Towards autonomous system: flexible modular production system enhanced with large language model agents. arXiv preprint arXiv:2304.14721, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ogundare2023industrial",
+   "title": "Industrial engineering with large language models: A case study of chatgpt's performance on oil & gas problems",
+   "title_norm": "industrial engineering with large language models a case study of chatgpt s performance on oil gas problems",
+   "first_surname": "Ogundare",
+   "year": 2023,
+   "arxiv": [
+    "2304.14354"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Ogundare O, Madasu S, Wiggins N. Industrial engineering with large language models: A case study of chatgpt's performance on oil & gas problems. arXiv preprint arXiv:2304.14354, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhang2023proagent",
+   "title": "Proagent: Building proactive cooperative ai with large language models",
+   "title_norm": "proagent building proactive cooperative ai with large language models",
+   "first_surname": "Zhang",
+   "year": 2023,
+   "arxiv": [
+    "2308.11339"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhang C, Yang K, Hu S, Wang Z, Li G, Sun Y, Zhang C, Zhang Z, Liu A, Zhu S C, others . Proagent: Building proactive cooperative ai with large language models. arXiv preprint arXiv:2308.11339, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huenabling",
+   "title": "Enabling intelligent interactions between an agent and an llm: A reinforcement learning approach",
+   "title_norm": "enabling intelligent interactions between an agent and an llm a reinforcement learning approach",
+   "first_surname": "Hu",
+   "year": 2023,
+   "arxiv": [
+    "2306.03604"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Hu B, Zhao C, others . Enabling intelligent interactions between an agent and an llm: A reinforcement learning approach. arXiv:2306.03604, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wu2023plan",
+   "title": "Plan, eliminate, and track–language models are good teachers for embodied agents",
+   "title_norm": "plan eliminate and track language models are good teachers for embodied agents",
+   "first_surname": "Wu",
+   "year": 2023,
+   "arxiv": [
+    "2305.02412"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wu Y, Min S Y, Bisk Y, Salakhutdinov R, Azaria A, Li Y, Mitchell T, Prabhumoye S. Plan, eliminate, and track–language models are good teachers for embodied agents. arXiv preprint arXiv:2305.02412, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhang2023large",
+   "title": "Large language models are semi-parametric reinforcement learning agents",
+   "title_norm": "large language models are semi parametric reinforcement learning agents",
+   "first_surname": "Zhang",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhang D, Chen L, Zhang S, Xu H, Zhao Z, Yu K. Large language models are semi-parametric reinforcement learning agents. Advances in Neural Information Processing Systems, 2024, 36",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "di2023towards",
+   "title": "Towards a unified agent with foundation models",
+   "title_norm": "towards a unified agent with foundation models",
+   "first_surname": "Di",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Di Palo N, Byravan A, Hasenclever L, Wulfmeier M, Heess N, Riedmiller M. Towards a unified agent with foundation models. In: Workshop on Reincarnating Reinforcement Learning at ICLR 2023. 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wu2023tidybot",
+   "title": "Tidybot: Personalized robot assistance with large language models",
+   "title_norm": "tidybot personalized robot assistance with large language models",
+   "first_surname": "Wu",
+   "year": 2023,
+   "arxiv": [
+    "2305.05658"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wu J, Antonova R, Kan A, Lepert M, Zeng A, Song S, Bohg J, Rusinkiewicz S, Funkhouser T. Tidybot: Personalized robot assistance with large language models. arXiv preprint arXiv:2305.05658, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wu2023embodied",
+   "title": "Embodied task planning with large language models",
+   "title_norm": "embodied task planning with large language models",
+   "first_surname": "Wu",
+   "year": 2023,
+   "arxiv": [
+    "2307.01848"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wu Z, Wang Z, Xu X, Lu J, Yan H. Embodied task planning with large language models. arXiv preprint arXiv:2307.01848, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dasgupta2023collaborating",
+   "title": "Collaborating with language models for embodied reasoning",
+   "title_norm": "collaborating with language models for embodied reasoning",
+   "first_surname": "Dasgupta",
+   "year": 2023,
+   "arxiv": [
+    "2302.00763"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Dasgupta I, Kaeser-Chen C, Marino K, Ahuja A, Babayan S, Hill F, Fergus R. Collaborating with language models for embodied reasoning. arXiv preprint arXiv:2302.00763, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "nottingham2023embodied",
+   "title": "Do embodied agents dream of pixelated sheep?: Embodied decision making using language guided world modelling",
+   "title_norm": "do embodied agents dream of pixelated sheep embodied decision making using language guided world modelling",
+   "first_surname": "Nottingham",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Nottingham K, Ammanabrolu P, Suhr A, Choi Y, Hajishirzi H, Singh S, Fox R. Do embodied agents dream of pixelated sheep?: Embodied decision making using language guided world modelling. In: Workshop on Reincarnating Reinforcement Learning at ICLR 2023. 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhou2023dialogue",
+   "title": "Dialogue shaping: Empowering agents through npc interaction",
+   "title_norm": "dialogue shaping empowering agents through npc interaction",
+   "first_surname": "Zhou",
+   "year": 2023,
+   "arxiv": [
+    "2307.15833"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhou W, Peng X, Riedl M. Dialogue shaping: Empowering agents through npc interaction. arXiv preprint arXiv:2307.15833, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2023hitchhiker",
+   "title": "The hitchhiker's guide to program analysis: A journey with large language models",
+   "title_norm": "the hitchhiker s guide to program analysis a journey with large language models",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [
+    "2308.00245"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Li H, Hao Y, Zhai Y, Qian Z. The hitchhiker's guide to program analysis: A journey with large language models. arXiv preprint arXiv:2308.00245, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "Agentgpt",
+   "title": "AgentGPT",
+   "title_norm": "agentgpt",
+   "first_surname": "R.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/reworkd/AgentGPT,"
+   ],
+   "visible": "al. e R. AgentGPT. https://github.com/reworkd/AgentGPT, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "AI-legion",
+   "title": "Ai-legion",
+   "title_norm": "ai legion",
+   "first_surname": "E.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/eumemic/ai-legion,"
+   ],
+   "visible": "al. e E. Ai-legion. https://github.com/eumemic/ai-legion, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "AGiXT",
+   "title": "Agixt",
+   "title_norm": "agixt",
+   "first_surname": "X.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/Josh-XT/AGiXT,"
+   ],
+   "visible": "al. e J X. Agixt. https://github.com/Josh-XT/AGiXT, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "XLang",
+   "title": "Xlang",
+   "title_norm": "xlang",
+   "first_surname": "C.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/xlang-ai/xlang,"
+   ],
+   "visible": "al. e C. Xlang. https://github.com/xlang-ai/xlang, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "BabyAGI",
+   "title": "Babyagi",
+   "title_norm": "babyagi",
+   "first_surname": "N.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/yoheinakajima,"
+   ],
+   "visible": "al. e N. Babyagi. https://github.com/yoheinakajima, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "langchain",
+   "title": "langchain",
+   "title_norm": "langchain",
+   "first_surname": "H.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://docs.langchain.com/docs/,"
+   ],
+   "visible": "Chase H. langchain. https://docs.langchain.com/docs/, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "workgpt",
+   "title": "WorkGPT",
+   "title_norm": "workgpt",
+   "first_surname": "M.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/team-openpm/workgpt,"
+   ],
+   "visible": "al. e A M. WorkGPT. https://github.com/team-openpm/workgpt, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "loopgpt",
+   "title": "LoopGPT",
+   "title_norm": "loopgpt",
+   "first_surname": "R.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/farizrahman4u/loopgpt,"
+   ],
+   "visible": "al. e F R. LoopGPT. https://github.com/farizrahman4u/loopgpt, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gpt-researcher",
+   "title": "GPT-researcher",
+   "title_norm": "gpt researcher",
+   "first_surname": "E.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/assafelovic/gpt-researcher,"
+   ],
+   "visible": "al. e A E. GPT-researcher. https://github.com/assafelovic/gpt-researcher, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "qin2023bmtools",
+   "title": "Tool learning with foundation models",
+   "title_norm": "tool learning with foundation models",
+   "first_surname": "Qin",
+   "year": 2023,
+   "arxiv": [
+    "2304.08354"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Qin Y, Hu S, Lin Y, Chen W, Ding N, Cui G, Zeng Z, Huang Y, Xiao C, Han C, others . Tool learning with foundation models. arXiv preprint arXiv:2304.08354, 2023",
+   "gt_cites": 5,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "transformers-agent",
+   "title": "transformers-agent",
+   "title_norm": "transformers agent",
+   "first_surname": "H.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://huggingface.co/docs/transformers/transformers_agents,"
+   ],
+   "visible": "Face H. transformers-agent. https://huggingface.co/docs/transformers/transformers_agents, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "MiniAGI",
+   "title": "Miniagi",
+   "title_norm": "miniagi",
+   "first_surname": "E.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/muellerberndt/mini-agi,"
+   ],
+   "visible": "al. e E. Miniagi. https://github.com/muellerberndt/mini-agi, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "SuperAGI",
+   "title": "Superagi",
+   "title_norm": "superagi",
+   "first_surname": "T.",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://github.com/TransformerOptimus/SuperAGI,"
+   ],
+   "visible": "al. e T. Superagi. https://github.com/TransformerOptimus/SuperAGI, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wu2023autogen",
+   "title": "Autogen: Enabling next-gen llm applications via multi-agent conversation framework",
+   "title_norm": "autogen enabling next gen llm applications via multi agent conversation framework",
+   "first_surname": "Wu",
+   "year": 2023,
+   "arxiv": [
+    "2308.08155"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wu Q, Bansal G, Zhang J, Wu Y, Zhang S, Zhu E, Li B, Jiang L, Zhang X, Wang C. Autogen: Enabling next-gen llm applications via multi-agent conversation framework. arXiv preprint arXiv:2308.08155, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2023agentverse",
+   "title": "Agentverse: Facilitating multi-agent collaboration and exploring emergent behaviors in agents",
+   "title_norm": "agentverse facilitating multi agent collaboration and exploring emergent behaviors in agents",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [
+    "2308.10848"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chen W, Su Y, Zuo J, Yang C, Yuan C, Qian C, Chan C M, Qin Y, Lu Y, Xie R, others . Agentverse: Facilitating multi-agent collaboration and exploring emergent behaviors in agents. arXiv preprint arXiv:2308.10848, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lee2022evaluating",
+   "title": "Evaluating human-language model interaction",
+   "title_norm": "evaluating human language model interaction",
+   "first_surname": "Lee",
+   "year": 2022,
+   "arxiv": [
+    "2212.09746"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Lee M, Srivastava M, Hardy A, Thickstun J, Durmus E, Paranjape A, Gerard-Ursin I, Li X L, Ladhak F, Rong F, others . Evaluating human-language model interaction. arXiv preprint arXiv:2212.09746, 2022",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chan2023chateval",
+   "title": "Chateval: Towards better llm-based evaluators through multi-agent debate",
+   "title_norm": "chateval towards better llm based evaluators through multi agent debate",
+   "first_surname": "Chan",
+   "year": 2023,
+   "arxiv": [
+    "2308.07201"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chan C M, Chen W, Su Y, Yu J, Xue W, Zhang S, Fu J, Liu Z. Chateval: Towards better llm-based evaluators through multi-agent debate. arXiv preprint arXiv:2308.07201, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "kang2023large",
+   "title": "Large language models are few-shot testers: Exploring llm-based general bug reproduction",
+   "title_norm": "large language models are few shot testers exploring llm based general bug reproduction",
+   "first_surname": "Kang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Kang S, Yoon J, Yoo S. Large language models are few-shot testers: Exploring llm-based general bug reproduction. In: 2023 IEEE/ACM 45th International Conference on Software Engineering (ICSE). 2023, 2312–2323",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "jalil2023chatgpt",
+   "title": "Chatgpt and software testing education: Promises & perils",
+   "title_norm": "chatgpt and software testing education promises perils",
+   "first_surname": "Jalil",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Jalil S, Rafi S, LaToza T D, Moran K, Lam W. Chatgpt and software testing education: Promises & perils. In: 2023 IEEE International Conference on Software Testing, Verification and Validation Workshops (ICSTW). 2023, 4130–4137",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mehta2023improving",
+   "title": "Improving grounded language understanding in a collaborative environment by interacting with agents through help feedback",
+   "title_norm": "improving grounded language understanding in a collaborative environment by interacting with agents through help feedback",
+   "first_surname": "Mehta",
+   "year": 2023,
+   "arxiv": [
+    "2304.10750"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Mehta N, Teruel M, Sanz P F, Deng X, Awadallah A H, Kiseleva J. Improving grounded language understanding in a collaborative environment by interacting with agents through help feedback. arXiv preprint arXiv:2304.10750, 2023",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen2023two",
+   "title": "Two failures of self-consistency in the multi-step reasoning of llms",
+   "title_norm": "two failures of self consistency in the multi step reasoning of llms",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [
+    "2305.14279"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chen A, Phang J, Parrish A, Padmakumar V, Zhao C, Bowman S R, Cho K. Two failures of self-consistency in the multi-step reasoning of llms. arXiv preprint arXiv:2305.14279, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "choi2023socket",
+   "title": "Do llms understand social knowledge? evaluating the sociability of large language models with socket benchmark",
+   "title_norm": "do llms understand social knowledge evaluating the sociability of large language models with socket benchmark",
+   "first_surname": "Choi",
+   "year": 2023,
+   "arxiv": [
+    "2305.14938"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Choi M, Pei J, Kumar S, Shu C, Jurgens D. Do llms understand social knowledge? evaluating the sociability of large language models with socket benchmark. arXiv preprint arXiv:2305.14938, 2023",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhang2023mobileenv",
+   "title": "Mobile-env: An evaluation platform and benchmark for interactive agents in llm era",
+   "title_norm": "mobile env an evaluation platform and benchmark for interactive agents in llm era",
+   "first_surname": "Zhang",
+   "year": 2023,
+   "arxiv": [
+    "2305.08144"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhang D, Chen L, Zhao Z, Cao R, Yu K. Mobile-env: An evaluation platform and benchmark for interactive agents in llm era. arXiv preprint arXiv:2305.08144, 2023",
+   "gt_cites": 4,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chalamalasetti2023clembench",
+   "title": "clembench: Using game play to evaluate chat-optimized language models as conversational agents",
+   "title_norm": "clembench using game play to evaluate chat optimized language models as conversational agents",
+   "first_surname": "Chalamalasetti",
+   "year": 2023,
+   "arxiv": [
+    "2305.13455"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Chalamalasetti K, Götze J, Hakimov S, Madureira B, Sadler P, Schlangen D. clembench: Using game play to evaluate chat-optimized language models as conversational agents. arXiv preprint arXiv:2305.13455, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "lin2023decision",
+   "title": "Decision-oriented dialogue for human-ai collaboration",
+   "title_norm": "decision oriented dialogue for human ai collaboration",
+   "first_surname": "Lin",
+   "year": 2023,
+   "arxiv": [
+    "2305.20076"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Lin J, Tomlin N, Andreas J, Eisner J. Decision-oriented dialogue for human-ai collaboration. arXiv preprint arXiv:2305.20076, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "feldt2023towards",
+   "title": "Towards autonomous testing agents via conversational large language models",
+   "title_norm": "towards autonomous testing agents via conversational large language models",
+   "first_surname": "Feldt",
+   "year": 2023,
+   "arxiv": [
+    "2306.05152"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Feldt R, Kang S, Yoon J, Yoo S. Towards autonomous testing agents via conversational large language models. arXiv preprint arXiv:2306.05152, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liang2023tachikuma",
+   "title": "Tachikuma: Understading complex interactions with multi-character and novel objects by large language models",
+   "title_norm": "tachikuma understading complex interactions with multi character and novel objects by large language models",
+   "first_surname": "Liang",
+   "year": 2023,
+   "arxiv": [
+    "2307.12573"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Liang Y, Zhu L, Yang Y. Tachikuma: Understading complex interactions with multi-character and novel objects by large language models. arXiv preprint arXiv:2307.12573, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu2023agentbench",
+   "title": "Agentbench: Evaluating llms as agents",
+   "title_norm": "agentbench evaluating llms as agents",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [
+    "2308.03688"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Liu X, Yu H, Zhang H, Xu Y, Lei X, Lai H, Gu Y, Ding H, Men K, Yang K, others . Agentbench: Evaluating llms as agents. arXiv preprint arXiv:2308.03688, 2023",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu2023bolaa",
+   "title": "Bolaa: Benchmarking and orchestrating llm-augmented autonomous agents",
+   "title_norm": "bolaa benchmarking and orchestrating llm augmented autonomous agents",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [
+    "2308.05960"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Liu Z, Yao W, Zhang J, Xue L, Heinecke S, Murthy R, Feng Y, Chen Z, Niebles J C, Arpit D, others . Bolaa: Benchmarking and orchestrating llm-augmented autonomous agents. arXiv preprint arXiv:2308.05960, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "xu2023gentopia",
+   "title": "Gentopia. ai: A collaborative platform for tool-augmented llms",
+   "title_norm": "gentopia ai a collaborative platform for tool augmented llms",
+   "first_surname": "Xu",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Xu B, Liu X, Shen H, Han Z, Li Y, Yue M, Peng Z, Liu Y, Yao Z, Xu D. Gentopia. ai: A collaborative platform for tool-augmented llms. In: Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing: System Demonstrations. 2023, 237–245",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2023emotionally",
+   "title": "Emotionally numb or empathetic? evaluating how llms feel using emotionbench",
+   "title_norm": "emotionally numb or empathetic evaluating how llms feel using emotionbench",
+   "first_surname": "t",
+   "year": 2023,
+   "arxiv": [
+    "2308.03656"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Huang J t, Lam M H, Li E J, Ren S, Wang W, Jiao W, Tu Z, Lyu M R. Emotionally numb or empathetic? evaluating how llms feel using emotionbench. arXiv preprint arXiv:2308.03656, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhou2023webarena",
+   "title": "Webarena: A realistic web environment for building autonomous agents",
+   "title_norm": "webarena a realistic web environment for building autonomous agents",
+   "first_surname": "Zhou",
+   "year": 2023,
+   "arxiv": [
+    "2307.13854"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhou S, Xu F F, Zhu H, Zhou X, Lo R, Sridhar A, Cheng X, Bisk Y, Fried D, Alon U, others . Webarena: A realistic web environment for building autonomous agents. arXiv preprint arXiv:2307.13854, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "banerjee2023benchmarking",
+   "title": "Benchmarking llm powered chatbots: methods and metrics",
+   "title_norm": "benchmarking llm powered chatbots methods and metrics",
+   "first_surname": "Banerjee",
+   "year": 2023,
+   "arxiv": [
+    "2308.04624"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Banerjee D, Singh P, Avadhanam A, Srivastava S. Benchmarking llm powered chatbots: methods and metrics. arXiv preprint arXiv:2308.04624, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhao2023survey",
+   "title": "A survey of large language models",
+   "title_norm": "a survey of large language models",
+   "first_surname": "Zhao",
+   "year": 2023,
+   "arxiv": [
+    "2303.18223"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhao W X, Zhou K, Li J, Tang T, Wang X, Hou Y, Min Y, Zhang B, Zhang J, Dong Z, others . A survey of large language models. arXiv preprint arXiv:2303.18223, 2023",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yang2023harnessing",
+   "title": "Harnessing the power of llms in practice: A survey on chatgpt and beyond",
+   "title_norm": "harnessing the power of llms in practice a survey on chatgpt and beyond",
+   "first_surname": "Yang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Yang J, Jin H, Tang R, Han X, Feng Q, Jiang H, Zhong S, Yin B, Hu X. Harnessing the power of llms in practice: A survey on chatgpt and beyond. ACM Transactions on Knowledge Discovery from Data, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wang2023aligning",
+   "title": "Aligning large language models with human: A survey",
+   "title_norm": "aligning large language models with human a survey",
+   "first_surname": "Wang",
+   "year": 2023,
+   "arxiv": [
+    "2307.12966"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Wang Y, Zhong W, Li L, Mi F, Zeng X, Huang W, Shang L, Jiang X, Liu Q. Aligning large language models with human: A survey. arXiv preprint arXiv:2307.12966, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "huang2023reasoning",
+   "title": "Towards reasoning in large language models: A survey",
+   "title_norm": "towards reasoning in large language models a survey",
+   "first_surname": "Huang",
+   "year": 2022,
+   "arxiv": [
+    "2212.10403"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Huang J, Chang K C C. Towards reasoning in large language models: A survey. arXiv preprint arXiv:2212.10403, 2022",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "mialon2023augmented",
+   "title": "Augmented language models: a survey",
+   "title_norm": "augmented language models a survey",
+   "first_surname": "Mialon",
+   "year": 2023,
+   "arxiv": [
+    "2302.07842"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Mialon G, Dessì R, Lomeli M, Nalmpantis C, Pasunuru R, Raileanu R, Rozière B, Schick T, Dwivedi-Yu J, Celikyilmaz A, others . Augmented language models: a survey. arXiv preprint arXiv:2302.07842, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chang2023survey",
+   "title": "A survey on evaluation of large language models",
+   "title_norm": "a survey on evaluation of large language models",
+   "first_surname": "Chang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Chang Y, Wang X, Wang J, Wu Y, Yang L, Zhu K, Chen H, Yi X, Wang C, Wang Y, others . A survey on evaluation of large language models. ACM Transactions on Intelligent Systems and Technology, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chang2024language",
+   "title": "Language model behavior: A comprehensive survey",
+   "title_norm": "language model behavior a comprehensive survey",
+   "first_surname": "Chang",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Chang T A, Bergen B K. Language model behavior: A comprehensive survey. Computational Linguistics, 2024, 1–58",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "li2023emotionprompt",
+   "title": "Emotionprompt: Leveraging psychology for large language models enhancement via emotional stimulus",
+   "title_norm": "emotionprompt leveraging psychology for large language models enhancement via emotional stimulus",
+   "first_surname": "Li",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Li C, Wang J, Zhu K, Zhang Y, Hou W, Lian J, Xie X. Emotionprompt: Leveraging psychology for large language models enhancement via emotional stimulus. arXiv e-prints, 2023, arXiv–2307",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhuo2023robustness",
+   "title": "On robustness of prompt-based semantic parsing with large pre-trained language model: An empirical study on codex",
+   "title_norm": "on robustness of prompt based semantic parsing with large pre trained language model an empirical study on codex",
+   "first_surname": "Zhuo",
+   "year": 2023,
+   "arxiv": [
+    "2301.12868"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Zhuo T Y, Li Z, Huang Y, Shiri F, Wang W, Haffari G, Li Y F. On robustness of prompt-based semantic parsing with large pre-trained language model: An empirical study on codex. arXiv preprint arXiv:2301.12868, 2023",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "gekhman2023robustness",
+   "title": "On the robustness of dialogue history representation in conversational question answering: a comprehensive study and a new prompt-based method",
+   "title_norm": "on the robustness of dialogue history representation in conversational question answering a comprehensive study and a new prompt based method",
+   "first_surname": "Gekhman",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Gekhman Z, Oved N, Keller O, Szpektor I, Reichart R. On the robustness of dialogue history representation in conversational question answering: a comprehensive study and a new prompt-based method. Transactions of the Association for Computational Linguistics, 2023, 11: 351–366",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "ji2023survey",
+   "title": "Survey of hallucination in natural language generation",
+   "title_norm": "survey of hallucination in natural language generation",
+   "first_surname": "Ji",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Ji Z, Lee N, Frieske R, Yu T, Su D, Xu Y, Ishii E, Bang Y J, Madotto A, Fung P. Survey of hallucination in natural language generation. ACM Computing Surveys, 2023, 55(12): 1–38",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  }
+ ]
+}

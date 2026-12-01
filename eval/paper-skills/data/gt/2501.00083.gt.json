@@ -1,0 +1,548 @@
+{
+ "id": "2501.00083",
+ "n": 35,
+ "nocite_all": false,
+ "entries": [
+  {
+   "key": "brown_language_2020",
+   "title": "Language models are few-shot learners",
+   "title_norm": "language models are few shot learners",
+   "first_surname": "Brown",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "T. Brown, B. Mann, N. Ryder, M. Subbiah, J. D. Kaplan, P. Dhariwal, A. Neelakantan, P. Shyam, G. Sastry, and A. Askell, \"Language models are few-shot learners,\" Advances in neural information processing systems, vol. 33, pp. 1877–1901, 2020.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen_interact_2023",
+   "title": "Interact: Exploring the potentials of chatgpt as a cooperative agent",
+   "title_norm": "interact exploring the potentials of chatgpt as a cooperative agent",
+   "first_surname": "Chen",
+   "year": 2023,
+   "arxiv": [
+    "2308.01552"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "P.-L. Chen and C.-S. Chang, \"Interact: Exploring the potentials of chatgpt as a cooperative agent,\" arXiv preprint arXiv:2308.01552, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "radford_language_2019",
+   "title": "Language models are unsupervised multitask learners",
+   "title_norm": "language models are unsupervised multitask learners",
+   "first_surname": "Radford",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "A. Radford, J. Wu, R. Child, D. Luan, D. Amodei, and I. Sutskever, \"Language models are unsupervised multitask learners,\" OpenAI blog, vol. 1, no. 8, p. 9, 2019.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "touvron_llama_2023",
+   "title": "Llama: Open and efficient foundation language models",
+   "title_norm": "llama open and efficient foundation language models",
+   "first_surname": "Touvron",
+   "year": 2023,
+   "arxiv": [
+    "2302.13971"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "H. Touvron, T. Lavril, G. Izacard, X. Martinet, M.-A. Lachaux, T. Lacroix, B. Rozière, N. Goyal, E. Hambro, and F. Azhar, \"Llama: Open and efficient foundation language models,\" arXiv preprint arXiv:2302.13971, 2023.",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "dan_educhat_2023",
+   "title": "Educhat: A large-scale language model-based chatbot system for intelligent education",
+   "title_norm": "educhat a large scale language model based chatbot system for intelligent education",
+   "first_surname": "Dan",
+   "year": 2023,
+   "arxiv": [
+    "2308.02773"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2308.02773"
+   ],
+   "visible": "Y. Dan, Z. Lei, Y. Gu, Y. Li, J. Yin, J. Lin, L. Ye, Z. Tie, Y. Zhou, Y. Wang, A. Zhou, Z. Zhou, Q. Chen, J. Zhou, L. He, and X. Qiu, \"Educhat: A large-scale language model-based chatbot system for intelligent education,\" Aug. 2023. [Online]. Available: http://arxiv.org/abs/2308.02773",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "russell_artificial_2010",
+   "title": "London, 2010.",
+   "title_norm": "london 2010",
+   "first_surname": "Russell",
+   "year": 2010,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "S. J. Russell and P. Norvig, Artificial intelligence a modern approach. London, 2010.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen_scalable_2024",
+   "title": "Scalable multi-robot collaboration with large language models: Centralized or decentralized systems?",
+   "title_norm": "scalable multi robot collaboration with large language models centralized or decentralized systems",
+   "first_surname": "Chen",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://ieeexplore.ieee.org/abstract/document/10610676"
+   ],
+   "visible": "Y. Chen, J. Arkin, Y. Zhang, N. Roy, and C. Fan, \"Scalable multi-robot collaboration with large language models: Centralized or decentralized systems?\" in 2024 IEEE International Conference on Robotics and Automation (ICRA), May 2024, pp. 4311–4317. [Online]. Available: https://ieeexplore.ieee.org/abstract/document/10610676",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zivojinovic_application_nodate",
+   "title": "An application of agent based simulation in e-education",
+   "title_norm": "an application of agent based simulation in e education",
+   "first_surname": "Živojinović",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "http://ipsitransactions.org/journals/papers/tar/2019jan/p4.pdf"
+   ],
+   "visible": "L. Živojinović, T. Naumović, D. Barać, and M. Despotović-Zrakić, \"An application of agent based simulation in e-education,\" 2024. [Online]. Available: http://ipsitransactions.org/journals/papers/tar/2019jan/p4.pdf",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "spoelstra_agent-based_2007",
+   "title": "Agent-based simulation of group learning",
+   "title_norm": "agent based simulation of group learning",
+   "first_surname": "Spoelstra",
+   "year": 2007,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "M. Spoelstra and E. Sklar, \"Agent-based simulation of group learning,\" in International Workshop on Multi-Agent Systems and Agent-Based Simulation. Springer, 2007, pp. 69–83.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chen_generative_2019",
+   "title": "Generative adversarial user model for reinforcement learning based recommendation system",
+   "title_norm": "generative adversarial user model for reinforcement learning based recommendation system",
+   "first_surname": "Chen",
+   "year": 2019,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "X. Chen, S. Li, H. Li, S. Jiang, Y. Qi, and L. Song, \"Generative adversarial user model for reinforcement learning based recommendation system,\" in International Conference on Machine Learning. PMLR, 2019, pp. 1052–1061.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "touvron_llama_2023-1",
+   "title": "Llama 2: Open foundation and fine-tuned chat models",
+   "title_norm": "llama 2 open foundation and fine tuned chat models",
+   "first_surname": "Touvron",
+   "year": 2023,
+   "arxiv": [
+    "2307.09288"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "H. Touvron, L. Martin, K. Stone, P. Albert, A. Almahairi, Y. Babaei, N. Bashlykov, S. Batra, P. Bhargava, and S. Bhosale, \"Llama 2: Open foundation and fine-tuned chat models,\" arXiv preprint arXiv:2307.09288, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei_acdo_2024",
+   "title": "Acdo: An ant colony dynamic optimization framework for tourism route planning",
+   "title_norm": "acdo an ant colony dynamic optimization framework for tourism route planning",
+   "first_surname": "Wei",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [
+    "10.1145/3644523.3644675"
+   ],
+   "urls": [
+    "https://dl.acm.org/doi/10.1145/3644523.3644675"
+   ],
+   "visible": "X.-F. Wei, K. Tang, Z.-W. Chen, H.-J. Chen, Y.-H. Shi, and Y.-H. Jiang, \"Acdo: An ant colony dynamic optimization framework for tourism route planning,\" in Proceedings of the 2023 4th International Conference on Computer Science and Management Technology, Apr. 2024, pp. 851–856. [Online]. Available: https://dl.acm.org/doi/10.1145/3644523.3644675",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "jiang_control_2023",
+   "title": "A control system of rail-guided vehicle assisted by transdifferentiation strategy of lower organisms",
+   "title_norm": "a control system of rail guided vehicle assisted by transdifferentiation strategy of lower organisms",
+   "first_surname": "Jiang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "Y.-H. Jiang, S. Gao, Y.-H. Yin, Z.-F. Xu, and S.-Y. Wang, \"A control system of rail-guided vehicle assisted by transdifferentiation strategy of lower organisms,\" Engineering Applications of Artificial Intelligence, vol. 123, p. 106353, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "hong_metagpt_2023",
+   "title": "Metagpt: Meta programming for a multi-agent collaborative framework",
+   "title_norm": "metagpt meta programming for a multi agent collaborative framework",
+   "first_surname": "Hong",
+   "year": 2023,
+   "arxiv": [
+    "2308.00352"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2308.00352"
+   ],
+   "visible": "S. Hong, M. Zhuge, J. Chen, X. Zheng, Y. Cheng, C. Zhang, J. Wang, Z. Wang, S. K. S. Yau, Z. Lin, L. Zhou, C. Ran, L. Xiao, C. Wu, and J. Schmidhuber, \"Metagpt: Meta programming for a multi-agent collaborative framework,\" Nov. 2023. [Online]. Available: http://arxiv.org/abs/2308.00352",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "deng_towards_2023",
+   "title": "Towards Goal-oriented Intelligent Tutoring Systems in Online Education",
+   "title_norm": "towards goal oriented intelligent tutoring systems in online education",
+   "first_surname": "Deng",
+   "year": 2023,
+   "arxiv": [
+    "2312.10053"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2312.10053"
+   ],
+   "visible": "Y. Deng, Z. Ren, A. Zhang, W. Lei, and T.-S. Chua, \"Towards Goal-oriented Intelligent Tutoring Systems in Online Education,\" Dec. 2023. [Online]. Available: http://arxiv.org/abs/2312.10053",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "chi_constructing_1996",
+   "title": "Constructing Self-Explanations and Scaffolded Explanations in Tutoring",
+   "title_norm": "constructing self explanations and scaffolded explanations in tutoring",
+   "first_surname": "Chi",
+   "year": 1996,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://onlinelibrary.wiley.com/doi/abs/10.1002/"
+   ],
+   "visible": "M. T. H. Chi, \"Constructing Self-Explanations and Scaffolded Explanations in Tutoring,\" Applied Cognitive Psychology, vol. 10, pp. 33–49, 1996. [Online]. Available: https://onlinelibrary.wiley.com/doi/abs/10.1002/",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "simon_usage_2023",
+   "title": "Usage of automatic guided vehicle systems and multi-agent technology in higher education",
+   "title_norm": "usage of automatic guided vehicle systems and multi agent technology in higher education",
+   "first_surname": "Simon",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://real.mtak.hu/169969/"
+   ],
+   "visible": "J. Simon, I. Fürstner, and L. Gogolák, \"Usage of automatic guided vehicle systems and multi-agent technology in higher education,\" GRADUS, vol. 10, no. 1, 2023. [Online]. Available: https://real.mtak.hu/169969/",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhang_organismic_2020",
+   "title": "Organismic materials for beyond von neumann machines",
+   "title_norm": "organismic materials for beyond von neumann machines",
+   "first_surname": "Zhang",
+   "year": 2020,
+   "arxiv": [],
+   "doi": [
+    "10.1063/1.5113574"
+   ],
+   "urls": [
+    "https://doi.org/10.1063/1.5113574"
+   ],
+   "visible": "H.-T. Zhang, P. Panda, J. Lin, Y. Kalcheim, K. Wang, J. W. Freeland, D. D. Fong, S. Priya, I. K. Schuller, S. K. R. S. Sankaranarayanan, K. Roy, and S. Ramanathan, \"Organismic materials for beyond von neumann machines,\" Applied Physics Reviews, vol. 7, p. 011309, Jan. 2020. [Online]. Available: https://doi.org/10.1063/1.5113574",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei_chain_2023",
+   "title": "Chain-of-thought prompting elicits reasoning in large language models",
+   "title_norm": "chain of thought prompting elicits reasoning in large language models",
+   "first_surname": "Wei",
+   "year": 2023,
+   "arxiv": [
+    "2201.11903"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2201.11903"
+   ],
+   "visible": "J. Wei, X. Wang, D. Schuurmans, M. Bosma, B. Ichter, F. Xia, E. Chi, Q. Le, and D. Zhou, \"Chain-of-thought prompting elicits reasoning in large language models,\" arXiv, Tech. Rep. arXiv:2201.11903, Jan. 2023. [Online]. Available: http://arxiv.org/abs/2201.11903",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "openai_gpt-4_2023",
+   "title": "Gpt-4 technical report. arxiv 2303.08774",
+   "title_norm": "gpt 4 technical report arxiv 2303 08774",
+   "first_surname": "OpenAI",
+   "year": 2023,
+   "arxiv": [
+    "2303.08774"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "R. OpenAI, \"Gpt-4 technical report. arxiv 2303.08774,\" View in Article, vol. 2, p. 3, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "xi_rise_2023",
+   "title": "The rise and potential of large language model based agents: A survey",
+   "title_norm": "the rise and potential of large language model based agents a survey",
+   "first_surname": "Xi",
+   "year": 2023,
+   "arxiv": [
+    "2309.07864"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "Z. Xi, W. Chen, X. Guo, W. He, Y. Ding, B. Hong, M. Zhang, J. Wang, S. Jin, and E. Zhou, \"The rise and potential of large language model based agents: A survey,\" arXiv preprint arXiv:2309.07864, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao_tree_2023",
+   "title": "Tree of thoughts: Deliberate problem solving with large language models",
+   "title_norm": "tree of thoughts deliberate problem solving with large language models",
+   "first_surname": "Yao",
+   "year": 2023,
+   "arxiv": [
+    "2305.10601"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2305.10601"
+   ],
+   "visible": "S. Yao, D. Yu, J. Zhao, I. Shafran, T. L. Griffiths, Y. Cao, and K. Narasimhan, \"Tree of thoughts: Deliberate problem solving with large language models,\" arXiv, Tech. Rep. arXiv:2305.10601, Dec. 2023. [Online]. Available: http://arxiv.org/abs/2305.10601",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "besta_graph_2023",
+   "title": "Graph of Thoughts: Solving Elaborate Problems with Large Language Models",
+   "title_norm": "graph of thoughts solving elaborate problems with large language models",
+   "first_surname": "Besta",
+   "year": 2023,
+   "arxiv": [
+    "2308.09687"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2308.09687"
+   ],
+   "visible": "M. Besta, N. Blach, A. Kubicek, R. Gerstenberger, L. Gianinazzi, J. Gajda, T. Lehmann, M. Podstawski, H. Niewiadomski, P. Nyczyk, and T. Hoefler, \"Graph of Thoughts: Solving Elaborate Problems with Large Language Models,\" arXiv, Tech. Rep. arXiv:2308.09687, Nov. 2023. [Online]. Available: http://arxiv.org/abs/2308.09687",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "liu_llmp_2023",
+   "title": "LLM+P: Empowering Large Language Models with Optimal Planning Proficiency",
+   "title_norm": "llm p empowering large language models with optimal planning proficiency",
+   "first_surname": "Liu",
+   "year": 2023,
+   "arxiv": [
+    "2304.11477"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2304.11477"
+   ],
+   "visible": "B. Liu, Y. Jiang, X. Zhang, Q. Liu, S. Zhang, J. Biswas, and P. Stone, \"LLM+P: Empowering Large Language Models with Optimal Planning Proficiency,\" arXiv, Tech. Rep. arXiv:2304.11477, Sep. 2023, arXiv:2304.11477 [cs]. [Online]. Available: http://arxiv.org/abs/2304.11477",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "yao_react_2023",
+   "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+   "title_norm": "react synergizing reasoning and acting in language models",
+   "first_surname": "Yao",
+   "year": 2023,
+   "arxiv": [
+    "2210.03629"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2210.03629"
+   ],
+   "visible": "S. Yao, J. Zhao, D. Yu, N. Du, I. Shafran, K. Narasimhan, and Y. Cao, \"ReAct: Synergizing Reasoning and Acting in Language Models,\" arXiv, Tech. Rep. arXiv:2210.03629, Mar. 2023, arXiv:2210.03629 [cs]. [Online]. Available: http://arxiv.org/abs/2210.03629",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shinn_reflexion_2023",
+   "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+   "title_norm": "reflexion language agents with verbal reinforcement learning",
+   "first_surname": "Shinn",
+   "year": 2023,
+   "arxiv": [
+    "2303.11366"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2303.11366"
+   ],
+   "visible": "N. Shinn, F. Cassano, E. Berman, A. Gopinath, K. Narasimhan, and S. Yao, \"Reflexion: Language Agents with Verbal Reinforcement Learning,\" arXiv, Tech. Rep. arXiv:2303.11366, Oct. 2023, arXiv:2303.11366 [cs]. [Online]. Available: http://arxiv.org/abs/2303.11366",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "du_improving_2023",
+   "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+   "title_norm": "improving factuality and reasoning in language models through multiagent debate",
+   "first_surname": "Du",
+   "year": 2023,
+   "arxiv": [
+    "2305.14325"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2305.14325"
+   ],
+   "visible": "Y. Du, S. Li, A. Torralba, J. B. Tenenbaum, and I. Mordatch, \"Improving Factuality and Reasoning in Language Models through Multiagent Debate,\" May 2023, arXiv:2305.14325 [cs]. [Online]. Available: http://arxiv.org/abs/2305.14325",
+   "gt_cites": 3,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "jinxin_cgmi_2023",
+   "title": "Cgmi: Configurable general multi-agent interaction framework",
+   "title_norm": "cgmi configurable general multi agent interaction framework",
+   "first_surname": "Shi",
+   "year": 2023,
+   "arxiv": [
+    "2308.12503"
+   ],
+   "doi": [],
+   "urls": [],
+   "visible": "J. Shi, J. Zhao, Y. Wang, X. Wu, J. Li, and L. He, \"Cgmi: Configurable general multi-agent interaction framework,\" arXiv preprint arXiv:2308.12503, 2023.",
+   "gt_cites": 2,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "shen_hugginggpt_2023",
+   "title": "HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face",
+   "title_norm": "hugginggpt solving ai tasks with chatgpt and its friends in hugging face",
+   "first_surname": "Shen",
+   "year": 2023,
+   "arxiv": [
+    "2303.17580"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2303.17580"
+   ],
+   "visible": "Y. Shen, K. Song, X. Tan, D. Li, W. Lu, and Y. Zhuang, \"HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face,\" arXiv, Tech. Rep. arXiv:2303.17580, Dec. 2023. [Online]. Available: http://arxiv.org/abs/2303.17580",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "parisi_talm_2022",
+   "title": "Talm: Tool augmented language models",
+   "title_norm": "talm tool augmented language models",
+   "first_surname": "Parisi",
+   "year": 2022,
+   "arxiv": [
+    "2205.12255"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2205.12255"
+   ],
+   "visible": "A. Parisi, Y. Zhao, and N. Fiedel, \"Talm: Tool augmented language models,\" May 2022. [Online]. Available: http://arxiv.org/abs/2205.12255",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "neira-maldonado_intelligent_2024",
+   "title": "Intelligent Educational Agent for Education Support Using Long Language Models Through Langchain",
+   "title_norm": "intelligent educational agent for education support using long language models through langchain",
+   "first_surname": "Neira-Maldonado",
+   "year": 2024,
+   "arxiv": [],
+   "doi": [
+    "10.1007/978-3-031-54235-0_24"
+   ],
+   "urls": [
+    "https://link.springer.com/10.1007/978-3-031-54235-0_24"
+   ],
+   "visible": "P. Neira-Maldonado, D. Quisi-Peralta, J. Salgado-Guerrero, J. Murillo-Valarezo, T. Cárdenas-Arichábala, J. Galan-Mena, and D. Pulla-Sanchez, \"Intelligent Educational Agent for Education Support Using Long Language Models Through Langchain,\" in Information Technology and Systems, A. Rocha, C. Ferrás, J. Hochstetter Diez, and M. Diéguez Rebolledo, Eds. Cham: Springer Nature Switzerland, 2024, vol. 932, pp. 258–268. [Online]. Available: https://link.springer.com/10.1007/978-3-031-54235-0_24",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "wei_study_2021",
+   "title": "Study on the effective mechanism of network english independent learning platform based on multi agent of big data",
+   "title_norm": "study on the effective mechanism of network english independent learning platform based on multi agent of big data",
+   "first_surname": "Wei",
+   "year": 2021,
+   "arxiv": [],
+   "doi": [],
+   "urls": [
+    "https://ieeexplore.ieee.org/document/9742409/"
+   ],
+   "visible": "J. Wei, \"Study on the effective mechanism of network english independent learning platform based on multi agent of big data,\" in 2021 2nd International Conference on Information Science and Education (ICISE-IE). Chongqing, China: IEEE, Nov. 2021, pp. 1073–1076. [Online]. Available: https://ieeexplore.ieee.org/document/9742409/",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "tang_adaptive_2023",
+   "title": "An adaptive ant colony optimization for solving large-scale traveling salesman problem",
+   "title_norm": "an adaptive ant colony optimization for solving large scale traveling salesman problem",
+   "first_surname": "Tang",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "K. Tang, X.-F. Wei, Y.-H. Jiang, Z.-W. Chen, and L. Yang, \"An adaptive ant colony optimization for solving large-scale traveling salesman problem,\" Mathematics, vol. 11, p. 4439, Oct. 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "zhou_face_2023",
+   "title": "Face Recognition Based on SVM Optimized by Improved Sparrow Search Algorithm",
+   "title_norm": "face recognition based on svm optimized by improved sparrow search algorithm",
+   "first_surname": "Zhou",
+   "year": 2023,
+   "arxiv": [],
+   "doi": [],
+   "urls": [],
+   "visible": "K.-L. Zhou, Y.-C. Wu, Y.-H. Jiang, and F. Zhou, \"Face Recognition Based on SVM Optimized by Improved Sparrow Search Algorithm,\" Software Guide, vol. 22, no. 5, pp. 35–41, 2023.",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  },
+  {
+   "key": "casper_open_2023",
+   "title": "Open problems and fundamental limitations of reinforcement learning from human feedback",
+   "title_norm": "open problems and fundamental limitations of reinforcement learning from human feedback",
+   "first_surname": "Casper",
+   "year": 2023,
+   "arxiv": [
+    "2307.15217"
+   ],
+   "doi": [],
+   "urls": [
+    "http://arxiv.org/abs/2307.15217"
+   ],
+   "visible": "S. Casper, X. Davies, C. Shi, T. K. Gilbert, J. Scheurer, J. Rando, R. Freedman, T. Korbak, D. Lindner, P. Freire, T. Wang, S. Marks, C.-R. Segerie, M. Carroll, A. Peng, P. Christoffersen, M. Damani, S. Slocum, U. Anwar, A. Siththaranjan, M. Nadeau, E. J. Michaud, J. Pfau, D. Krasheninnikov, X. Chen, L. Langosco, P. Hase, E. Bıyık, A. Dragan, D. Krueger, D. Sadigh, and D. Hadfield-Menell, \"Open problems and fundamental limitations of reinforcement learning from human feedback,\" Sep. 2023. [Online]. Available: http://arxiv.org/abs/2307.15217",
+   "gt_cites": 1,
+   "gt_cites_other": 0
+  }
+ ]
+}
