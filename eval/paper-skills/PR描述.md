@@ -26,4 +26,4 @@
 
 - `python3 tools/check_skills.py` → 25 skills checked, 0 problem(s)；`git diff --check` 无输出
 - `python3 -m pytest skills/paper-reference-extraction/tests skills/paper-insight-classification/tests -q` → 39 passed
-- 端到端：Claude Code（Sonnet 5.5）在 12 篇论文上跑通参考文献技能（标题 / 作者 / 年份正确率 ≥ 99.6%，arXiv / DOI 与原文一致，无编造标识符），在 6 篇论文上跑通 insight 技能（观点句识别 F1 0.83，对比人工标注 120 句）。
+- 端到端：Claude Code（Sonnet 5.5）在 12 篇论文上跑通参考文献技能（标题 / 作者 / 年份正确率 ≥ 99.6%，arXiv / DOI 与原文一致，无编造标识符），在 6 篇论文上跑通 insight 技能（观点句识别 F1 0.83，对照 120 句参照标注）。
